@@ -1,0 +1,560 @@
+{"input": "Mul kodus läks kodumasin katki.", "target": "Mul läks kodus kodumasin katki."}
+{"input": "Mulle vaja appi.", "target": "Mul on vaja abi."}
+{"input": "Mul on üks sõber kes teed, ja töötab remonti firmas.", "target": "Mul on üks sõber, kes töötab remondifirmas."}
+{"input": "Mul on üks sõber kes teed, ja töötab remonti firmas.", "target": "Mul on üks sõber, kes teeb remonti ja töötab remondifirmas."}
+{"input": "Tere Paul, minu kodumasin läks katki, kas sa saad mulle aidata.", "target": "Tere, Paul! Minu kodumasin läks katki. Kas kas sa saad mind aidata?"}
+{"input": "Tere Paul, minu kodumasin läks katki, kas sa saad mulle aidata.", "target": "Tere, Paul! Minu pesumasin läks katki. Kas kas sa saad mind aidata?"}
+{"input": "Kodumasina firma on Bosh.", "target": "Kodumasina firma on Bosch."}
+{"input": "Mina on homme tärve päev kodus, sa saad tulla juba kell kaheksas hommikul.", "target": "Mina olen homme terve päeva kodus, sa saad tulla juba kella kaheksast hommikul."}
+{"input": "Ma ootan sind.", "target": "Ma ootan sind!"}
+{"input": "Minu kodune adress on Teisepere ---.", "target": "Minu kodune aadress on Teisepere ---."}
+{"input": "või ennem helista mulle.", "target": "Või helista mulle enne."}
+{"input": "Minu telefoni number ---.", "target": "Minu telefoninumber on ---."}
+{"input": "Head aega.", "target": "Head aega!"}
+{"input": "Tere Riho!", "target": "Tere, Riho!"}
+{"input": "Mul on üks häda.", "target": "Mul on üks häda."}
+{"input": "Tulin tagasi koju kontorist täna ja mõtlesin et riided pesema põnna.", "target": "Tulin täna kontorist tagasi koju ja mõtlesin riided pesema panna."}
+{"input": "Aga nägid et pesumasin ei tööta enam.", "target": "Aga nägin, et pesumasin ei tööta enam."}
+{"input": "Kui teil on aega homme õhtul siis palun tulge enda maja juurde ja kontrollige mis viga on masiniga.", "target": "Kui teil on homme õhtul aega, siis palun tulge minu maja juurde ja kontrollige, mis masinal viga on."}
+{"input": "Ma küpsetan toitu valmis ja pakun teile mingi juua ka mis te tahate.", "target": "Ma küpsetan toidu valmis ja pakun teile midagi juua ka, mida te soovite."}
+{"input": "Parimat.", "target": "Parimat!"}
+{"input": "Tere, minu kallis sõber.", "target": "Tere, minu kallis sõber!"}
+{"input": "Tean, mul on katki kodumasin.", "target": "Tead, mul on kodumasin katki."}
+{"input": "Kirjuta mulle, kas sa saad tulla, aidata mind.", "target": "Kirjuta mulle, kas sa saad tulla mind aitama."}
+{"input": "Ma kutsun sind esmaspäeval kell üks.", "target": "Ma kutsun sind esmaspäeval kella üheks."}
+{"input": "Kaasa võtta instrumenti, remonti teha.", "target": "Kaasa võtta instrumendid remondi tegemiseks!"}
+{"input": "Kaasa võtta instrumenti, remonti teha.", "target": "Võta kaasa instrumendid remondi tegemiseks."}
+{"input": "Mul on pesumasin.", "target": "Mul on pesumasin."}
+{"input": "ja ta on nanuke katki, ta on valge, töötaja Hiispaania.", "target": "Ja ta on natuke katki. Ta on valge, toodetud Hispaanias."}
+{"input": "Kohtumiseni.", "target": "Kohtumiseni!"}
+{"input": "Tere, Karl!", "target": "Tere, Karl!"}
+{"input": "Mul on mikser läks katkei.", "target": "Mul läks mikser katki."}
+{"input": "Minu on vaja teie appi.", "target": "Mul on vaja teie abi."}
+{"input": "Minu on vaja teie appi.", "target": "Mul on teie abi vaja."}
+{"input": "Palun tuleb minu juurde täna, õhtupoole.", "target": "Palun tulge täna õhtu poole minu juurde."}
+{"input": "Me koos teie lahtii seda mikser.", "target": "Me võtame koos teiega selle miksri lahti."}
+{"input": "Me koos teie lahtii seda mikser.", "target": "Me teeme koos teiega selle miksri lahti."}
+{"input": "Loodan, et meil kõik kätte sai.", "target": "Loodan, et saite meili kätte."}
+{"input": "Ette tänan abi eest.", "target": "Tänan abi eest ette."}
+{"input": "Ma ootan teid õhtupool.", "target": "Ma ootan teid õhtupoole."}
+{"input": "Ma ootan teid õhtupool.", "target": "Ma ootan teid õhtu poole."}
+{"input": "Teie sõber, Tatjana.", "target": "Teie sõber Tatjana"}
+{"input": "Tere!", "target": "Tere!"}
+{"input": "Mul eile õhtul läks pesumasin katki.", "target": "Mul läks eile õhtul pesumasin katki."}
+{"input": "Kas sa aidaksid mulle?", "target": "Kas sa aitaksid mind?"}
+{"input": "Ma ei tea, mida mulle tegema.", "target": "Ma ei tea, mida ma peaksin tegema."}
+{"input": "Kas sa tead, kus remondi teha kodumasinad?", "target": "Kas sa tead, kus tehakse kodumasinatele remonti?"}
+{"input": "Abi eest ma kinkin sulle väga suur šokolaad.", "target": "Abi eest kingin ma sulle väga suure šokolaadi."}
+{"input": "Ma tahan oma autot müüa.", "target": "Ma tahan oma autot müüa."}
+{"input": "Ma tahan oma autot müüa.", "target": "Ma tahan oma auto maha müüa."}
+{"input": "Auto on ilus, must ja kaasaegne.", "target": "Auto on ilus, must ja kaasaegne."}
+{"input": "Auto hind on kaks tuhat eurot.", "target": "Auto hind on kaks tuhat eurot."}
+{"input": "Te saate autot näha 10. mail aadressil Lai ---.", "target": "Te saate autot näha 10. mail aadressil Lai ---."}
+{"input": "Tallinn.", "target": "Tallinn."}
+{"input": "Minu telefoninumber on ---.", "target": "Minu telefoninumber on ---."}
+{"input": "Te saate mulle emaili kirjutada aadressil ---.", "target": "Te saate mulle kirjutada e-maili aadressil ---."}
+{"input": "Te saate mulle emaili kirjutada aadressil ---.", "target": "Te saate mulle e-maili kirjutada aadressil ---."}
+{"input": "Tere kallis sõbrad!", "target": "Tere, kallid sõbrad!"}
+{"input": "Ma soovin müüja oma auto.", "target": "Ma soovin müüa oma autot."}
+{"input": "Minu auto on Mitžsubisi Grandis, halli varviline, 14 aastat vana, väga hea salon must varviline.", "target": "Minu auto on Mitsubishi Grandis, halli värvi, 14 aastat vana, väga hea musta värvi salongiga."}
+{"input": "Auto hind on 5000 ebpo, ja tuleb soodustus 10 %.", "target": "Auto hind on 5000 eurot, lisaks tuleb 10 % soodustus."}
+{"input": "Kui soovite helistage mulle telefoninumbril --- esmaspaevast-reedeni kella 9.00 kuni 17.00.", "target": "Kui autot soovite, helistage mulle telefoninumbril --- esmaspäevast reedeni kella 9.00 kuni 17.00."}
+{"input": "Ma ootan!", "target": "Jään ootama!"}
+{"input": "Ma ootan!", "target": "Ma ootan!"}
+{"input": "Müüa auto.", "target": "Müüa auto!"}
+{"input": "Müüa auto.", "target": "Müüa auto."}
+{"input": "Auto on Toyota Corolla.", "target": "Auto on Toyota Corolla."}
+{"input": "Auto on 2015 aastat algus, Roheline värv.", "target": "Auto on 2015. aasta algusest, rohelist värvi."}
+{"input": "Auto hind on odavam 1000 euro.", "target": "Auto hind on odav, 1000 eurot."}
+{"input": "See auto on automaatiline karpi.", "target": "See auto on automaatse käigukastiga."}
+{"input": "See auto on automaatiline karpi.", "target": "See auto on automaatkastiga."}
+{"input": "See auto on automaatiline karpi.", "target": "See auto on automaatkäigukastiga."}
+{"input": "Kui te soovite osta või vaadata see auto.", "target": "Kui te soovite seda autot osta või vaadata."}
+{"input": "Kui te soovite osta või vaadata see auto.", "target": "Kui te soovite seda autot osta või vaadata,"}
+{"input": "Kui te soovite osta või vaadata see auto.", "target": "Kas te soovite seda autot osta või vaadata?"}
+{"input": "Auto asub Tartus, Pargi tn. ---.", "target": "Auto asub Tartus Pargi tn. ---."}
+{"input": "Auto asub Tartus, Pargi tn. ---.", "target": "siis auto asub Tartus Pargi tn. ---."}
+{"input": "Saab tulla kolmapäeval ja neljapäeval kella kuuest kaheksani õhtul.", "target": "Saab vaatama tulla kolmapäeval ja neljapäeval kella kuuest kaheksani õhtul."}
+{"input": "Saab tulla kolmapäeval ja neljapäeval kella kuuest kaheksani õhtul.", "target": "Vaatama saab tulla kolmapäeval ja neljapäeval kella kuuest kaheksani õhtul."}
+{"input": "Auto ootada uued omanikud.", "target": "Auto ootab uusi omanikke."}
+{"input": "ma soovin müüa oma autot.", "target": "Ma soovin müüa oma autot."}
+{"input": "See auto on sinine Mazda 5.", "target": "See auto on sinine Mazda 5."}
+{"input": "auto on hea, huvitav ja ilus.", "target": "Auto on hea, huvitav ja ilus."}
+{"input": "See hind on 4,000 eurot.", "target": "Selle hind on 4000 eurot."}
+{"input": "Talv ja süvi rehviga ka.", "target": "Talve- ja suverehvidega."}
+{"input": "Sa saad näha tulla minu juurde.", "target": "Sa saad autot näha minu juures."}
+{"input": "Minu kodune address on Sirbi ---.", "target": "Minu kodune address on Sirbi ---."}
+{"input": "Sa saad tulla esmaspäevast reedeni 9-17 või helistades telefonil --- ja siis broneeri aeg minuga.", "target": "Sa saad tulla esmaspäevast reedeni 9-17, või helista telefonil --- ja broneeri minuga aeg."}
+{"input": "Mul on üks suur must auto müügile.", "target": "Mul on üks suur must auto müüa."}
+{"input": "Mul on üks suur must auto müügile.", "target": "Mul on müüa üks suur must auto."}
+{"input": "See auto on saksamaalt aga on regeeristud eestis.", "target": "See auto on Saksamaalt, aga on registreeritud Eestis."}
+{"input": "Mu auto on BMW, 2017 aastast.", "target": "Mu auto on 2017. aasta BMW."}
+{"input": "See auto on väga kiire ja ilus.", "target": "See auto on väga kiire ja ilus."}
+{"input": "Ma mõtlen et 25,000 € on hea hind, aga kui saate osta helista mulle --- ja me räägime hindist.", "target": "Ma mõtlen, et 25000 € on hea hind, aga kui tahate osta, helistage mulle --- ja me räägime hinnast."}
+{"input": "Ma mõtlen et 25,000 € on hea hind, aga kui saate osta helista mulle --- ja me räägime hindist.", "target": "Ma arvan, et 25000 € on hea hind, aga kui tahate osta, helistage mulle --- ja räägime hinnast."}
+{"input": "Auto on praegu asub tartus aga järgmisel nädalal auto tuleb Tallinasse.", "target": "Auto on praegu Tartus, aga järgmisel nädalal tuleb auto Tallinnasse."}
+{"input": "Auto on praegu asub tartus aga järgmisel nädalal auto tuleb Tallinasse.", "target": "Auto asub praegu Tartus, aga järgmisel nädalal tuleb Tallinasse."}
+{"input": "Mina käisin reisil oktobris.", "target": "Mina käisin reisil oktoobris."}
+{"input": "Mina käisin reisil oktobris.", "target": "Ma käisin oktoobris reisil."}
+{"input": "Mul oli pühkus.", "target": "Mul oli puhkus."}
+{"input": "Ma reisisin Turkeas, Kemeris.", "target": "Ma reisisin Türki Kemerisse."}
+{"input": "Ma reisisin Turkeas, Kemeris.", "target": "Ma reisisin Türgisse Kemerisse."}
+{"input": "Ma reisisin Turkeas, Kemeris.", "target": "Ma käisin Türgis Kemeris."}
+{"input": "Ma reisisin lennukuga.", "target": "Ma reisisin lennukiga."}
+{"input": "Minu reis oli seitse päevad.", "target": "Minu reis oli seitse päeva pikk."}
+{"input": "Minu reis oli seitse päevad.", "target": "Minu reis kestis seitse päeva."}
+{"input": "Reisil ma puhkasin.", "target": "Reisil ma puhkasin."}
+{"input": "Seal oli väga hea, päike päista, meeri on ilus", "target": "Seal oli väga hea, päike paistis, meri oli ilus."}
+{"input": "Õues oli väga soe, ümbes kolmkümmend gradi.", "target": "Õues oli väga soe, umbes kolmkümmend kraadi."}
+{"input": "Ma suplesin, jalutasin.", "target": "Ma suplesin, jalutasin."}
+{"input": "Minu väga meldin reis.", "target": "Reis meeldis mulle väga."}
+{"input": "Mina reisin tihti komandeeringus ja puhkas.", "target": "Mina reisin tihti, käies komandeeringus ja puhkamas."}
+{"input": "Minu viimasne reis oli Minskis Valgevenes.", "target": "Minu viimane reis oli Minskisse Valgevenes."}
+{"input": "Ma tegelen reklaamiga.", "target": "Ma tegelen reklaamiga."}
+{"input": "Minskis mul on palju klientid.", "target": "Minskis on mul palju kliente."}
+{"input": "Veel minu vanemad elavad siis, ma käisin külla nende juurde.", "target": "Kui minu vanemad veel elasid, siis käisin ma nende juures külas."}
+{"input": "Mulle meeldib reisida Valgevenes!", "target": "Mulle meeldib Valgevenesse reisida!"}
+{"input": "Ma reisil käisin viimanekord suvel.", "target": "Ma käisin viimane kord reisil suvel."}
+{"input": "Ma olin Valgevenes.", "target": "Ma olin Valgevenes."}
+{"input": "Valgevenes ma olin sanatoorias.", "target": "Ma olin Valgevenes sanatooriumis."}
+{"input": "Valgevenes ma olin sanatoorias.", "target": "Ma olin seal sanatooriumis."}
+{"input": "Ma olin sõpradega, me ujume, randlame.", "target": "Ma olin sõpradega, me ujusime rannas."}
+{"input": "Ma olin sõpradega, me ujume, randlame.", "target": "Ma olin sõpradega, me ujusime ja päevitasime."}
+{"input": "Me räägime, kuulame muusikat, sööme eerinevaid toiduvad.", "target": "Me rääkisime, kuulasime muusikat, sõime erinevaid toite."}
+{"input": "Oli väga rõõmus.", "target": "Oli väga lõbus."}
+{"input": "Oli väga rõõmus.", "target": "Olin väga rõõmus."}
+{"input": "Ilm oli väga ilus ja soje.", "target": "Ilm oli väga ilus ja soe."}
+{"input": "Viimasel korral ma käisin Suur-Britaanias reisil.", "target": "Viimasel korral käisin ma Suurbritannias reisil."}
+{"input": "Ma kohtusin seal oma sugulasega.", "target": "Ma kohtusin seal oma sugulasega."}
+{"input": "Minu täti ja tema abikaasa elavad seal juba kümne aastat.", "target": "Minu tädi ja tema abikaasa elavad seal juba kümme aastat."}
+{"input": "Mulle meeldis Londonis.", "target": "Mulle meeldis Londonis."}
+{"input": "Seal elavad palju inimeseid.", "target": "Seal elab palju inimesi."}
+{"input": "Ma külastasin Kuninga muuseumi, jalutasin pargis.", "target": "Ma külastasin kuninga muuseumi, jalutasin pargis."}
+{"input": "Ma käisin kontserdil.", "target": "Ma käisin kontserdil."}
+{"input": "Mu sugulased elavad äärelinnas ja ma elasin nendega seal kaks nädalat.", "target": "Mu sugulased elavad äärelinnas ja ma elasin nendega seal kaks nädalat."}
+{"input": "Nende linnaosa on väga puhas.", "target": "Nende linnaosa on väga puhas."}
+{"input": "Ma tahaksin sinna minna vahemalt üks veel kord.", "target": "Ma tahaksin sinna minna vähemalt veel ühe korra."}
+{"input": "Aga ma ei taha seal elada.", "target": "Aga ma ei taha seal elada."}
+{"input": "Esimesel novembril ma käisin Austrijasse.", "target": "Esimesel novembril käisin ma Austrias."}
+{"input": "See on minu viimane reis.", "target": "See oli minu viimane reis."}
+{"input": "Me käisime koos minu mehega, Viennasse.", "target": "Me käisime koos mehega Viinis."}
+{"input": "Me jalutasime kesklinna ja parki, käisime muuseumisse ja kohvikusse.", "target": "Me jalutasime kesklinna ja parki, käisime muuseumis ja kohvikus."}
+{"input": "Jõime kohvi ja sõime tordi.", "target": "Jõime kohvi ja sõime torti."}
+{"input": "Me ostasime natuke magustoitu ja viinerid.", "target": "Me ostsime natuke magustoitu ja viinereid."}
+{"input": "Tere kallis Liina!", "target": "Tere, kallis Liina!"}
+{"input": "Ma tahan sind külastada vatab meie huvitavat linna.", "target": "Ma tahan sinuga külastada huvitavat linna."}
+{"input": "Ma tahan sind külastada vatab meie huvitavat linna.", "target": "Ma tahan sinuga avastada meie huvitavat linna."}
+{"input": "Me kohtumisini laupäeval kell seitse kohvikus \" Kevad \"", "target": "Me kohtume laupäeval kell seitse kohvikus Kevad."}
+{"input": "Me kohtumisini laupäeval kell seitse kohvikus \" Kevad \"", "target": "Me kohtuksime laupäeval kell seitse kohvikus Kevad."}
+{"input": "Me käisime meie linna parkis.", "target": "Me lähme meie linna parki."}
+{"input": "Me käisime meie linna parkis.", "target": "Me käiksime meie linna pargis."}
+{"input": "Seal me olime jalutasime.", "target": "Seal me jalutame."}
+{"input": "Seal me olime jalutasime.", "target": "Seal me jalutaksime."}
+{"input": "Parkis väga ilus loodus.", "target": "Pargis on väga ilus loodus."}
+{"input": "Seal ilusad lilled.", "target": "Seal on ilusad lilled."}
+{"input": "Seal on väike järv.", "target": "Seal on väike järv."}
+{"input": "Ma kutsun sind külas!", "target": "Ma kutsun sind külla!"}
+{"input": "Kohtumiseni!", "target": "Kohtumiseni!"}
+{"input": "Olga", "target": "Olga"}
+{"input": "Tere Eeva!", "target": "Tere, Eeva!"}
+{"input": "Lähme külastama Tallinna!", "target": "Lähme külastame Tallinna!"}
+{"input": "See on väga huvitav linna, ja sinna saab sõita laevaga.", "target": "See on väga huvitav linn ja sinna saab sõita laevaga."}
+{"input": "Mulle sobib kahe nädala pärast, kas see sobib sulle ka?", "target": "Mulle sobib kahe nädala pärast, kas see sobib sulle ka?"}
+{"input": "Esiteks jalutame vana linnas, see on ilus.", "target": "Esiteks jalutame vanalinnas, see on ilus."}
+{"input": "Siis ostame midagi Kaubamajast.", "target": "Siis ostame midagi Kaubamajast."}
+{"input": "Ja veel enne kui lähme tagasi sadamasse, sööme restauranis.", "target": "Ja veel enne, kui lähme tagasi sadamasse, sööme restoranis."}
+{"input": "Head aega!", "target": "Head aega!"}
+{"input": "Anna", "target": "Anna"}
+{"input": "Tere, Kati!", "target": "Tere, Kati!"}
+{"input": "Ma tahan sind kutsuda Tallinna.", "target": "Ma tahan sind kutsuda Tallinna."}
+{"input": "Ma kavatsen minna loomaaiasse ja jalutama Kadriorgis pargis.", "target": "Ma kavatsen minna loomaaeda ja Kadrioru parki jalutama."}
+{"input": "Kas sa olid Tallinnas?", "target": "Kas sa oled Tallinnas käinud?"}
+{"input": "Ma hakkan sõida Tallinnaan augustil.", "target": "Ma sõidan augustis Tallinnasse."}
+{"input": "Ma hakkan sõida Tallinnaan augustil.", "target": "Ma sõidan augustis Tallinna."}
+{"input": "Ma hakkan sõida Tallinnaan augustil.", "target": "Ma hakkan augustis Tallinnasse sõitma."}
+{"input": "Ma hakkan sõida Tallinnaan augustil.", "target": "Ma hakkan augustis Tallinna sõitma."}
+{"input": "Veel me saame minna kohvikusse.", "target": "Veel saame me minna kohvikusse."}
+{"input": "Kas sa olid Kadriorgis?", "target": "Kas sa oled Kadriorus käinud?"}
+{"input": "Tere kallis sõber!", "target": "Tere, kallis sõber!"}
+{"input": "Ma tahan sind kutsuda ühte huvitavat linna.", "target": "Ma tahan sind kutsuda ühte huvitavasse linna."}
+{"input": "Ma mõtlesin, et see on hea mõte sinna koos sõita.", "target": "Ma mõtlesin, et on hea mõte sinna koos sõita."}
+{"input": "Me sõidame Tallinna järgmisel nädalavahetusel.", "target": "Me sõidaksime järgmisel nädalavahetusel Tallinna."}
+{"input": "Me sõidame Tallinna järgmisel nädalavahetusel.", "target": "Me sõidaksime järgmisel nädalavahetusel Tallinnasse."}
+{"input": "Seal toimub suur laulupidu ja pärast seda me võime kohvikusse minna.", "target": "Seal toimub suur laulupidu ja pärast seda võime me minna kohvikusse."}
+{"input": "Seal toimub suur laulupidu ja pärast seda me võime kohvikusse minna.", "target": "Seal toimub suur laulupidu ja pärast seda võime me kohvikusse minna."}
+{"input": "Seal toimub suur laulupidu ja pärast seda me võime kohvikusse minna.", "target": "Seal toimub suur laulupidu ja pärast seda võiksime me kohvikusse minna."}
+{"input": "Palun helista mulle, kui see sobib sulle.", "target": "Palun helista mulle, kui see sulle sobib!"}
+{"input": "Palun helista mulle, kui see sobib sulle.", "target": "Palun helista mulle, kui see sulle sobib."}
+{"input": "Nägemiseni!", "target": "Nägemiseni!"}
+{"input": "Tere, minu sõber!", "target": "Tere, minu sõber!"}
+{"input": "Ma soovin külastada Toronto!", "target": "Ma soovin külastada Torontot!"}
+{"input": "Ma tahan käia varsti.", "target": "Ma tahan sinna varsti minna."}
+{"input": "Ma arvan suvel, sest sellel head ilm.", "target": "Ma arvan, et suvel, sest siis on head ilmad."}
+{"input": "Ma arvan suvel, sest sellel head ilm.", "target": "Ma arvan, et suvel, sest siis on seal head ilmad."}
+{"input": "Toit Torontos on väga hea aga väga kallis, ma loodan et sa tuled minaga.", "target": "Toit on Torontos väga hea, aga väga kallis. Ma loodan, et sa tuled minuga."}
+{"input": "Kas sa tuled?", "target": "Kas sa tuled?"}
+{"input": "Helista mulle ja me läheme!", "target": "Helista mulle ja läheme!"}
+{"input": "Minu eesnimi on Kati ja minu perekonnanimi on ---.", "target": "Minu eesnimi on Kati ja minu perekonnanimi on ---."}
+{"input": "Olen Tampere ülikooli üliõpilane.", "target": "Olen Tampere ülikooli üliõpilane."}
+{"input": "Elan Hämeenlinnas.", "target": "Elan Hämeenlinnas."}
+{"input": "Hämeenlinna asub Lõuna-Soomes.", "target": "Hämeenlinna asub Lõuna-Soomes."}
+{"input": "Hämeenlinna on ilus linn.", "target": "Hämeenlinna on ilus linn."}
+{"input": "Elan minu poiss-sõbra koos.", "target": "Elan enda poiss-sõbraga koos."}
+{"input": "Elan minu poiss-sõbra koos.", "target": "Elan oma poiss-sõbraga koos."}
+{"input": "Elan minu poiss-sõbra koos.", "target": "Elan koos enda."}
+{"input": "Elan minu poiss-sõbra koos.", "target": "Elan oma poiss-sõbraga."}
+{"input": "Minu poiss-sõbra nimi on Beni ja ta perekonnanimi on ---.", "target": "Minu poiss-sõbra nimi on Beni ja ta perekonnanimi on ---."}
+{"input": "Ta juuksed on valged ja silmad sinised.", "target": "Ta juuksed on valged ja silmad sinised."}
+{"input": "Ta on ilus ja tõesti kena.", "target": "Ta on ilus ja tõesti kena."}
+{"input": "Ta on ettevõtja.", "target": "Ta on ettevõtja."}
+{"input": "Ta omab reatorani.", "target": "Ta omab restorani."}
+{"input": "Meil on koer.", "target": "Meil on koer."}
+{"input": "Ta nimi on Marsu.", "target": "Ta nimi on Marsu."}
+{"input": "Marsu on tore koer.", "target": "Marsu on tore koer."}
+{"input": "Meie kodu on suur.", "target": "Meie kodu on suur."}
+{"input": "Meie kodes on neli tuba.", "target": "Meie kodus on neli tuba."}
+{"input": "Mul ei ole isa.", "target": "Mul ei ole isa."}
+{"input": "Minu ema nimi on Marjatta.", "target": "Minu ema nimi on Marjatta."}
+{"input": "Elab ---.", "target": "Elab ---."}
+{"input": "Mina olen sündinud seal aga minu ema on sündinud ---.", "target": "Mina olen seal sündinud, aga minu ema on sündinud ---."}
+{"input": "Minu ema on juba pensionär.", "target": "Minu ema on juba pensionär."}
+{"input": "Ta töötas enne polikliinikus.", "target": "Ta töötas enne polikliinikus."}
+{"input": "Mul ei ole venda.", "target": "Mul ei ole venda."}
+{"input": "Mul ei ole venda.", "target": "Mul ei ole vendi."}
+{"input": "Mul on üks vanem õde.", "target": "Mul on üks vanem õde."}
+{"input": "Ta nimi on Kaisa.", "target": "Ta nimi on Kaisa."}
+{"input": "Elab Helsinkis ja töötab koulis, ta on õpetaja.", "target": "Elab Helsinkis ja töötab koolis, ta on õpetaja."}
+{"input": "Ta ei ole abielus aga tal on üks laps.", "target": "Ta ei ole abielus, aga tal on üks laps."}
+{"input": "Ta nimi on Väinö ja käib lasteaias.", "target": "Ta nimi on Väinö ja ta käib lasteaias."}
+{"input": "Minu vanavanemad on surnud.", "target": "Minu vanavanemad on surnud."}
+{"input": "Minu onu elab Toholampis.", "target": "Minu onu elab Toholampis."}
+{"input": "Ta on põllumees.", "target": "Ta on põllumees."}
+{"input": "Ta on abielus ja ta abikaasa nimi on Aino.", "target": "Ta on abielus ja ta abikaasa nimi on Aino."}
+{"input": "Ma armastan minu pere.", "target": "Ma armastan enda peret."}
+{"input": "Ma armastan minu pere.", "target": "Ma armastan oma peret."}
+{"input": "Elan koos minu peigmehe Toniga Hervannas korrusmajas, teisel korrusel.", "target": "Elan koos enda peigmehe Toniga Hervannas korrusmajas teisel korrusel."}
+{"input": "Elan koos minu peigmehe Toniga Hervannas korrusmajas, teisel korrusel.", "target": "Elan koos oma peigmehe Toniga Hervannas korrusmajas teisel korrusel."}
+{"input": "Meie korteris on magamistuba, elutuba, köök, wc, saun ja suur rödu.", "target": "Meie korteris on magamistuba, elutuba, köök, WC, saun ja suur rõdu."}
+{"input": "Magamistoas on lai voodi, kus magame kolmekesi.", "target": "Magamistoas on lai voodi, kus magame kolmekesi."}
+{"input": "Kolmandena voodis on meie armas koer George.", "target": "Kolmandana on voodis meie armas koer George."}
+{"input": "Magamistoas on ka arvutilaud, mille taga Toni istub kogu aja, riidekapp ja öökapp.", "target": "Magamistoas on ka arvutilaud, mille taga istub Toni kogu aja, ning riidekapp ja öökapp."}
+{"input": "Magamistoas on ka arvutilaud, mille taga Toni istub kogu aja, riidekapp ja öökapp.", "target": "Magamistoas on ka arvutilaud, mille taga Toni kogu aeg istub, ja lisaks riidekapp ja öökapp."}
+{"input": "Magamistoas on ka arvutilaud, mille taga Toni istub kogu aja, riidekapp ja öökapp.", "target": "Magamistoas on ka arvutilaud, mille taga Toni kogu aeg istub, ning lisaks riidekapp ja öökapp."}
+{"input": "Magamistoa riidekapp on täis Toni riideid ja öökapp on täis minu kosmeetikaid.", "target": "Magamistoa riidekapp on täis Toni riideid ja öökapp on täis minu kosmeetikat."}
+{"input": "Minu riided on esikus olevas kapis.", "target": "Minu riided on esiku kapis."}
+{"input": "Minu riided on esikus olevas kapis.", "target": "Minu riided on esikus olevas kapis."}
+{"input": "Köögis on kaunid kapid, mis on täis nõusid.", "target": "Köögis on kaunid kapid, mis on täis nõusid."}
+{"input": "Meil on nii palju nõusid, et on raske nendele kohta leida.", "target": "Meil on nii palju nõusid, et on raske nendele kohta leida."}
+{"input": "Köögis on söögilaud nelja tooliga.", "target": "Köögis on söögilaud nelja tooliga."}
+{"input": "Köök on väike ja sellepärast on kõik hästi käe- jala juures.", "target": "Köök on väike ja sellepärast on kõik hästi käe-jala juures."}
+{"input": "Elutoas on punast värvi suur ja pehme nurgadiivan.", "target": "Elutoas on punast värvi suur ja pehme nurgadiivan."}
+{"input": "Diivanil on hea istuda ja samuti mahuvad meie kõik külalised sinna istuma.", "target": "Diivanil on hea istuda ja samuti mahuvad kõik meie külalised sinna istuma."}
+{"input": "Diivanil on hea istuda ja samuti mahuvad meie kõik külalised sinna istuma.", "target": "Diivanil on hea istuda ja samuti mahuvad kõik meie külalised sinna ära."}
+{"input": "Meil on elutoas palju lilli, millest hoolitseme hästi.", "target": "Meil on elutoas palju lilli, mille eest hoolitseme hästi."}
+{"input": "Meil kasvavad kõik lilled hästi.", "target": "Meil kasvavad kõik lilled hästi."}
+{"input": "Elutoas on ka diivanilaud ja suur televiisor.", "target": "Elutoas on ka diivanilaud ja suur televiisor."}
+{"input": "Esikus on kummut, kus on minu raamatud.", "target": "Esikus on kummut, kus on minu raamatud."}
+{"input": "Esikus on meie korteri ainuke peegel.", "target": "Esikus on meie korteri ainuke peegel."}
+{"input": "Esikus on ka kapp, kus on meie tolmuimeja.", "target": "Esikus on ka kapp, kus on meie tolmuimeja."}
+{"input": "Koristame iga nädal, sest meil on palju vaipasid ja koerast tuleb karvu.", "target": "Koristame igal nädalal, sest meil on palju vaipasid ja koerast tuleb karvu."}
+{"input": "Meie kodu on meile armas, kuigi se on väike.", "target": "Meie kodu on meile armas, kuigi see on väike."}
+{"input": "Ma elan Hervannas suures korrumajas.", "target": "Ma elan Hervannas suures korrusmajas."}
+{"input": "Siin elab 700 üliõpilast.", "target": "Siin elab 700 üliõpilast."}
+{"input": "Elan \" Toasi \" korteris.", "target": "Elan \" Toasi \" korteris."}
+{"input": "Elan \" Toasi \" korteris.", "target": "Elan Toasi korteris."}
+{"input": "Kui olen eesti keelt õppinud, on see nimi uue sisu saanud.", "target": "Kui olen eesti keelt õppinud, on see nimi uue sisu saanud."}
+{"input": "Minu kodu ei ole suur.", "target": "Minu kodu ei ole suur."}
+{"input": "See on viiskümmendkaks ruutmeetrit, aga elan koos teise üliõpilasega.", "target": "See on viiskümmend kaks ruutmeetrit, aga elan koos teise üliõpilasega."}
+{"input": "Ta õpib Hervanta ülikoolis.", "target": "Ta õpib Hervanta ülikoolis."}
+{"input": "Kodus on kaks toa, kaks vannitoa ja köök.", "target": "Kodus on kaks tuba, kaks vannituba ja köök."}
+{"input": "Mul on siin vanu mööbleid.", "target": "Mul on siin vana mööblit."}
+{"input": "Mul on siin vanu mööbleid.", "target": "Mul on siin vanu mööbliesemeid."}
+{"input": "Ma armastan retrot.", "target": "Ma armastan retrot."}
+{"input": "Roheline peegel ja punane, ümmargune laualamp on 70ndailt aastailt.", "target": "Roheline peegel ja punane ümmargune laualamp on 70ndatest."}
+{"input": "Roheline peegel ja punane, ümmargune laualamp on 70ndailt aastailt.", "target": "Roheline peegel ja punane ümmargune laualamp on 70ndaist."}
+{"input": "Roheline peegel ja punane, ümmargune laualamp on 70ndailt aastailt.", "target": "Roheline peegel ja punane ümmargune laualamp on 70. aastatest."}
+{"input": "Roheline peegel ja punane, ümmargune laualamp on 70ndailt aastailt.", "target": "Roheline peegel ja punane ümmargune laualamp on 70. aastaist."}
+{"input": "Punane laud ja toolid on kolmkümmend aastat vana.", "target": "Punane laud ja toolid on kolmkümmend aastat vanad."}
+{"input": "Mul on söögilaud ja kirjutuslaud.", "target": "Mul on söögilaud ja kirjutuslaud."}
+{"input": "Vanu mööbleid ostan vanakraamiturgust ja saan söbradelt ja vanemadelt.", "target": "Vana mööblit ostan vanakraamiturult ja saan sõpradelt ja vanematelt."}
+{"input": "Vanu mööbleid ostan vanakraamiturgust ja saan söbradelt ja vanemadelt.", "target": "Vanu mööbliesemeid ostan vanakraamiturult ja saan sõpradelt ja vanematelt."}
+{"input": "Olen ostanud lilled.", "target": "Olen ostnud lilled."}
+{"input": "Olen ostanud lilled.", "target": "Olen ostnud lilli."}
+{"input": "Lilled on laudal.", "target": "Lilled on laual."}
+{"input": "Tellin ajalehte, Helsingin Sanomat.", "target": "Tellin ajalehte Helsingin Sanomat."}
+{"input": "Õpin ajakirjandust, seetõttu mul on palju, palju lehte.", "target": "Õpin ajakirjandust, seetõttu mul on palju, palju lehti."}
+{"input": "Õpin ajakirjandust, seetõttu mul on palju, palju lehte.", "target": "Õpin ajakirjandust, mistõttu on mul palju - palju lehti."}
+{"input": "Mul ei ole palju raamatud.", "target": "Mul ei ole palju raamatuid."}
+{"input": "Laenan nad raamatukogust.", "target": "Laenan nad raamatukogust."}
+{"input": "Laenan nad raamatukogust.", "target": "Laenan neid raamatukogust."}
+{"input": "Mulle meeldib sõpradele süüa teha väikes köögis.", "target": "Mulle meeldib väikses köögis sõpradele süüa teha."}
+{"input": "Mul ei ole kassi ja koera, aga ma tahtiksin koera.", "target": "Mul ei ole kassi ja koera, aga ma tahaksin koera."}
+{"input": "Mul ei ole kassi ja koera, aga ma tahtiksin koera.", "target": "Mul ei ole kassi ega koera, aga ma tahaksin koera."}
+{"input": "Asun Hervantas poiss-sõberga ja koeraga.", "target": "Elan Hervantas poiss-sõbra ja koeraga."}
+{"input": "Minu kodu on ilus ja hele.", "target": "Minu kodu on ilus ja hele."}
+{"input": "Kodus on neli tuba: esiku, elutuba, söögituba ja magamistuba.", "target": "Kodus on neli tuba: esik, elutuba, söögituba ja magamistuba."}
+{"input": "Esiku on väike.", "target": "Esik on väike."}
+{"input": "Siin on riidenagi, pruun kummut ja koera magamiskoht.", "target": "Siin on riidenagi, pruun kummut ja koera magamiskoht."}
+{"input": "Põrandal on kirju vaip.", "target": "Põrandal on kirju vaip."}
+{"input": "Seinal on kaks pilti.", "target": "Seinal on kaks pilti."}
+{"input": "Mantelid, kindad ja mütsid on korras riiderammis.", "target": "Mantlid, kindad ja mütsid on korralikult riideraamis."}
+{"input": "Kingad on rivis põrandal.", "target": "Kingad on rivis põrandal."}
+{"input": "Kingad on rivis põrandal.", "target": "Kingad on põrandal rivis."}
+{"input": "Kui kodus oleme on meie võtmed kummuti peal.", "target": "Kui kodus oleme, on meie võtmed kummuti peal."}
+{"input": "Elutoas on palju ruumi.", "target": "Elutoas on palju ruumi."}
+{"input": "Siin on palju mööblit: on televiisor, kaks tugitooli, diivan, kirjutuslaud, raamaturiiul ja kaks tooli.", "target": "Siin on palju mööblit: on televiisor, kaks tugitooli, diivan, kirjutuslaud, raamaturiiul ja kaks tooli."}
+{"input": "Koera mängib põrandal suure vaipa peal.", "target": "Koer mängib põrandal suure vaiba peal."}
+{"input": "Raamaturiiulil on palju raamatud kunas õpin kirjandust ülikoolis.", "target": "Raamaturiiulil on palju raamatuid, kuna õpin ülikoolis kirjandust."}
+{"input": "Kirjutuslaual on pliiatsid ja arvuti.", "target": "Kirjutuslaual on pliiatsid ja arvuti."}
+{"input": "Töötan palju arvutiga, aga poiss-sõber mängib arvutiga.", "target": "Töötan palju arvutiga, aga poiss-sõber mängib arvutiga."}
+{"input": "Elutoa teisel seinal on seinakell ja teise seina juures on diivan.", "target": "Elutoa teisel seinal on seinakell ja teise seina juures on diivan."}
+{"input": "Õhtul istume sinisel diivanil ja vaatame televiisorit.", "target": "Õhtul istume sinisel diivanil ja vaatame televiisorit."}
+{"input": "Kui sõbrad tulevad käima, istume kõik elutoas ja ajame juttu.", "target": "Kui sõbrad tulevad külla, istume kõik elutoas ja ajame juttu."}
+{"input": "Kui sõbrad tulevad käima, istume kõik elutoas ja ajame juttu.", "target": "Kui sõbrad külas käivad, istume kõik elutoas ja ajame juttu."}
+{"input": "Meiel on üheksakümmend kaks cd-plaati elutoas.", "target": "Meil on elutoas üheksakümmend kaks CD-plaati."}
+{"input": "Armastame ja kuulame muusikat sageli.", "target": "Armastame ja kuulame muusikat sageli."}
+{"input": "Söögituba on minul tähtis kunas armastan kokandust.", "target": "Söögituba on mulle tähtis, kuna armastan kokandust."}
+{"input": "Söögituba on minul tähtis kunas armastan kokandust.", "target": "Söögituba on minule tähtis, kuna armastan kokandust."}
+{"input": "Hommikul istume söögilaua taga, sööme putru ja joome teed või kohvi.", "target": "Hommikul istume söögilaua taga, sööme putru ja joome teed või kohvi."}
+{"input": "Laual on punane laudlina ja põrandal on punane vaip.", "target": "Laual on punane laudlina ja põrandal on punane vaip."}
+{"input": "Samuti kated on punased.", "target": "Samuti on katted punased."}
+{"input": "Samuti kated on punased.", "target": "Katted on samuti punased."}
+{"input": "Söögitoas on veel kaks tooli, kaks taburetti, kohvimasin, ja suur seinakapp.", "target": "Söögitoas on veel kaks tooli, kaks taburetti, kohvimasin ja suur seinakapp."}
+{"input": "Külmkapis ei ole mooni, ainult valgus.", "target": "Külmkapis ei ole moona, ainult valgus."}
+{"input": "Magamistoas ei ole palju mööblit.", "target": "Magamistoas ei ole palju mööblit."}
+{"input": "On ainult voodi, kaks valget öölauda ja riidekapp.", "target": "On ainult voodi, kaks valget öökappi ja riidekapp."}
+{"input": "Voodil on mõnus tunnike magada ja lugeda.", "target": "Voodil on mõnus tunnike magada ja lugeda."}
+{"input": "Ma armastan minu kodu!", "target": "Ma armastan enda kodu!"}
+{"input": "Ma armastan minu kodu!", "target": "Ma armastan oma kodu!"}
+{"input": "Minu parim sõber asub Järvenpääs.", "target": "Minu parim sõber elab Järvenpääs."}
+{"input": "Tema on kakskümmend neli aastat vana ja töötab rauakauplus.", "target": "Tema on kakskümmend neli aastat vana ja töötab rauakaupluses."}
+{"input": "Tema on kakskümmend neli aastat vana ja töötab rauakauplus.", "target": "Ta on kakskümmend neli aastat vana ja töötab rauakaupluses."}
+{"input": "Tema on pikk ja sale.", "target": "Tema on pikk ja sale."}
+{"input": "Tema on pikk ja sale.", "target": "Ta on pikk ja sale."}
+{"input": "Tal on lühikesed, heledad juuksed.", "target": "Tal on lühikesed heledad juuksed."}
+{"input": "Tema on tavaliselt sportlikult riides.", "target": "Ta on tavaliselt sportlikult riides."}
+{"input": "Mina olen minu sõbraga vanab sõbrad.", "target": "Meie oleme enda sõbraga vanad sõbrad."}
+{"input": "Mina olen minu sõbraga vanab sõbrad.", "target": "Meie oleme oma sõbraga vanad sõbrad."}
+{"input": "Mina olen minu sõbraga vanab sõbrad.", "target": "Me oleme enda sõbraga vanad sõbrad."}
+{"input": "Mina olen minu sõbraga vanab sõbrad.", "target": "Me oleme oma sõbraga vanad sõbrad."}
+{"input": "Me käisime kunagi koos koolis.", "target": "Me käisime kunagi koos koolis."}
+{"input": "Minu sõbra on väga tore ja rõõmsameelne inimene.", "target": "Minu sõber on väga tore ja rõõmsameelne inimene."}
+{"input": "Me oleme väga erinevad aga me ei oska enam hästi teineteiseta toime tulla.", "target": "Me oleme väga erinevad, aga me ei oska enam hästi teineteiseta toime tulla."}
+{"input": "Ma tunnen temast puudust, sest tema nii kaugel elab.", "target": "Ma tunnen temast puudust, sest ta elab nii kaugel."}
+{"input": "Minu õde on kolmkümmend kaheksa aastat vana.", "target": "Minu õde on kolmkümmend kaheksa aastat vana."}
+{"input": "Ta elab Kotkas ja tal on mees ja kaks last.", "target": "Ta elab Kotkas ja tal on mees ja kaks last."}
+{"input": "Minu õdel on pruunid silmad ja pruunid, lühikised juuksed.", "target": "Minu õel on pruunid silmad ja pruunid lühikesed juuksed."}
+{"input": "Tema on keskpikk ja me sannanedame teine teist, aga ma olen sale ja õde on tüse.", "target": "Tema on keskmiselt pikk ja me sarnaneme teineteisega, aga ma olen sale ja õde on tüse."}
+{"input": "Tema on keskpikk ja me sannanedame teine teist, aga ma olen sale ja õde on tüse.", "target": "Tema on keskmise pikkusega ja me sarnaneme teineteisega, aga mina olen sale ja õde on tüse."}
+{"input": "Ta ei riides moodsalt.", "target": "Ta ei riietu moodsalt."}
+{"input": "Ta ei riides moodsalt.", "target": "Ta ei käi moodsalt riides."}
+{"input": "Õde on emotsionaalne ja energiline.", "target": "Õde on emotsionaalne ja energiline."}
+{"input": "Ometi tema on mõnevõrra tagasihoidlik.", "target": "Ometi on ta mõnevõrra tagasihoidlik."}
+{"input": "Ta on rõõmsameelne inimine, aga mõnikord tal läheb närvi.", "target": "Ta on rõõmsameelne inimene, aga mõnikord ta läheb närvi."}
+{"input": "Ta on rõõmsameelne inimine, aga mõnikord tal läheb närvi.", "target": "Ta on rõõmsameelne inimene, aga mõnikord läheb ta närvi."}
+{"input": "Ma ei ole vaatanud televiisorit ega lugenud lehte.", "target": "Ma ei ole vaadanud televiisorit ega lugenud lehte."}
+{"input": "Ma ei ole vaatanud televiisorit ega lugenud lehte.", "target": "Ma ei ole vaadanud televiisorit ega lugenud lehti."}
+{"input": "Ma ei tea, kas maailmas on juhtunud midagi tähtis.", "target": "Ma ei tea, kas maailmas on midagi tähtsat juhtunud."}
+{"input": "Ma ei tea, kas maailmas on juhtunud midagi tähtis.", "target": "Ma ei tea, kas maailmas on juhtunud midagi tähtsat."}
+{"input": "Laupäeval oli naistepäev.", "target": "Laupäeval oli naistepäev."}
+{"input": "Reede ja laupäev olid väga külmad päevad.", "target": "Reede ja laupäev olid väga külmad päevad."}
+{"input": "Reedel ja laupäevahommikul temperatuur oli vähemalt -10 kraadi.", "target": "Reedel ja laupäeva hommikul temperatuur oli oli temperatuur kraadi."}
+{"input": "Laupäevaõhtul oli vastik ilm: oli külm, kõva tuul ja sadasi lund ja vett.", "target": "Laupäeva õhtul oli vastik ilm: oli külm, kõva tuul ja sadas lund ja vihma."}
+{"input": "Nüüd ei sada ega ole külma.", "target": "Nüüd ei saja ega ole külm."}
+{"input": "Seal on soe.", "target": "Seal on soe."}
+{"input": "Finnairi lennukid hilinevad mõni korda päevas.", "target": "Finnairi lennukid hilinevad mõne korra päevas."}
+{"input": "Saabumine näiteks Jaapani ja Hiina on hilinud ühe päeva.", "target": "Saabumine näiteks Jaapanist ja Hiinast on hilinenud ühe päeva."}
+{"input": "Saabumine näiteks Jaapani ja Hiina on hilinud ühe päeva.", "target": "Saabumine näiteks Jaapanist ja Hiinast on hilinenud ühe päeva võrra."}
+{"input": "Hilinemine johtub siit et lennukis on suur viga ja parandus ei juhtu ruttu.", "target": "Hilinemine johtub sellest, et lennukil on suur viga ja parandamine ei toimu ruttu."}
+{"input": "Mulle meeldib sporti.", "target": "Mulle meeldib sport."}
+{"input": "Mulle meeldib sporti.", "target": "Mulle meeldib teha sporti."}
+{"input": "Mina käin peaaegu iga päev jõusaalis või aeroobikas.", "target": "Ma käin peaaegu iga päev jõusaalis või aeroobikas."}
+{"input": "Mina käin peaaegu iga päev jõusaalis või aeroobikas.", "target": "Mina käin peaaegu iga päev jõusaalis või aeroobikas."}
+{"input": "Suviti tegelen palju tervisejooksu.", "target": "Suviti tegelen palju tervisejooksuga."}
+{"input": "Varem käisin ratsutamas.", "target": "Varem käisin ratsutamas."}
+{"input": "Mul oli oma hobune.", "target": "Mul oli oma hobune."}
+{"input": "Ma olen spordihuviline.", "target": "Ma olen spordihuviline."}
+{"input": "Mulle meeldivad jäähoki ja jääpall.", "target": "Mulle meeldivad jäähoki ja jääpall."}
+{"input": "Mu favoriit võistkond on kärpät.", "target": "Mu lemmik võistkond on Kärpät."}
+{"input": "Käin tihti kinos.", "target": "Käin tihti kinos."}
+{"input": "Ma kogun ka filme.", "target": "Ma kogun ka filme."}
+{"input": "Mul on neid umbes kaheksasada.", "target": "Mul on neid umbes kaheksasada."}
+{"input": "Kõige parem film on The Silence of the Lambs.", "target": "Kõige parem film on \" The Silence of the Lambs. \""}
+{"input": "Kell oli pool kaheksa.", "target": "Kell oli pool kaheksa."}
+{"input": "Ma vaatasin televiisorit kui keegi helistas kella minu ukse taga.", "target": "Ma vaatasin televiisorit, kui keegi helistas minu ukse taga kella."}
+{"input": "Ma vaatasin televiisorit kui keegi helistas kella minu ukse taga.", "target": "Ma vaatasin televiisorit, kui keegi minu ukse taga kella helistas."}
+{"input": "Seal oli võõras naine.", "target": "Seal oli võõras naine."}
+{"input": "\" Vabandage, et ma tülitan.", "target": "\" Vabandage, et ma tülitan."}
+{"input": "Ma olen teie uus naaber.", "target": "Ma olen teie uus naaber."}
+{"input": "Kas ma saaksin teilt suhkruit laenata? \" ta küsis.", "target": "Kas ma saaksin teilt suhkrut laenata? \" ta küsis."}
+{"input": "\" Ma teen pannkooke aga mul ei olnud suhkruit. \"", "target": "\" Ma teen pannkooke, aga mul ei olnud suhkrut. \""}
+{"input": "Ma laenasin naabrile suhkruit.", "target": "Ma laenasin naabrile suhkrut."}
+{"input": "Naine tänas ja läks ära.", "target": "Naine tänas ja läks ära."}
+{"input": "Pool üheksal uksekell helises jälle.", "target": "Pool üheksa helises uksekell jälle."}
+{"input": "Ukse taga oli see sama naine.", "target": "Ukse taga oli see sama naine."}
+{"input": "Seekord ta kutsus pannkooke sööma.", "target": "Seekord kutsus ta pannkooke sööma."}
+{"input": "Seekord ta kutsus pannkooke sööma.", "target": "Seekord ta kutsus pannkooke sööma."}
+{"input": "Käisin vaatamas fotonäitust eesti loodusest.", "target": "Käisin vaatamas fotonäitust Eesti loodusest."}
+{"input": "Minule meeldib mõnigi neist fotoist.", "target": "Minule meeldib nii mõnigi neist fotodest."}
+{"input": "Kõige ilusam oli ikkagi foto kelle nimi oli \" Kahekesi vihmasajus \".", "target": "Kõige ilusam oli ikkagi foto, mille nimi oli \" Kahekesi vihmasajus \"."}
+{"input": "Fotode põhjusel Eesti loodus on väga samasugune kui Soome loodus.", "target": "Fotode põhjal on Eesti loodus väga sarnane Soome loodusega."}
+{"input": "Eelkõige mulle meeldib suvest palju, kuna see on puhkus ja ilm on soe, kus saab puhata pikka aega ja lõõgastuda korralikult.", "target": "Eelkõige meeldib mulle suvi, kuna siis on puhkus ja ilm on soe, saab pikka aega korralikult lõõgastuda ja puhata."}
+{"input": "Eelkõige mulle meeldib suvest palju, kuna see on puhkus ja ilm on soe, kus saab puhata pikka aega ja lõõgastuda korralikult.", "target": "Eelkõige meeldib mulle suvi, kuna siis on puhkus ja ilm on soe, saab pikka aega puhata ja korralikult lõõgastuda."}
+{"input": "Suvi on juba üsna lähedal.", "target": "Suvi on juba üsna lähedal."}
+{"input": "Soome suvi on täis igasugust mönus nähtavust, tegemist ja kogemist.", "target": "Soome suvi on täis igasugust mõnusat nägemist, tegemist ja kogemist."}
+{"input": "Aga mina kavatsen olla hea meelega seal ajal kodumaal, kus on võimalik meeldivat vähe aega sugulastega.", "target": "Aga mina kavatsen olla hea meelega sel ajal kodumaal, kus on võimalik veeta meeldivat vaheaega sugulastega."}
+{"input": "Aga mina kavatsen olla hea meelega seal ajal kodumaal, kus on võimalik meeldivat vähe aega sugulastega.", "target": "Aga mina kavatsen olla hea meelega sel ajal kodumaal, kus on võimalik sugulastega natuke meeldivalt aega veeta veeta."}
+{"input": "Aga mina kavatsen olla hea meelega seal ajal kodumaal, kus on võimalik meeldivat vähe aega sugulastega.", "target": "Aga mina kavatsen olla hea meelega sel ajal kodumaal, kus on võimalik sugulastega natukene meeldivalt aega veeta veeta."}
+{"input": "Juuni ja koos sellega ka puhkuse ühtlustuvad lausa ähvardav kiirusega, mis on peaaegu kõigile ilouutinen.", "target": "Juuni ja koos sellega ka puhkused lähenevad lausa ähvardava kiirusega, mis on peaaegu kõigile rõõmu-uudis."}
+{"input": "Juuni ja koos sellega ka puhkuse ühtlustuvad lausa ähvardav kiirusega, mis on peaaegu kõigile ilouutinen.", "target": "Juuni ja koos sellega ka puhkused lähenevad lausa ähvardava kiirusega, mis on peaaegu kõigile rõõmustav."}
+{"input": "Vietän tund aega koos sõpradega väljas hengaten.", "target": "Veedan tund aega koos sõpradega väljas hängides."}
+{"input": "Vietän tund aega koos sõpradega väljas hengaten.", "target": "Veedan tund aega koos sõpradega väljas uidates."}
+{"input": "Käesoleva õpingute lõpus, et ma olen kavatsenud käia välismaal, eriti kodumaal Türgis.", "target": "Käesolevate õpingute lõpus olen ma kavatsenud käia välismaal, eriti kodumaal Türgis."}
+{"input": "Vähemalt praegune kava tundub, et minnakse kuhugi.", "target": "Vähemalt praeguse kava järgi tundub, et minnakse kuhugi."}
+{"input": "Kui seotuna kodumaale saab olema palju ära teha.", "target": "Kui satun kodumaale, saab olema palju ära teha."}
+{"input": "Tegelikult ma tahan ujuda meres, kus saab nautida ainult päikest ja ka sölta.", "target": "Tegelikult ma tahan ujuda meres, kus saab nautida ainult päikest, ja ka ringi sõita."}
+{"input": "Tegelikult ma tahan ujuda meres, kus saab nautida ainult päikest ja ka sölta.", "target": "Tegelikult tahan ma ujuda meres, kus saab nautida ainult päikest, ja ka ringi sõita."}
+{"input": "Kui ainult jöuaks on hea lahkuda, käiksime.", "target": "Kui ainult jõuaks, oleks hea lahkuda."}
+{"input": "Seega söpradega ma tahan olla väljäs kuigi mängivad meeldivat vörkpall.", "target": "Seega ma tahan sõpradega väljas olla ja võrkpalli mängida."}
+{"input": "Ma tahan käia inimestega juuni messidel.", "target": "Ma tahan käia inimestega juunis messidel."}
+{"input": "St kavatsen teha ekskursioone.", "target": "St kavatsen teha ekskursioone."}
+{"input": "Sel suvel tutvud ka uute inimestega, kes olid enne teadmata.", "target": "Sel suvel tutvun ka uute inimestega, kes olid enne teadmata."}
+{"input": "Sel suvel tutvud ka uute inimestega, kes olid enne teadmata.", "target": "Sel suvel tutvun ka uute inimestega, keda ma enne ei teadnud."}
+{"input": "Sel suvel tutvud ka uute inimestega, kes olid enne teadmata.", "target": "Sel suvel tutvun ka uute inimestega, keda ma enne ei tundnud."}
+{"input": "Aga söprade abil kavatseme külastada shoppailemasa väga palju.", "target": "Aga sõpradega kavatseme külastada väga palju poode."}
+{"input": "Seal kodumaal meeldiva rannikul tahaksin köndida kogu aeg.", "target": "Seal kodumaa meeldival rannikul tahaksin kõndida kogu aeg."}
+{"input": "Seal kodumaal meeldiva rannikul tahaksin köndida kogu aeg.", "target": "Seal kodumaa meeldival rannikul tahaksin kogu aeg kõndida."}
+{"input": "Lühidalt öeldes ma tahan veeta puhkusepäevade täieliklut.", "target": "Lühidalt öeldes tahan ma veeta täielikud puhkusepäevad."}
+{"input": "Lühidalt öeldes ma tahan veeta puhkusepäevade täieliklut.", "target": "Lühidalt öeldes tahan ma puhkusepäevadest viimast võtta."}
+{"input": "Türgis ma ka piip paigutada imetlema vaatamisväärsusi.", "target": "Türgis pean ma ka minema imetlema vaatamisväärsusi."}
+{"input": "Türgis ma ka piip paigutada imetlema vaatamisväärsusi.", "target": "Türgis pean ma ka vaatamisväärsusi imetlema minema vaatamisväärsusi."}
+{"input": "Samalla ajal toimub kindlasti pikini kodanikel.", "target": "Samal ajal toimub kodanikel kindlasti piknik."}
+{"input": "Samalla ajal toimub kindlasti pikini kodanikel.", "target": "Samal ajal toimub kohanikel kindlasti piknik."}
+{"input": "Ka traditsioonlised toidud saavad maitseb äärmiselt maitsvaid alt kui kunagi varem.", "target": "Ka traditsioonilised toidud maitsevad paremini kui kunagi varem."}
+{"input": "Sel suvel olen kavatsenud käia filmis palju, kui ainult önnestub.", "target": "Sel suvel olen kavatsenud käia palju kinos, kui ainult õnnestub."}
+{"input": "Sisenedes tagasi soome minu on kavatsus valmistada just järgmise l öppeaastal öppida.", "target": "Saabudes tagasi Soome, on minu kavatsus valmistuda just järgmisel õppeaastal õppima."}
+{"input": "Kui jöuan välismaal puhkuse järel saan minna löpuks tööle.", "target": "Kui välismaa puhkuse järel jõuan, saan lõpuks tööle minna."}
+{"input": "Suvel ma ei ela Jyväskyläs, aga ma elan minu pere ühes teises linnas.", "target": "Suvel ma ei ela Jyväskyläs, aga ma elan enda perega ühes teises linnas."}
+{"input": "Suvel ma ei ela Jyväskyläs, aga ma elan minu pere ühes teises linnas.", "target": "Suvel ma ei ela Jyväskyläs, aga ma elan oma perega ühes teises linnas."}
+{"input": "Suvel ma ei ela Jyväskyläs, aga ma elan minu pere ühes teises linnas.", "target": "Suvel ma ei ela Jyväskyläs, vaid ma elan enda perega ühes teises linnas."}
+{"input": "Suvel ma ei ela Jyväskyläs, aga ma elan minu pere ühes teises linnas.", "target": "Suvel ma ei ela Jyväskyläs, vaid ma elan oma perega ühes teises linnas."}
+{"input": "Ma elan kodupaikal sest et sain tööt sealt.", "target": "Ma elan kodupaigas, sest et sain sealt tööd."}
+{"input": "Ka veedan ma nats puhkust, kunas suvel minu tuttav pere Itaaliast tule Soome külastada kaheks nädalaks!", "target": "Ka veedan ma natuke puhkust, kuna suvel tuleb minu tuttav pere Itaaliast kaheks nädalaks Soome külastama!"}
+{"input": "Ka veedan ma nats puhkust, kunas suvel minu tuttav pere Itaaliast tule Soome külastada kaheks nädalaks!", "target": "Ka naudin ma natuke puhkust, kuna suvel tuleb minu tuttav pere Itaaliast kaheks nädalaks Soome külla!"}
+{"input": "Ühes teeme palju - sõidame autoga piki Soomee, ujutame Päijänne-järves, sööme soomaist toita, käime lõbustusparkis...", "target": "Ühes teeme palju - sõidame autoga mööda Soomet, ujume Päijänne järves, sööme soomemaist toitu, käime lõbustuspargis..."}
+{"input": "Ühes teeme palju - sõidame autoga piki Soomee, ujutame Päijänne-järves, sööme soomaist toita, käime lõbustusparkis...", "target": "Ühes teeme palju - sõidame autoga mööda Soomet ringi, ujume Päijänne järves, sööme soome toitu, käime lõbustuspargis..."}
+{"input": "Suvel Soomes päike tõuseb vara ja läheb looja hilja.", "target": "Soomes tõuseb päike suvel vara ja läheb looja hilja."}
+{"input": "See on tuttav perele uus vaade!", "target": "See on tuttavate perele uus vaade!"}
+{"input": "Suvel on samuti minu sünnipäev.", "target": "Suvel on samuti minu sünnipäev."}
+{"input": "Ma veedan minu sünnipäeva minu sõpradega koos.", "target": "Ma veedan enda sünnipäeva sõpradega koos."}
+{"input": "Ma veedan minu sünnipäeva minu sõpradega koos.", "target": "Ma veedan oma sünnipäeva sõpradega koos."}
+{"input": "Sööme erinevata \" suvihõrgutis \", näiteks värskesit maasikasit, ja mineme randa.", "target": "Sööme erinevaid suvehõrgutisi, näiteks värskeid maasikaid, ja lähme randa."}
+{"input": "Õhtul sööme sadamas einelaudis.", "target": "Õhtul sööme sadamas einelauas."}
+{"input": "Loodetavasti suvel ei sadada tublisti aga ilm on hea ja päike paista iga päev!", "target": "Loodetavasti ei saja suvel tublisti, vaid ilm on hea ja päike paistab iga päev!"}
+{"input": "Loodetavasti suvel ei sadada tublisti aga ilm on hea ja päike paista iga päev!", "target": "Loodetavasti suvel eriti ei saja, vaid ilm on hea ja päike paistab iga päev!"}
+{"input": "Suvel mulle meeldib puhata.", "target": "Suvel mulle meeldib puhata."}
+{"input": "Suvel mulle meeldib puhata.", "target": "Suvel meeldib mulle puhata."}
+{"input": "Ma vietän aega suvilas ja naudin suvest.", "target": "Ma veedan aega suvilas ja naudin suve."}
+{"input": "Olen kogu päeva laisk.", "target": "Olen kogu päeva laisk."}
+{"input": "Ma loen palju romaane ja magan kaua.", "target": "Ma loen palju romaane ja magan kaua."}
+{"input": "Kui on liiga kuum ma makaan rannas, võtan päikest ja uin järves.", "target": "Kui on liiga kuum, siis ma magan rannas, võtan päikest ja ujun järves."}
+{"input": "Kui on liiga kuum ma makaan rannas, võtan päikest ja uin järves.", "target": "Kui on liiga kuum, magan rannas, võtan päikest ja ujun järves."}
+{"input": "Kui on liiga kuum ma makaan rannas, võtan päikest ja uin järves.", "target": "Kui on liiga kuum, magan ma rannas, võtan päikest ja ujun järves."}
+{"input": "Mulle meeldib ka saun järve ääres.", "target": "Mulle meeldib ka saun järve ääres."}
+{"input": "Linnas ma istun terras ja joon siider.", "target": "Linnas ma istun terrassil ja joon siidrit."}
+{"input": "Linnas ma istun terras ja joon siider.", "target": "Linnas istun ma terras ja joon siidrit."}
+{"input": "Suvel mulle meeldib reisida Soomes, eriti Lapimaal, aga juunis kui seal ei ole veel liiga palju sääskedega.", "target": "Suvel mulle meeldib reisida Soomes, eriti Lapimaal, aga juunis, kui seal ei ole veel liiga palju sääski."}
+{"input": "Suvel mulle meeldib reisida Soomes, eriti Lapimaal, aga juunis kui seal ei ole veel liiga palju sääskedega.", "target": "Suvel meeldib mulle reisida Soomes, eriti Lapimaal, aga juunis, kui seal ei ole veel liiga palju sääski."}
+{"input": "Mulle meeldis väga seda raamatud lugeda.", "target": "Mulle meeldis väga seda raamatut lugeda."}
+{"input": "See oli minu jaoks mõjuv ning vaimustav.", "target": "See oli minu jaoks mõjuv ning vaimustav."}
+{"input": "See oli minu jaoks mõjuv ning vaimustav.", "target": "See oli minu jaoks mõjuv ja vaimustav."}
+{"input": "Algus oli natuke raske aga kui edasi lugesin, hakkasin aru saama ja siis oli tore.", "target": "Algus oli natuke raske, aga kui edasi lugesin, hakkasin aru saama ja siis oli tore."}
+{"input": "Arvan, et Andrus Kivirähk oskas hästi pildistada kuidas võib-olla elati muinasel ajal Eestis ning kuidas ristiusk eestlaste elusse mõjus.", "target": "Arvan, et Andrus Kivirähk oskas hästi kujutada, kuidas võib-olla elati muinasajal Eestis ning kuidas ristiusk eestlaste elusid mõjutas."}
+{"input": "Arvan, et Andrus Kivirähk oskas hästi pildistada kuidas võib-olla elati muinasel ajal Eestis ning kuidas ristiusk eestlaste elusse mõjus.", "target": "Arvan, et Andrus Kivirähk oskas hästi kujutada, kuidas võib-olla elati muinasajal Eestis ning kuidas ristiusk eestlaste elu mõjutas."}
+{"input": "Arvan, et Andrus Kivirähk oskas hästi pildistada kuidas võib-olla elati muinasel ajal Eestis ning kuidas ristiusk eestlaste elusse mõjus.", "target": "Arvan, et Andrus Kivirähk oskas hästi kujutada, kuidas võib-olla elati muistsel ajal Eestis ning kuidas ristiusk eestlaste elusid mõjutas."}
+{"input": "Arvan, et Andrus Kivirähk oskas hästi pildistada kuidas võib-olla elati muinasel ajal Eestis ning kuidas ristiusk eestlaste elusse mõjus.", "target": "Arvan, et Andrus Kivirähk oskas hästi kujutada, kuidas võib-olla elati muistsel ajal Eestis ning kuidas ristiusk eestlaste elu mõjutas."}
+{"input": "Mulle meeldis see et raamatus oli oma maailm ja oma reaalsus.", "target": "Mulle meeldis see, et raamatus oli oma maailm ja oma reaalsus."}
+{"input": "Mulle meeldis Leemeti mitmed seiklused ning üllatavad intriigi pööred.", "target": "Mulle meeldisid Leemeti mitmed seiklused ning üllatavad intriigi pöörded."}
+{"input": "Mulle meeldis Leemeti mitmed seiklused ning üllatavad intriigi pööred.", "target": "Mulle meeldisid Leemeti mitmed seiklused ning üllatavad intriigipöörded."}
+{"input": "Mulle meeldis Leemeti mitmed seiklused ning üllatavad intriigi pööred.", "target": "Mulle meeldisid Leemeti mitmed seiklused ning üllatavad intriigid ja pöörded."}
+{"input": "Mulle meeldis et Leemet rästikutega sõbraks sai ja oskas metsaloomadega räägida.", "target": "Mulle meeldis, et Leemet rästikutega sõbraks sai ja oskas metsloomadega rääkida."}
+{"input": "See oli ka tore kui Leemet Hiiet päästis ja nad armusid.", "target": "See oli ka tore, kui Leemet Hiie päästis ja nad armusid."}
+{"input": "Üllatusin kui Leemet oma vanaisa leidis, aga see enam mind ei hämmastanud kui vanaisa päästis Leemeti külameeste käsist.", "target": "Üllatusin, kui Leemet oma vanaisa leidis, aga see enam mind ei hämmastanud, kui vanaisa päästis Leemeti külameeste käest."}
+{"input": "Sain väga kurvameekseks ka, kui hundid tapsid Hiie ja just kui Leemet jälle oli õnnelik, suri Magdaleena ja tema poisikene ning Ints teiste rästikutega.", "target": "Muutusin ka väga kurvameelseks, kui hundid tapsid Hiie ja just, siis kui Leemet oli jälle õnnelik, suri Magdaleena ja tema poisikene ning Ints teiste rästikutega."}
+{"input": "Mulle ei meeldinud Leemeti seiklused vanaisaga raamatu lõpus, sest need olid natukene liialdavad.", "target": "Mulle ei meeldinud Leemeti seiklused vanaisaga raamatu lõpus, sest need olid natukene liialdatud."}
+{"input": "Arvan, et see suur täi ka oli natukene liialdav.", "target": "Arvan, et see suur täi oli ka natukene liialdatud."}
+{"input": "Ikkagi lugu oli väga huvitav sellest hoolimata et se oli ka kurb.", "target": "Ikkagi oli lugu väga huvitav sellest hoolimata, et see oli ka kurb."}
+{"input": "Oli väga tore Leemeti elu jälgida.", "target": "Oli väga tore Leemeti elu jälgida."}
+{"input": "Ma elan Tamperes.", "target": "Ma elan Tamperes."}
+{"input": "Ma elan mitmekorruselines majas kolmandal korrusel.", "target": "Ma elan mitmekorruselises majas kolmandal korrusel."}
+{"input": "Minu kodu on kahetoaline korter.", "target": "Mul on kahetoaline korter."}
+{"input": "Minu kodu on kahetoaline korter.", "target": "Minu kodu on kahetoaline korter."}
+{"input": "Mina ja minu poiss-sõber elame koos.", "target": "Mina ja minu poiss-sõber elame koos."}
+{"input": "Minu elutuba on väike.", "target": "Minu elutuba on väike."}
+{"input": "Siin on pruuni diivan ja punane tugitool.", "target": "Siin on pruun diivan ja punane tugitool."}
+{"input": "Siin on ka televiisor.", "target": "Siin on ka televiisor."}
+{"input": "Siin on ka televiisor ja valge sektsioonkapp.", "target": "Siin on ka televiisor ja valge sektsioonkapp."}
+{"input": "Põrandal on suur pruun vaip ja laes on lamp.", "target": "Põrandal on suur pruun vaip ja laes on lamp."}
+{"input": "Mina loen elutoas raamatut ja ajalehte.", "target": "Ma loen elutoas raamatut ja ajalehte."}
+{"input": "Mina loen elutoas raamatut ja ajalehte.", "target": "Mina loen elutoas raamatut ja ajalehte."}
+{"input": "Ma vaatan elutoas televiisorit.", "target": "Ma vaatan elutoas televiisorit."}
+{"input": "Kui ma televiisorit vaatan, ma istun diivanil.", "target": "Kui ma televiisorit vaatan, istun diivanil."}
+{"input": "Kui ma televiisorit vaatan, ma istun diivanil.", "target": "Kui ma vaatan televiisorit, istun ma diivanil."}
+{"input": "Minu magamistuba on valgusküllane ja ilus.", "target": "Minu magamistuba on valgusküllane ja ilus."}
+{"input": "Siin on suur säng, valge kummut ja väike pruun laud.", "target": "Siin on suur säng, valge kummut ja väike pruun laud."}
+{"input": "Minu magamistoas on ka suur valge riidekapp.", "target": "Minu magamistoas on ka suur valge riidekapp."}
+{"input": "Põrandal on suur pruun vaip.", "target": "Põrandal on suur pruun vaip."}
+{"input": "Mina magan ja loen raamatut minu magamistoas.", "target": "Ma magan ja loen raamatut enda magamistoas."}
+{"input": "Mina magan ja loen raamatut minu magamistoas.", "target": "Ma magan ja loen raamatut oma magamistoas."}
+{"input": "Mina magan ja loen raamatut minu magamistoas.", "target": "Mina magan ja loen raamatut enda magamistoas."}
+{"input": "Mina magan ja loen raamatut minu magamistoas.", "target": "Mina magan ja loen raamatut oma magamistoas."}
+{"input": "Minu köök on väike ja vana.", "target": "Minu köök on väike ja vana."}
+{"input": "Siin on sinised kappi ja suur külmkapp.", "target": "Siin on sinised kapid ja suur külmkapp."}
+{"input": "Minu köökis on väike pruun söögilaud ja kaks pruuni tooli.", "target": "Minu köögis on väike pruun söögilaud ja kaks pruuni tooli."}
+{"input": "Põrandal on valge vaip.", "target": "Põrandal on valge vaip."}
+{"input": "Ma teen köökis rooga.", "target": "Ma teen köögis rooga."}
+{"input": "Ma söön köökis iga päev.", "target": "Ma söön köögis iga päev."}
+{"input": "Minu vannituba on puhas ja uus.", "target": "Minu vannituba on puhas ja uus."}
+{"input": "Siin on valged seinad ja sinine põrand.", "target": "Siin on valged seinad ja sinine põrand."}
+{"input": "Siin on düšš, valamu ja pesumasin.", "target": "Siin on dušš, valamu ja pesumasin."}
+{"input": "Põrandal on väike valge vaip.", "target": "Põrandal on väike valge vaip."}
+{"input": "Ma kain vannitoas duši all ja pese pesu.", "target": "Ma käin vannitoas duši all ja pesen pesu."}
+{"input": "Ma armastan minu koju!", "target": "Ma armastan enda kodu!"}
+{"input": "Ma armastan minu koju!", "target": "Ma armastan oma kodu!"}
+{"input": "Minu on vanemad, Eeva ja Masi, ja üks vend Mika.", "target": "Mul on vanemad Eeva ja Masi ja üks vend Mika."}
+{"input": "Minu on vanemad, Eeva ja Masi, ja üks vend Mika.", "target": "Minul on vanemad Eeva ja Masi ja üks vend Mika."}
+{"input": "Minu on vanemad, Eeva ja Masi, ja üks vend Mika.", "target": "Minu vanemad on Eeva ja Masi ja mu vend on Mika."}
+{"input": "Minu ema Eeva on müüja hooldejaamil.", "target": "Minu ema Eeva on müüja hooldejaamas."}
+{"input": "Minu ema on viiskümne viis aastane.", "target": "Minu ema on viiekümne viie aastane."}
+{"input": "Minu isa Masi on toimetaja.", "target": "Minu isa Masi on toimetaja."}
+{"input": "Minu isa on kuuskümne aastane.", "target": "Minu isa on kuuekümneaastane."}
+{"input": "Minu vend Mika on autojuht.", "target": "Minu vend Mika on autojuht."}
+{"input": "Minu vend on kakskümne viis aastane.", "target": "Minu vend on kahekümne viie aastane."}
+{"input": "Minul on vaimustav vanemad ja lustlik vend.", "target": "Mul on vaimustavad vanemad ja lustlik vend."}
+{"input": "Minu emal on kolm venda ja üks öde.", "target": "Minu emal on kolm venda ja üks õde."}
+{"input": "Nemad asuvad Kesk-Soomes.", "target": "Nemad elavad Kesk-Soomes."}
+{"input": "Minu isal on nelj öde ja üks vend.", "target": "Minu isal on neli õde ja üks vend."}
+{"input": "Minu isa vend on surmud.", "target": "Minu isa vend on surnud."}
+{"input": "Üks minu onu on opetaja, toine käsitööline.", "target": "Üks minu onu on õpetaja, teine käsitööline."}
+{"input": "Üks minu onu on opetaja, toine käsitööline.", "target": "Üks mu onu on õpetaja, teine käsitööline."}
+{"input": "Üks tädi on pagar.", "target": "Üks tädi on pagar."}
+{"input": "Minul on kolm onu ja viis tädi.", "target": "Minul on kolm onu ja viis tädi."}
+{"input": "Minu isaisa ja isaema on surmud.", "target": "Minu isaisa ja isaema on surnud."}
+{"input": "Minu emaisa on surmud.", "target": "Minu emaisa on surnud."}
+{"input": "Minu emaema elad Kajaanis Kesk-Soomes.", "target": "Minu emaema elab Kajaanis Kesk-Soomes."}
+{"input": "Minu emaema on seitsekümne seitse aastane ja pensionil olev.", "target": "Minu emaema on seitsmekümne seitsme aastane ja pensionil."}
+{"input": "Mina ja ülikool.", "target": "Mina ja ülikool."}
+{"input": "Sellel aastal ma lõpetasin kool.", "target": "Sellel aastal lõpetasin ma kooli."}
+{"input": "Kõik suvel ma töötasin ehitajana.", "target": "Kogu suve töötasin ehitajana."}
+{"input": "Kaks aastat tagasi, ma lõpetasin muusikakooli, pärast ma tegelesin spordiga.", "target": "Kaks aastat tagasi lõpetasin ma muusikakooli, pärast tegelesin spordiga."}
+{"input": "Suvel lõppuni ma astusin Tallinna Tehnika ülikoolis mehannikase fakultetis.", "target": "Suve lõpus astusin ma Tallinna Tehnikaülikooli mehaanika fakulteeti."}
+{"input": "Ma astusin mehannikasse sest et mulle meeldib see eriala, mulle meeldin ka ehitaja fakultet aga ma astusin mehannikasse.", "target": "Ma astusin mehaanikasse, sest mulle meeldib see eriala. Mulle mulle meeldib ka ehitaja fakulteet, aga ma astusin mehaanikasse."}
+{"input": "Ma astusin mehannikasse sest et mulle meeldib see eriala, mulle meeldin ka ehitaja fakultet aga ma astusin mehannikasse.", "target": "Ma astusin mehaanikasse, sest mulle meeldib see eriala. Kuigi mulle meeldib ka ehitaja fakulteet, astusin ma mehaanikasse."}
+{"input": "TTÜ’s on palju huvitavaid erialad, palju minu sõbrad astusin energeetikusse fakultetis.", "target": "TTÜs on palju huvitavaid erialasid. Paljud minu sõbrad astusid energeetika fakulteeti."}
+{"input": "TTÜ’s on palju huvitavaid erialad, palju minu sõbrad astusin energeetikusse fakultetis.", "target": "TTÜ-s on palju huvitavaid erialasid. Paljud minu sõbrad astusid energeetika fakulteeti."}
+{"input": "Mulle meeldib õppida TTÜ’s, mulle meeldip inimesed kes õpivad koos minuga, mulle meeldin elada Tallinnas.", "target": "Mulle meeldib õppida TTÜs. Mulle mulle meeldivad inimesed, kes õpivad koos minuga. Mulle mulle meeldib elada Tallinnas."}
+{"input": "Mulle meeldib õppida TTÜ’s, mulle meeldip inimesed kes õpivad koos minuga, mulle meeldin elada Tallinnas.", "target": "Mulle meeldib õppida TTÜ-s. Mulle mulle meeldivad inimesed, kes õpivad koos minuga. Mulle mulle meeldib elada Tallinnas."}
+{"input": "Palju minu sõbrad õppivad TTU’s kolm või kaks aastat, nad aitavad mind.", "target": "Paljud minu sõbrad õpivad TTÜs kolmandat või teist aastat. Nad nad aitavad mind."}
+{"input": "Palju minu sõbrad õppivad TTU’s kolm või kaks aastat, nad aitavad mind.", "target": "Paljud minu sõbrad õpivad TTÜ-s kolmandat või teist aastat. Nad nad aitavad mind."}
+{"input": "Koolis mul on eesti keel, aga ma elan Ida-Virumaas ja selles osakondes palju inimesed räägivad vene keelte.", "target": "Koolis on mul eesti keel, aga ma elan Ida-Virumaal ja selles piirkonnas räägivad paljud inimesed vene keelt."}
+{"input": "Ma elan Eestis ja ma pean teada riigi keel - eesti keel, see on väga olulise minuga.", "target": "Ma elan Eestis ja ma pean teadma riigikeelt - eesti keelt. See see on mulle väga oluline."}

@@ -1,0 +1,871 @@
+{"input": "Tere, Eeva!", "target": "Tere, Eeva!"}
+{"input": "Vabanda mind, et nii palju aega ei kirjutanud Sulle.", "target": "Vabanda mind, et ei ole nii pikka aega sulle kirjutanud."}
+{"input": "Vabanda mind, et nii palju aega ei kirjutanud Sulle.", "target": "Vabanda mind, et ei ole sulle nii pikka aega kirjutanud."}
+{"input": "Vabanda mind, et nii palju aega ei kirjutanud Sulle.", "target": "Vabanda mind, et ei ole nii pikka aega Sulle kirjutanud."}
+{"input": "Kahjuks mul ei olnud aega ja võimalust, aga nüüd istun ja kirjutan.", "target": "Kahjuks ei ole mul olnud aega ja võimalust, aga nüüd istun ja kirjutan."}
+{"input": "Kahjuks mul ei olnud aega ja võimalust, aga nüüd istun ja kirjutan.", "target": "Kahjuks ei olnud mul aega ja võimalust, aga nüüd istun ja kirjutan."}
+{"input": "Tahan kirjutada Sulle sellest, et paar päeva tagasi ma leidsin raamatuid ja vanaid ajakirje.", "target": "Tahan kirjutada sulle sellest, et paar päeva tagasi leidsin ma raamatuid ja vanu ajakirju."}
+{"input": "Tahan kirjutada Sulle sellest, et paar päeva tagasi ma leidsin raamatuid ja vanaid ajakirje.", "target": "Tahan sulle kirjutada sellest, et ma leidsin paar päeva tagasi raamatuid ja vanu ajakirju."}
+{"input": "Tahan kirjutada Sulle sellest, et paar päeva tagasi ma leidsin raamatuid ja vanaid ajakirje.", "target": "Tahan kirjutada Sulle sellest, et paar päeva tagasi leidsin ma raamatuid ja vanu ajakirju."}
+{"input": "Õnneks ma lugesin kõik neid raamatuid läbi juba kaks aastat tagasi ning tahan küsida Sinu käest, kas keegi tahaks neid endale?", "target": "Õnneks lugesin ma kõik need raamatud läbi juba kaks aastat tagasi ning tahan sinu käest küsida, kas keegi tahaks neid endale."}
+{"input": "Õnneks ma lugesin kõik neid raamatuid läbi juba kaks aastat tagasi ning tahan küsida Sinu käest, kas keegi tahaks neid endale?", "target": "Õnneks Ma lugesin õnneks kõik need raamatud läbi juba kaks aastat tagasi ning tahan sinu käest küsida, kas keegi tahaks neid endale."}
+{"input": "Õnneks ma lugesin kõik neid raamatuid läbi juba kaks aastat tagasi ning tahan küsida Sinu käest, kas keegi tahaks neid endale?", "target": "Õnneks lugesin ma kõik need raamatud läbi juba kaks aastat tagasi ning tahan Sinu käest küsida, kas keegi tahaks neid endale."}
+{"input": "Rammatud on väga erinevad.", "target": "Raamatud on väga erinevad."}
+{"input": "On raamatud nii lastele kui ka täiskasvanutele.", "target": "On raamatuid nii lastele kui ka täiskasvanutele."}
+{"input": "Raamatute seas on väga huvitavad eesti teosed, eesti lasteraamat \" Sipsik \", inglise keelsed muinasjutud, prantsuse keelne klaasika ja isegi hiina keele õpik.", "target": "Raamatute seas on väga huvitavad eesti teosed, eesti lasteraamat \" Sipsik \", ingliskeelsed muinasjutud, prantsuskeelne klassika ja isegi hiina keele õpik."}
+{"input": "Selleks, et need raamatud endale saada on vaja kirjutada kiri mulle, kus on kirjutatud miks need raamatud peavad olema just sellel inimestel.", "target": "Selleks, et need raamatud endale saada, on vaja kirjutada mulle kiri, kus on kirjutatud, miks peavad need raamatud olema just sellel inimesel."}
+{"input": "Selleks, et need raamatud endale saada on vaja kirjutada kiri mulle, kus on kirjutatud miks need raamatud peavad olema just sellel inimestel.", "target": "Selleks, et need raamatud endale saada, on vaja kirjutada mulle kiri, kuhu on kirjutatud, miks peavad need raamatud minema just sellele inimesele."}
+{"input": "Selleks, et need raamatud endale saada on vaja kirjutada kiri mulle, kus on kirjutatud miks need raamatud peavad olema just sellel inimestel.", "target": "Selleks, et need raamatud endale saada, on vaja kirjutada mulle kiri, kus on öeldud, miks peavad need raamatud olema just sellel inimesel."}
+{"input": "Selleks, et need raamatud endale saada on vaja kirjutada kiri mulle, kus on kirjutatud miks need raamatud peavad olema just sellel inimestel.", "target": "Selleks, et need raamatud endale saada, on vaja kirjutada mulle kiri, kus on seletatud, miks peavad need raamatud olema just sellel inimesel."}
+{"input": "Kiri peab olema umbes 100 sõna ning kelle kiri mulle meeldib kõige rohkem, siis see inimene saab need väljaandeid endale.", "target": "Kiri peab olema umbes 100 sõna pikk ning, see kelle kiri meeldib mulle kõige rohkem, saab need väljaanded endale."}
+{"input": "Kiri peab olema umbes 100 sõna ning kelle kiri mulle meeldib kõige rohkem, siis see inimene saab need väljaandeid endale.", "target": "Kiri peab olema umbes 100 sõna pikk ning, see inimene kelle kiri mulle kõige rohkem meeldib, saab need väljaanded endale."}
+{"input": "Kiri peab olema umbes 100 sõna ning kelle kiri mulle meeldib kõige rohkem, siis see inimene saab need väljaandeid endale.", "target": "Kirjas peab olema umbes 100 sõna ning kui kiri mulle kõige rohkem meeldib, siis saab see inimene saab need väljaanded endale."}
+{"input": "Tahaksin küsida Sinu käest, kas Sul on niisugused sõbrad või sugulased, kellele meeldib lugeda raamatuid ja ajakirju?", "target": "Tahaksin küsida sinu käest, kas sul on niisugused sõbrad või sugulased, kellele meeldib lugeda raamatuid ja ajakirju."}
+{"input": "Tahaksin küsida Sinu käest, kas Sul on niisugused sõbrad või sugulased, kellele meeldib lugeda raamatuid ja ajakirju?", "target": "Tahaksin sinu käest küsida, kas sul on niisuguseid sõpru või sugulasi, kellele meeldib raamatuid ja ajakirju lugeda."}
+{"input": "Tahaksin küsida Sinu käest, kas Sul on niisugused sõbrad või sugulased, kellele meeldib lugeda raamatuid ja ajakirju?", "target": "Tahaksin Sinu käest küsida, kas Sul on niisuguseid sõpru või sugulasi, kellele meeldib lugeda raamatuid ja ajakirju."}
+{"input": "Vaatamata sellele, kui mitte keegi ei soovi neid raamatuid, mida siis teha?", "target": "-NONE- Kui kui mitte keegi ei soovi neid raamatuid, mida siis teha?"}
+{"input": "Vaatamata sellele, kui mitte keegi ei soovi neid raamatuid, mida siis teha?", "target": "Mida siis teha, kui mitte keegi ei soovi neid raamatuid?"}
+{"input": "Anda palun nõu.", "target": "Anna palun nõu."}
+{"input": "Anda palun nõu.", "target": "Anna palun nõu!"}
+{"input": "Anda palun nõu.", "target": "Palun anna nõu!"}
+{"input": "Ootan Sinust vastust.", "target": "Ootan sinu vastust."}
+{"input": "Ootan Sinust vastust.", "target": "Ootan sinult vastust."}
+{"input": "Ootan Sinust vastust.", "target": "Ootan sinu vastust!"}
+{"input": "Ootan Sinust vastust.", "target": "Ootan sinult vastust!"}
+{"input": "Ootan Sinust vastust.", "target": "Ootan Sinu vastust."}
+{"input": "Ootan Sinust vastust.", "target": "Ootan Sinult vastust."}
+{"input": "Parimate soovidega, Polina", "target": "Parimate soovidega Polina"}
+{"input": "Kallid sõbrad!", "target": "Kallid sõbrad!"}
+{"input": "Eelmisel nädalal mina korrastasin oma raamaturiiuleid ja leidsin raamatuid ning ( ja ) ning ajakirju, mida ei vaja minule.", "target": "Eelmisel nädalal korrastasin oma raamaturiiuleid ja leidsin raamatuid ja ajakirju, mida ma ei vaja."}
+{"input": "Ma tahan neid ära anda Teile.", "target": "Ma tahan need teile ära anda."}
+{"input": "Ma tahan neid ära anda Teile.", "target": "Ma tahan need Teile ära anda."}
+{"input": "Põhiliselt need raamatud on juba loetud minuga.", "target": "Põhiliselt on need raamatud mul juba loetud."}
+{"input": "Raamatud on armastusest, ajaloost ja loomadest.", "target": "Raamatud on armastusest, ajaloost ja loomadest."}
+{"input": "Ajakirjad on väga huvitavad naiste jaoks, peamiselt need on moest ja ilust.", "target": "Ajakirjad on naiste jaoks väga huvitavad, peamiselt on need moest ja ilust."}
+{"input": "Seal on väga palju soovitusi kuidas hoolitseda oma välimuse eest.", "target": "Seal on väga palju soovitusi, kuidas hoolitseda oma välimuse eest."}
+{"input": "Seal on väga palju soovitusi kuidas hoolitseda oma välimuse eest.", "target": "Seal on väga palju soovitusi, kuidas oma välimuse eest hoolitseda."}
+{"input": "Oleks tore, kui keegi tahaks neid lugeda ja võtta endale.", "target": "Oleks tore, kui keegi tahaks neid lugeda ja endale võtta."}
+{"input": "Kas Te tahaksite neid saada?", "target": "Kas te tahaksite neid saada?"}
+{"input": "Kas Te tahaksite neid saada?", "target": "Kas Te tahaksite neid saada?"}
+{"input": "Kui Teil on selline soov, siis saatke palun mulle mailiga missugust huvitavat ja naljast fotot.", "target": "Kui teil on selline soov, siis saatke palun mulle meiliga mingisugune huvitav ja naljakas foto."}
+{"input": "Kui Teil on selline soov, siis saatke palun mulle mailiga missugust huvitavat ja naljast fotot.", "target": "Kui Teil on selline soov, siis saatke palun mulle meiliga mingisugune huvitav ja naljakas foto."}
+{"input": "Siis mina saan aru, et Te tahaksite saada minu kirjandust.", "target": "Siis ma saan aru, et te tahaksite saada minu kirjandust."}
+{"input": "Siis mina saan aru, et Te tahaksite saada minu kirjandust.", "target": "Siis mina saan aru, et Te tahaksite saada minu kirjandust."}
+{"input": "ja siis me otsustame, kuidas ja millal mina saan ära anda need Teile!", "target": "Ja siis me otsustame, kuidas ja millal ma saan need teile ära anda!"}
+{"input": "ja siis me otsustame, kuidas ja millal mina saan ära anda need Teile!", "target": "Ja siis me otsustame, kuidas ja millal mina saan need Teile ära anda!"}
+{"input": "ja siis me otsustame, kuidas ja millal mina saan ära anda need Teile!", "target": "Ja siis me otsustame, kuidas ja millal ma saan need teile anda!"}
+{"input": "Aga kui te ei taha neid, siis andke palun mulle teada, kuidas siis mina saan neid kasutada veel.", "target": "Aga kui te ei taha neid, siis andke palun mulle teada, kuidas ma saaks neid veel kasutada."}
+{"input": "Mina ootan Teie fotosid või vastust.", "target": "Ootan teie fotosid või vastust!"}
+{"input": "Mina ootan Teie fotosid või vastust.", "target": "Ootan Teie fotosid või vastust!"}
+{"input": "Heade soovidega, Teie Alisa.", "target": "Heade soovidega teie Alisa"}
+{"input": "Heade soovidega, Teie Alisa.", "target": "Heade soovidega Teie Alisa"}
+{"input": "Head sõbrad!", "target": "Head sõbrad!"}
+{"input": "Paar päeva tagasi ma leidsin oma raamaturiiulitel raamatuid ja ajakirju, mida mulle enam ei vaja.", "target": "Paar päeva tagasi leidsin ma oma raamaturiiulitelt raamatuid ja ajakirju, mida ma enam ei vaja."}
+{"input": "Need raamatud seotud remondiga, kuna ma tegin 3 aastat tagasi remondi nii köögis kui ka magamistoas ja tol ajal võtsin raamatud endale, aga minu remont on tehtud ja tahan ära anda neid.", "target": "Need raamatud on seotud remondiga, kuna ma tegin 3 aastat tagasi remonti nii köögis kui ka magamistoas ja tol ajal endale raamatud ostsin, aga minu remont on tehtud ja tahan need ära anda."}
+{"input": "Need raamatud seotud remondiga, kuna ma tegin 3 aastat tagasi remondi nii köögis kui ka magamistoas ja tol ajal võtsin raamatud endale, aga minu remont on tehtud ja tahan ära anda neid.", "target": "Need raamatud on seotud remondiga, kuna ma tegin 3 aastat tagasi remonti nii köögis kui ka magamistoas, ja tol ajal võtsin raamatud endale, aga minu remont on tehtud ja tahan need ära anda."}
+{"input": "Ajakirjad moest, mulle ka ei vaja, sest olen lahkunud oma abikaasaga ja praegu elan üksinda.", "target": "Ajakirju moest ma ka ei vaja, sest olen oma abikaasast lahutanud ja praegu elan üksinda."}
+{"input": "Ajakirjad moest, mulle ka ei vaja, sest olen lahkunud oma abikaasaga ja praegu elan üksinda.", "target": "Moeajakirju pole mulle ka vaja, sest olen oma abikaasast lahutanud ja elan praegu üksinda."}
+{"input": "Ajakirjad moest, mulle ka ei vaja, sest olen lahkunud oma abikaasaga ja praegu elan üksinda.", "target": "Moeajakirju mulle ka vaja pole, sest olen oma abikaasast lahutanud ja elan praegu üksinda."}
+{"input": "Ajakirjad moest, mulle ka ei vaja, sest olen lahkunud oma abikaasaga ja praegu elan üksinda.", "target": "Moeajakirju mul ka vaja ei ole, sest olen oma abikaasast lahutanud ja elan praegu üksinda."}
+{"input": "Abikaasale meeldis lugeda ajakirjad.", "target": "Abikaasale meeldis lugeda ajakirju."}
+{"input": "Võibolla keegi tahaks endale neid võtta?", "target": "Võibolla võib-olla tahaks keegi need endale võtta?"}
+{"input": "Võibolla keegi tahaks endale neid võtta?", "target": "Võibolla võibolla tahaks keegi need endale võtta?"}
+{"input": "Mul on pakkumiseks mitu laadi väljaandeid, näiteks vinüül ja mänguasjad.", "target": "Mul on pakkuda mitut laadi asju, näiteks vinüüle ja mänguasju."}
+{"input": "Need on kõik normaalses seisundis.", "target": "Need on kõik normaalses seisundis."}
+{"input": "Ma ei kasuta neid 5 aastat, aga nad sobivad kasutamiseks.", "target": "Ma ei ole neid kasutanud 5 aastat, aga nad sobivad kasutamiseks."}
+{"input": "Ma ei kasuta neid 5 aastat, aga nad sobivad kasutamiseks.", "target": "Ma ei ole ole neid 5 aastat kasutanud, aga nad sobivad kasutamiseks."}
+{"input": "Kui keegi tahab endale midagi saada, siis mul on huvitav ülesanne teie jaoks.", "target": "Kui keegi tahab midagi endale saada, siis mul on teie jaoks huvitav ülesanne."}
+{"input": "Kui keegi tahab endale midagi saada, siis mul on huvitav ülesanne teie jaoks.", "target": "Kui keegi tahab endale midagi saada, siis mul on teie jaoks huvitav ülesanne."}
+{"input": "Kiri lõpus ma jään manusena ristsõna, mis koostas ise.", "target": "Kirja lõppu jätan ma manusena ristsõna, mille koostasin ise."}
+{"input": "On vaja selgitada milline on peasõna ristsõnas ja saada mulle meili või SMS-i kaudu.", "target": "On vaja välja selgitada, milline on ristsõna lahendus, ja saata see mulle meili või SMS-iga."}
+{"input": "Tahan kusida veel teie käest, et mida teha raamatute ja ajakirjadega, mida keegi ei soovi.", "target": "Tahan teie käest veel küsida, mida teha raamatute ja ajakirjadega, mida keegi ei soovi."}
+{"input": "Ma tahan viia neid taaskasutuskeskusesse, kes asub minu maja juures.", "target": "Ma tahan need viia taaskasutuskeskusesse, mis asub minu maja juures."}
+{"input": "Mida te arvate selle kohta?", "target": "Mida te sellest arvate?"}
+{"input": "Mida te arvate selle kohta?", "target": "Mida te selle kohta arvate kohta?"}
+{"input": "Ootan teie vastust Sergei ---.", "target": "Ootan teie vastust Sergei ---"}
+{"input": "Ootan teie vastust Sergei ---.", "target": "Ootan teie vastust. Sergei ---"}
+{"input": "tel. ---", "target": "tel ---"}
+{"input": "Tere, Liis!", "target": "Tere, Liis!"}
+{"input": "See kirjutab Polina.", "target": "Seda kirjutab Polina."}
+{"input": "Kuidas sul lähed?", "target": "Kuidas sul läheb?"}
+{"input": "Mul on uudis.", "target": "Mul on uudis."}
+{"input": "Ma ostsin eile uue korteri ja tahan kutsuda sind külastada mind.", "target": "Ma ostsin eile uue korteri ja tahan kutsuda sind ennast külastama."}
+{"input": "Ma ostsin eile uue korteri ja tahan kutsuda sind külastada mind.", "target": "Ma ostsin eile uue korteri ja tahan sind kutsuda omale külla."}
+{"input": "Aga mul on üks pakkumine.", "target": "Aga mul on üks pakkumine."}
+{"input": "Hiljuti ma korrastasin oma raamaturiiuleid ja leidsin raamatuid ja ajakirju, mida mulle rohkem ei vaja ja tahan need ära anda.", "target": "Hiljuti korrastasin ma oma raamaturiiuleid ja leidsin raamatuid ja ajakirju, mida ma rohkem ei vaja, ja tahan need ära anda."}
+{"input": "Hiljuti ma korrastasin oma raamaturiiuleid ja leidsin raamatuid ja ajakirju, mida mulle rohkem ei vaja ja tahan need ära anda.", "target": "Ma korrastasin hiljuti oma raamaturiiuleid ja leidsin raamatuid ja ajakirju, mida ma rohkem ei vaja, mistõttu tahan need ära anda."}
+{"input": "Sa tead, et ma väga armastan lugeda.", "target": "Sa tead, et ma armastan väga lugeda."}
+{"input": "Mul on väga palju huvitavaid raamatuid.", "target": "Mul on väga palju huvitavaid raamatuid."}
+{"input": "Erinevad romaanid, detektiived, muinasjuttud ja palju ajakirju.", "target": "Erinevad romaanid, krimiromaanid, muinasjutud ja palju ajakirju."}
+{"input": "Erinevad romaanid, detektiived, muinasjuttud ja palju ajakirju.", "target": "Erinevad romaanid, kriminullid, muinasjutud ja palju ajakirju."}
+{"input": "Erinevad romaanid, detektiived, muinasjuttud ja palju ajakirju.", "target": "Erinevad romaanid, detektiivikad, muinasjutud ja palju ajakirju."}
+{"input": "Kui sa soovid midagi, siis kirjuta mulle ja ma toon neid ise sulle.", "target": "Kui sa midagi soovid, siis kirjuta mulle ja ma toon need ise sulle."}
+{"input": "Kui sa soovid midagi, siis kirjuta mulle ja ma toon neid ise sulle.", "target": "Kui sa soovid midagi, siis kirjuta mulle ja ma toon need ise sulle."}
+{"input": "Kui ei taha, siis sa võid küsida oma lähedaselt, võib olla keegi tahab.", "target": "Kui ei taha, siis sa võid küsida oma lähedastelt, võib-olla keegi tahab."}
+{"input": "Kui ei taha, siis sa võid küsida oma lähedaselt, võib olla keegi tahab.", "target": "Kui ei taha, siis sa võid küsida oma lähedastelt, võibolla keegi tahab."}
+{"input": "Ei taha neid prügi viia, sest et selled raamad väga huvitavad.", "target": "Ei taha neid prügisse viia, sest et need raamatud on väga huvitavad."}
+{"input": "Ei taha neid prügi viia, sest et selled raamad väga huvitavad.", "target": "Ei taha neid prügikasti viia, sest et need raamatud on väga huvitavad."}
+{"input": "Ei taha neid prügi viia, sest et selled raamad väga huvitavad.", "target": "Ei taha neid prügimäele viia, sest et need raamatud on väga huvitavad."}
+{"input": "Ei taha neid prügi viia, sest et selled raamad väga huvitavad.", "target": "Ei taha neid ära visata, sest need raamatud on väga huvitavad."}
+{"input": "Raamat see on hea sõber.", "target": "Raamat - see on hea sõber."}
+{"input": "Raamat see on hea sõber.", "target": "Raamat on hea sõber."}
+{"input": "Kui keegi ei soovi neid, siis ei tea, mida nendega teha.", "target": "Kui keegi ei soovi neid, siis ei tea, mida nendega teha."}
+{"input": "Kui keegi ei soovi neid, siis ei tea, mida nendega teha.", "target": "Kui keegi ei soovi neid, siis ma ei tea, mida nendega teha."}
+{"input": "Võib olla sa tead?", "target": "Võib-olla sa tead?"}
+{"input": "Võib olla sa tead?", "target": "Võibolla sa tead?"}
+{"input": "Kuhu ma võin raamatuid ja ajakirju viia, et nad oli kasulikud.", "target": "Kuhu ma võin raamatuid ja ajakirju viia, et need oleksid kasulikud?"}
+{"input": "Võib olla raamatukogusse?", "target": "Võib-olla raamatukogusse?"}
+{"input": "Võib olla raamatukogusse?", "target": "Võibolla raamatukogusse?"}
+{"input": "Ei tea täpselt, aga mõtlen, et meie linnas raamatukogu ei võtta nii vanad raamat.", "target": "Ei tea täpselt, aga arvan, et meie linna raamatukogu ei võta nii vanu raamatuid."}
+{"input": "Ei tea täpselt, aga mõtlen, et meie linnas raamatukogu ei võtta nii vanad raamat.", "target": "Ei tea täpselt, aga usun, et meie linna raamatukogu ei võta nii vanu raamatuid."}
+{"input": "Ei tea täpselt, aga mõtlen, et meie linnas raamatukogu ei võtta nii vanad raamat.", "target": "Ei tea täpselt, aga arvan, et meie linna raamatukogu ei võta nii vanu raamatuid vastu."}
+{"input": "Ei tea täpselt, aga mõtlen, et meie linnas raamatukogu ei võtta nii vanad raamat.", "target": "Ei tea täpselt, aga usun, et meie linna raamatukogu ei võta nii vanu raamatuid vastu."}
+{"input": "Sa võid küsida oma linnas?", "target": "Kas sa Sa saaksid küsida oma linnast?"}
+{"input": "Raamad väga head ja ma annan kõik tasuta.", "target": "Raamatud on väga head ja ma annan kõik tasuta ära."}
+{"input": "Suur aitäh, et sa kirjutasid mulle.", "target": "Suur aitäh, et sa kirjutasid mulle!"}
+{"input": "Suur aitäh, et sa kirjutasid mulle.", "target": "Suur aitäh, et sa mulle kirjutasid!"}
+{"input": "Ootan sinu vastust.", "target": "Ootan sinu vastust!"}
+{"input": "Ootan sinu vastust.", "target": "Ootan sinu vastust."}
+{"input": "Ja soovin edu.", "target": "Ja soovin edu!"}
+{"input": "Ja soovin edu.", "target": "Ja soovin edu."}
+{"input": "Sinu hea tuttav Polina.", "target": "Sinu hea tuttav Polina"}
+{"input": "Tere minu kallis sõbrad!", "target": "Tere, minu kallid sõbrad!"}
+{"input": "Mul on teile väga huvitav uudis.", "target": "Mul on teile väga huvitav uudis."}
+{"input": "Eelmisel nädalavahetusel mina koristasin oma suvilas.", "target": "Eelmisel nädalavahetusel koristasin mina oma suvilas."}
+{"input": "Eelmisel nädalavahetusel mina koristasin oma suvilas.", "target": "Eelmisel nädalavahetusel koristasin oma suvilas."}
+{"input": "Kohe mina lõpetasin korristamist ja hakkan lugema kuni õhtuni.", "target": "Mina lõpetasin kohe koristamise ja hakkasin lugema kuni õhtuni."}
+{"input": "Kohe mina lõpetasin korristamist ja hakkan lugema kuni õhtuni.", "target": "Lõpetasin kohe koristamise ja hakkasin lugema kuni õhtuni."}
+{"input": "Kui te teate mina tahaks müüa oma suvila ja mina ei tahaks müüa need raamatuid ja ajakirju.", "target": "Kuid te teate et, mina tahaks oma suvilat müüa ja mina ei tahaks neid raamatuid ja ajakirju müüa."}
+{"input": "Kui te teate mina tahaks müüa oma suvila ja mina ei tahaks müüa need raamatuid ja ajakirju.", "target": "Kuid te teate et, mina tahaks müüa oma suvilat, aga mina ei tahaks müüa neid raamatuid ja ajakirju."}
+{"input": "Sest sellisel riiulil on seisavad meie \" ajaloo \" ja \" lapsepõlv \", täpsemalt öelda, iga raamat ja ajakirju mina tahaks hoida ja anda headekätte.", "target": "Sest sellel riiulil seisab meie ajalugu ja lapsepõlv, täpsemalt öeldes tahaks mina iga raamatut ja ajakirja hoida ja anda headesse kätesse."}
+{"input": "Mina pakkun kohtuda järgmisel nägalavahetusel minu juures suvilas, veedame aega looduses ja te valite endale mida teile meeldib.", "target": "Mina pakun välja kohtuda järgmisel nädalavahetusel minu juures suvilas, veedame aega looduses ja te valite endale, mis teile meeldib."}
+{"input": "Kui te ei taha võtta raamat tasuta, siis pakkun teile valida mida anda mulle raamatu vastu.", "target": "Kui te ei taha raamatuid tasuta võtta, siis lasen teil valida, mida mulle raamatute vastu anda."}
+{"input": "Kui te ei taha võtta raamat tasuta, siis pakkun teile valida mida anda mulle raamatu vastu.", "target": "Kui te ei taha raamatut tasuta võtta, siis lasen teil valida, mida mulle raamatu vastu anda."}
+{"input": "Ootan teid!", "target": "Ootan teid!"}
+{"input": "Mul oleks rõõm teid näha veel kord, nii et me juba ammu ei kohtunud koos!", "target": "Mul oleks rõõm teid veel kord näha, sest et me ei ole juba ammu kohtunud ole kohtunud!"}
+{"input": "Teie sõber, Sergei!", "target": "Teie sõber Sergei"}
+{"input": "Lugupeetud lugemisefännid!", "target": "Lugupeetud lugemisfännid!"}
+{"input": "Pöördun Teie poole niisuguses olukorras: hiljuti korrastasin oma ramaturiiuleid ja leidsin palju raamatuid ja ajakirju, mida mul enam ei vaja.", "target": "Pöördun Teie poole niisuguses olukorras: hiljuti korrastasin oma raamaturiiuleid ja leidsin palju raamatuid ja ajakirju, mida ma enam ei vaja."}
+{"input": "Pöördun Teie poole niisuguses olukorras: hiljuti korrastasin oma ramaturiiuleid ja leidsin palju raamatuid ja ajakirju, mida mul enam ei vaja.", "target": "Pöördun Teie poole niisuguses olukorras: hiljuti korrastasin oma raamaturiiuleid ja leidsin palju raamatuid ja ajakirju, mida mul enam ei ole vaja."}
+{"input": "Nüüd tahan need ära anda.", "target": "Nüüd tahan need ära anda."}
+{"input": "Kes leiaks keegi, kes tahaks neid endale võtta?", "target": "Kas leidub keegi, kes tahaks neid endale võtta?"}
+{"input": "Kes leiaks keegi, kes tahaks neid endale võtta?", "target": "Kas leiduks keegi, kes tahaks neid endale võtta?"}
+{"input": "Kes leiaks keegi, kes tahaks neid endale võtta?", "target": "Kas leiaks kedagi, kes tahaks neid endale võtta?"}
+{"input": "Kõik raamatud ja ajakirjad on korras.", "target": "Kõik raamatud ja ajakirjad on korras."}
+{"input": "Nende hulgas on laste muinasjutud, 2-3 romaani ja hästi palju detektiive ( raseduse ajal olin nendest huvitatud ja seepärast paljud neist on ostetud, ära loetud ja riiulile pandud ).", "target": "Nende hulgas on laste muinasjutud, 2-3 romaani ja hästi palju detektiivromaane ( raseduse ajal olin nendest huvitatud ja seepärast paljud neist on ostetud, ära loetud ja riiulile pandud )."}
+{"input": "Nende hulgas on laste muinasjutud, 2-3 romaani ja hästi palju detektiive ( raseduse ajal olin nendest huvitatud ja seepärast paljud neist on ostetud, ära loetud ja riiulile pandud ).", "target": "Nende hulgas on laste muinasjutud, 2-3 romaani ja hästi palju kriminaalromaane ( raseduse ajal olin nendest huvitatud ja seepärast paljud neist on ostetud, ära loetud ja riiulile pandud )."}
+{"input": "Ajakirjad on mul erinevates teemades.", "target": "Ajakirjad on mul erinevatel teemadel."}
+{"input": "On moeajakirju ( \" Cosmopolitan \", \" Ilu ja tervis \", \" Žanna \" ), loodusest ja teadusest on terve kast \" National Geographic \" ajakirju, on veel palju lasteajakirju nagu \" Murzilka \" ja \" Naznaika \".", "target": "On moeajakirju ( Cosmopolitan, Ilu ja Tervis, Žanna ), loodusest ja teadusest on terve kast National Geographicu ajakirju, veel on palju lasteajakirju nagu Murzilka ja Naznaika."}
+{"input": "Kui keegi tahab midagi endale saada, kirjutage mulle meili või leidke mind Facebook'ist ( seal on veel postitus raamatute fotodega ), vastan kindlasti!", "target": "Kui keegi tahab midagi endale saada, kirjutage mulle meil või leidke mind Facebookist ( seal on veel postitus raamatute fotodega ), vastan kindlasti!"}
+{"input": "Kui keegi tahab midagi endale saada, kirjutage mulle meili või leidke mind Facebook'ist ( seal on veel postitus raamatute fotodega ), vastan kindlasti!", "target": "Kui keegi tahab midagi endale saada, kirjutage mulle meilile või leidke mind Facebookist ( seal on veel postitus raamatute fotodega ), vastan kindlasti!"}
+{"input": "P.S. kas keegi teab, mida teha nende raamatute ja ajakirjadega, mida keegi ei soovi?", "target": "P.S. Kas keegi teab, mida teha nende raamatute ja ajakirjadega, mida keegi ei soovi?"}
+{"input": "Oleks väga tänulik kui vastaksite!", "target": "Oleksin väga tänulik, kui vastaksite!"}
+{"input": "Lugupidamisega Mari ---", "target": "Lugupidamisega Mari ---"}
+{"input": "Tere Liis!", "target": "Tere, Liis!"}
+{"input": "Tahaksin sinu poolt nõu küsida.", "target": "Tahaksin sinult nõu küsida."}
+{"input": "Asi on selles, et leidsin hiljuti oma raamaturiulitest üsna palju raamatuid ja ajakirju, mida enam ei ole vaja ning ei tea mida nendega praegu teha.", "target": "Asi on selles, et leidsin hiljuti oma raamaturiiulitest üsna palju raamatuid ja ajakirju, mida enam ei ole vaja, ning ei tea, mida nendega praegu teha."}
+{"input": "Asi on selles, et leidsin hiljuti oma raamaturiulitest üsna palju raamatuid ja ajakirju, mida enam ei ole vaja ning ei tea mida nendega praegu teha.", "target": "Asi on selles, et leidsin hiljuti oma raamaturiiulitest üsna palju raamatuid ja ajakirju, mida enam mida enam vaja ei ole, ega tea, mida nendega praegu teha."}
+{"input": "Nende hulgas on koolisõnastikud, raamatud, mis on seotud kooli kirjanduse prograamiga ning palju detektiive.", "target": "Nende hulgas on koolisõnastikud, raamatud, mis on seotud kooli kirjanduse programmiga, ning palju krimiromaane."}
+{"input": "Minu lapsed on juba täiskasvanud, aga detektiivid on lugenud juba ammu kolm korga läbi.", "target": "Minu lapsed on juba täiskasvanud, aga krimiromaanid on juba ammu kolm korda läbi loetud."}
+{"input": "Lapselapsed ka veel ei ole ning ma ei taha seda enam säilitada.", "target": "Lapselapsi ka veel ei ole ning ma ei taha neid enam säilitada."}
+{"input": "Ma pakuksin kõik neid raamatuid hea meelega kellelegi, kellele need läheks kasuks.", "target": "Ma pakuksin kõiki neid raamatuid hea meelega kellelegi, kellele need kasuks oleks."}
+{"input": "Ma pakuksin kõik neid raamatuid hea meelega kellelegi, kellele need läheks kasuks.", "target": "Ma pakuksin kõiki neid raamatuid hea meelega kellelegi, kellele neist kasu oleks."}
+{"input": "Kas sul on sõbrad või tuttavad, kellel lapsed käivad koolis?", "target": "Kas sul on sõpru või tuttavaid, kelle lapsed käivad koolis?"}
+{"input": "Ma annan kõik välja tasuta.", "target": "Ma annan kõik tasuta ära."}
+{"input": "Las nad ainult tulevad ise autoga ning võtavad kõik, mis on meeldib.", "target": "Las nad ainult tulevad ise autoga ning võtavad kõik, mis meeldib."}
+{"input": "Muide, kui ma õigesti mäletan, sinu sõbranna Kati töötab koolis õpetajana.", "target": "Muide, kui ma õigesti mäletan, sinu sõbranna Kati töötab koolis õpetajana."}
+{"input": "Muide, kui ma õigesti mäletan, sinu sõbranna Kati töötab koolis õpetajana.", "target": "Muide, kui ma õigesti mäletan, siis sinu sõbranna Kati töötab koolis õpetajana."}
+{"input": "Muide, kui ma õigesti mäletan, sinu sõbranna Kati töötab koolis õpetajana.", "target": "Muide, kui ma õigesti mäletan, töötab sinu sõbranna Kati koolis õpetajana."}
+{"input": "Kas sa võid küsida tema käest, võib olla tohib pakkuda kooliraamatuid kooli raamatukogule.", "target": "Kas sa saad tema käest küsida, võib-olla tohib pakkuda kooliraamatuid kooli raamatukogule."}
+{"input": "Kas sa võid küsida tema käest, võib olla tohib pakkuda kooliraamatuid kooli raamatukogule.", "target": "Kas sa saad tema käest küsida, võibolla tohib pakkuda kooliraamatuid kooli raamatukogule."}
+{"input": "Kui see oleks võimalik, see oleks, minu arvamust kõige parem probleemi lahendamine.", "target": "Kui see oleks võimalik, oleks see minu arvates kõige parem probleemi lahendus."}
+{"input": "Kui see oleks võimalik, see oleks, minu arvamust kõige parem probleemi lahendamine.", "target": "Kui see oleks võimalik, oleks see minu arust kõige parem probleemi lahendus."}
+{"input": "Aga mida teha vanade detektiividega ja ülejäänute vanade ajakirjadega ma hoopis ei tea.", "target": "Aga mida teha vanade krimiromaanidega ja ülejäänud vanade ajakirjadega, ma ei tea."}
+{"input": "Aga mida teha vanade detektiividega ja ülejäänute vanade ajakirjadega ma hoopis ei tea.", "target": "Aga mida teha vanade krimiromaanidega ja ülejäänud vanade ajakirjadega, ma küll ei tea."}
+{"input": "Mida sa arvad, kui ma panen neid karbisse ja paigutan aknalaua peale trepikodus.", "target": "Mida sa arvad, kui ma panen need karpi ja paigutan trepikotta aknalaua peale?"}
+{"input": "Äkki keegi naabritest tunneb huvi nende vastu.", "target": "Äkki keegi naabritest tunneb huvi nende vastu."}
+{"input": "Või see on rumal idee ning on parem kõike otsekohe prüügi kasti panna?", "target": "Või see on rumal idee ning on parem kõik otsekohe prügikasti panna?"}
+{"input": "Jään sinu arvamust ootades.", "target": "Jään sinu arvamust ootama!"}
+{"input": "Jään sinu arvamust ootades.", "target": "Jään sinu arvamust ootama."}
+{"input": "Parimatega, Liina.", "target": "Parimate soovidega Liina"}
+{"input": "Parimatega, Liina.", "target": "Parimatega Liina."}
+{"input": "Tere Karl,", "target": "Tere, Karl!"}
+{"input": "Tere Karl,", "target": "Tere, Karl,"}
+{"input": "Ma leidsin oma raamaturiilist raamatud mis kahjuks enam ei huvita või ei meeldi mulle.", "target": "Ma leidsin oma raamaturiiulist raamatuid, mis mind kahjuks enam ei huvita või mulle ei meeldi."}
+{"input": "Ma leidsin oma raamaturiilist raamatud mis kahjuks enam ei huvita või ei meeldi mulle.", "target": "Ma leidsin oma raamaturiiulist raamatud, mis mind kahjuks enam ei huvita või mulle ei meeldi."}
+{"input": "Kuna ma tean et sina ja Paul olete raamatufännid, siis mul on teile väga huvitav pakkumine juhul kui te olete nõus neid raamatuid endale saada.", "target": "Kuna ma tean, et sina ja Paul olete raamatufännid, siis mul on teile väga huvitav pakkumine, juhul kui te olete nõus need raamatud endale saama."}
+{"input": "Kuna ma tean et sina ja Paul olete raamatufännid, siis mul on teile väga huvitav pakkumine juhul kui te olete nõus neid raamatuid endale saada.", "target": "Kuna ma tean, et sina ja Paul olete raamatufännid, siis mul on teile väga huvitav pakkumine, juhul kui te soovite neid raamatuid endale saada."}
+{"input": "Kuna ma tean et sina ja Paul olete raamatufännid, siis mul on teile väga huvitav pakkumine juhul kui te olete nõus neid raamatuid endale saada.", "target": "Kuna ma tean, et sina ja Paul olete raamatufännid, siis mul on teile väga huvitav pakkumine, juhul kui te tahate neid raamatuid endale saada."}
+{"input": "Kuna ma tean et sina ja Paul olete raamatufännid, siis mul on teile väga huvitav pakkumine juhul kui te olete nõus neid raamatuid endale saada.", "target": "Kuna ma tean, et sina ja Paul olete raamatufännid, siis mul on teile väga huvitav pakkumine, juhul kui te olete nõus neid raamatuid endale saama."}
+{"input": "Et mu raamatutelist, ned mida ma ära annan, on selline:", "target": "Mu raamatute list – need, mille ma ära annan – on selline:"}
+{"input": "Et mu raamatutelist, ned mida ma ära annan, on selline:", "target": "Mu raamatute list – need, mida ma ära annan – on selline:"}
+{"input": "Et mu raamatutelist, ned mida ma ära annan, on selline:", "target": "Mu raamatute nimekiri neist, mille ma ära annan, on selline:"}
+{"input": "Kõik 2017 aasta Top Geari ajalehed.", "target": "Kõik 2017. aasta Top Geari ajalehed."}
+{"input": "Kõik minu raamatud 1980ate muusikast ( 69 tükki ), kõik minu raamatud mis seletavad kuidas Clash Royale'i mängida ( 5 tükki ) ja siis annan ka ära kogu oma Playboy ajakirjad ( nalja teen, mul ei ole ühtegi neid Playboy ajakirju... ).", "target": "Kõik minu raamatud 1980ndate muusikast ( 69 tükki ), kõik minu raamatud, mis seletavad, kuidas Clash Royale'i mängida ( 5 tükki ), ja siis annan ka ära kõik oma Playboy ajakirjad ( nalja teen, mul ei ole ühtegi seda Playboy ajakirja... )."}
+{"input": "Ning et kui midagi siin teid huvitab siis on see väga lihtne, helistate mulle mobiili peale ja siis leppime kokku aja millal te tulete ja millal ma annan neid raamatuid teie kätte.", "target": "Ning Kui midagi siin teid huvitab, siis on see väga lihtne, helistate mulle mobiili peale ja siis lepime kokku aja, millal te tulete ja millal ma annan need raamatud teie kätte."}
+{"input": "Aga palun proovige mitte liiga vara hommikul helistada eks?", "target": "Aga palun proovige mitte liiga vara hommikul helistada, eks?"}
+{"input": "Juhul kui mingi raamat siin teid ei huvita, kas on teiega okei kui ma neid lihtsalt ära viskan?", "target": "Juhul kui mingi raamat siin teid ei huvita, kas teile on okei, kui ma need lihtsalt ära viskan?"}
+{"input": "Kui ei, siis kas te saate küsida kellegilt kes neid huvitaks et neid neile anda?", "target": "Kui ei, siis kas te saate küsida kelleltki, kes neist huvituks, et need neile anda?"}
+{"input": "Kui ei, siis kas te saate küsida kellegilt kes neid huvitaks et neid neile anda?", "target": "Kui ei, siis kas te saate küsida kellegilt, keda need huvitaks, et need neile anda?"}
+{"input": "Kena päeva sulle.", "target": "Kena päeva sulle!"}
+{"input": "D. ---", "target": "D. ---"}
+{"input": "Tere tuttavad!", "target": "Tere, tuttavad!"}
+{"input": "Mul on teile üks pakkumine.", "target": "Mul on teile üks pakkumine."}
+{"input": "Ma korrastasin hiljuti oma raamaturiiuleid ning leidsin raamatuid ja ajakirju, mida mul enam ei vaja ja tahaksin need ära anda.", "target": "Ma korrastasin hiljuti oma raamaturiiuleid ning leidsin raamatuid ja ajakirju, mida ma enam ei vaja, ja tahaksin need ära anda."}
+{"input": "Ma korrastasin hiljuti oma raamaturiiuleid ning leidsin raamatuid ja ajakirju, mida mul enam ei vaja ja tahaksin need ära anda.", "target": "Ma korrastasin hiljuti oma raamaturiiuleid ning leidsin raamatuid ja ajakirju, mida mul enam ei ole vaja, ja tahaksin need ära anda."}
+{"input": "Ma leidsin väga palju erinevat ajakirjandust.", "target": "Ma leidsin väga palju erinevat ajakirjandust."}
+{"input": "Esiteks, ma võin pakkuda laste raamatuid, näiteks \" Sipsik \" ja teised lühikesed jutud.", "target": "Esiteks, ma võin pakkuda lasteraamatuid, näiteks \" Sipsik \" ja teised lühikesed jutud."}
+{"input": "Esiteks, ma võin pakkuda laste raamatuid, näiteks \" Sipsik \" ja teised lühikesed jutud.", "target": "Esiteks, ma võin pakkuda lasteraamatuid, näiteks \" Sipsik \" ja teisi lühijutte."}
+{"input": "Vanaisa mul jäi vene raamatuid.", "target": "Vanaisast jäi mulle vene raamatuid."}
+{"input": "Vanaisa mul jäi vene raamatuid.", "target": "Vanaisalt jäi mulle vene raamatuid."}
+{"input": "Kahjuks, vene keelt ma ei oska, aga ma kuulsin, et Dostojevksi, Gogol, Puškin ja Lermontov kirjutasid väga ilusalt ja põnevalt.", "target": "Kahjuks ma vene keelt ei oska, aga ma olen kuulnud, et Dostojevski, Gogol, Puškin ja Lermontov kirjutasid väga ilusalt ja põnevalt."}
+{"input": "Kahjuks, vene keelt ma ei oska, aga ma kuulsin, et Dostojevksi, Gogol, Puškin ja Lermontov kirjutasid väga ilusalt ja põnevalt.", "target": "Kahjuks ma ei oska vene keelt, aga ma olen kuulnud, et Dostojevski, Gogol, Puškin ja Lermontov kirjutasid väga ilusalt ja põnevalt."}
+{"input": "Kahjuks, vene keelt ma ei oska, aga ma kuulsin, et Dostojevksi, Gogol, Puškin ja Lermontov kirjutasid väga ilusalt ja põnevalt.", "target": "Kahjuks ei oska ma vene keelt, aga ma olen kuulnud, et Dostojevski, Gogol, Puškin ja Lermontov kirjutasid väga ilusalt ja põnevalt."}
+{"input": "Siis, kes oskab vene keelt ja kes natuke huvitatud vene kultuurist, palun, võtke.", "target": "Niisiis, kes oskab vene keelt ja kes on vene kultuurist natuke huvitatud, palun võtke need."}
+{"input": "Siis, kes oskab vene keelt ja kes natuke huvitatud vene kultuurist, palun, võtke.", "target": "Seega, kes oskab vene keelt ja kes on vene kultuurist natuke huvitatud, palun võtke need."}
+{"input": "Mul on veel kirjandus, mida ma juba lugesin.", "target": "Mul on veel kirjandust, mida ma olen juba lugenud."}
+{"input": "Mõned raamatud sellistest on minu lemmikud, aga mulle ei meeldi lugeda raamatut mitu korda.", "target": "Mõned raamatud nendest on minu lemmikud, aga mulle ei meeldi lugeda ühte raamatut mitu korda."}
+{"input": "Mõned raamatud sellistest on minu lemmikud, aga mulle ei meeldi lugeda raamatut mitu korda.", "target": "Mõned raamatud nendest on minu lemmikud, aga mulle ei meeldi lugeda raamatut mitu korda."}
+{"input": "Minu lemmikutele raamatudele kuluvad Orwell \" 1984 \", Jack London'i ja Steven King'i raamatud.", "target": "Minu lemmikute raamatute hulka kuuluvad Orwelli \" 1984 \", Jack Londoni ja Steven Kingi raamatud."}
+{"input": "Peale selle, ma tahtsin teil küsida nõu.", "target": "Peale selle tahtsin ma teilt nõu küsida."}
+{"input": "Mida teha raamatute ja ajakirjadega, mida keegi ei soovi?", "target": "Mida teha raamatute ja ajakirjadega, mida keegi ei soovi?"}
+{"input": "Võib olla, teil on tuttavad, kellel on huvi neid võtta, või teil on raamatukogude kontaktid.", "target": "Võib-olla on teil tuttavaid, kellel on huvi neid võtta, või on teil raamatukogude kontakte."}
+{"input": "Võib olla, teil on tuttavad, kellel on huvi neid võtta, või teil on raamatukogude kontaktid.", "target": "Võibolla on teil tuttavaid, kellel on huvi neid võtta, või on teil raamatukogude kontakte."}
+{"input": "Siis, kui te tahate minu raamatuid saada - helistage --- ja pärast tulge minu juurde.", "target": "Siis, kui te tahate minu raamatuid saada, helistage --- ja pärast tulge minu juurde."}
+{"input": "Siis, kui te tahate minu raamatuid saada - helistage --- ja pärast tulge minu juurde.", "target": "Kui te tahate minu raamatuid saada - helistage --- ja tulge pärast minu juurde."}
+{"input": "Minu aadress on Pae ---, Tallinn.", "target": "Minu aadress on Pae ---, Tallinn."}
+{"input": "Ootan vastust!", "target": "Ootan teie vastust!"}
+{"input": "Ootan vastust!", "target": "Ootan vastust!"}
+{"input": "Lugupidamisega Sergei ---", "target": "Lugupidamisega Sergei ---"}
+{"input": "Lugupeetud hooldamise juhataja", "target": "Lugupeetud hooldamise juhataja"}
+{"input": "Lugupeetud hooldamise juhataja", "target": "Lugupeetud hooldamisjuhataja"}
+{"input": "Lugupeetud hooldamise juhataja", "target": "Lugupeetud hooldusjuht"}
+{"input": "Mul on kaebus.", "target": "Mul on kaebus."}
+{"input": "Ma tahan pöörduda Teie poole.", "target": "Ma tahan pöörduda Teie poole."}
+{"input": "Nagu te teate, eelmisel aastal te sõlmisite tänavate ja parkide hooldamiseks lepingu uue teenusepakkujaga.", "target": "Nagu te teate, siis siis sõlmisite te eelmisel aastal tänavate ja parkide hooldamiseks lepingu uue teenusepakkujaga."}
+{"input": "Ma ei ole üldse firma \" Tee ja auto \" tööga rahul.", "target": "Ma ei ole üldse firma Tee ja Auto tööga rahul."}
+{"input": "Ma ei ole üldse firma \" Tee ja auto \" tööga rahul.", "target": "Ma ei ole firma Tee ja Auto tööga üldse rahul."}
+{"input": "Minu pöördumise põhjus on selles, et talvel oli palju lund.", "target": "Minu pöördumise põhjus on selles, et talvel oli palju lund."}
+{"input": "Parkimiskohad olid täis lumis, mis segas elanikutele, kellel on oma autod.", "target": "Parkimiskohad olid lund täis, mis segas elanikke, kellel on oma autod."}
+{"input": "Firma \" Tee ja auto \" korristab lund väga harva.", "target": "Firma Tee ja Auto koristas lund väga harva."}
+{"input": "Firma \" Tee ja auto \" korristab lund väga harva.", "target": "Firma Tee ja Auto koristab lund väga harva."}
+{"input": "Minu arvates, te peate sellele oma tähelepanu pöörduma.", "target": "Minu arvates peate te sellele oma tähelepanu pöörama."}
+{"input": "Minu arvates, te peate sellele oma tähelepanu pöörduma.", "target": "Minu arvates peate te sellele tähelepanu pöörama."}
+{"input": "Kes jälgib, kuidas firma teeb oma tööd?", "target": "Kes jälgib, kuidas firma oma tööd teeb?"}
+{"input": "Kuidas on võimalik olukorra lahendada?", "target": "Kuidas on võimalik olukorda lahendada?"}
+{"input": "Kuidas on võimalik olukorra lahendada?", "target": "Kuidas on võimalik olukord lahendada?"}
+{"input": "Ma loodan, et kohalik omavalitsus määrab inimest, kes saab kontrollida firma \" Tee ja auto \" tööd iga päev.", "target": "Ma loodan, et kohalik omavalitsus määrab inimese, kes saab firma Tee ja Auto tööd iga päev kontrollida."}
+{"input": "Loodan, et teete midagi.", "target": "Loodan, et teete midagi."}
+{"input": "Lugupidamisega, Kadri ---, linnaelanik tel. ---", "target": "Lugupidamisega Kadri ---, linnaelanik tel ---"}
+{"input": "Lugupeetud, meie kohalikku omavalitsuse esindaja.", "target": "Lugupeetud meie kohaliku omavalitsuse esindaja"}
+{"input": "Lugupeetud, meie kohalikku omavalitsuse esindaja.", "target": "Lugupeetud kohaliku omavalitsuse esindaja!"}
+{"input": "Mina olen Juta ---, meie linna põhja rajooni elanik.", "target": "Mina olen Juta ---, meie linna põhja rajooni elanik."}
+{"input": "Mina olen Juta ---, meie linna põhja rajooni elanik.", "target": "Mina olen Juta ---, meie linna põhjarajooni elanik."}
+{"input": "Mina olen Juta ---, meie linna põhja rajooni elanik.", "target": "Mina olen Juta ---, meie linna põhjapoolse rajooni elanik."}
+{"input": "Tahan pöörduda teile kaebusega.", "target": "Tahan pöörduda Teie poole kaebusega."}
+{"input": "Tahan pöörduda teile kaebusega.", "target": "Tahan Teie poole pöörduda poole kaebusega."}
+{"input": "Selgitan minu pöördumise põhjust:", "target": "Selgitan oma pöördumise põhjust."}
+{"input": "Selgitan minu pöördumise põhjust:", "target": "Selgitan enda pöördumise põhjust."}
+{"input": "Eelmisel aastal meie kohalik omavalitsus sõlmis tänavate ja parkide hooldamiseks lepingu uue teenusepakkujaga.", "target": "Eelmisel aastal sõlmis meie kohalik omavalitsus tänavate ja parkide hooldamiseks lepingu uue teenusepakkujaga."}
+{"input": "Tahan teada Teid, et ei ole rahul tööga selle firma", "target": "Tahan Teid teavitada, et ei ole selle firma tööga rahul."}
+{"input": "Tahan teada Teid, et ei ole rahul tööga selle firma", "target": "Tahan Teid teavitada, et ei ole rahul selle firma tööga."}
+{"input": "Tahan teada Teid, et ei ole rahul tööga selle firma", "target": "Tahan Teile teada anda, et ei ole selle firma tööga rahul."}
+{"input": "Ma jälgisin peaaegu terve aasta ja tulin kokkuvõtteks, et on vaja midagi muuta.", "target": "Ma jälgisin neid peaaegu terve aasta ja tulin järeldusele, et on vaja midagi muuta."}
+{"input": "Ma jälgisin peaaegu terve aasta ja tulin kokkuvõtteks, et on vaja midagi muuta.", "target": "Ma jälgisin nende tööd neid peaaegu terve aasta ja jõudsin järeldusele, et midagi on vaja muuta."}
+{"input": "Ma jälgisin peaaegu terve aasta ja tulin kokkuvõtteks, et on vaja midagi muuta.", "target": "Ma jälgisin nende tegevust neid peaaegu terve aasta ja jõudsin järeldusele, et midagi on vaja muuta."}
+{"input": "Asi on selles, et see firma ei täita oma teenust, nii hästi ja korralikult, kui oli kirjanud lepingu järgi.", "target": "Asi on selles, et see firma ei paku oma teenust nii hästi ja korralikult, kui oli lepingus kirjutatud."}
+{"input": "Asi on selles, et see firma ei täita oma teenust, nii hästi ja korralikult, kui oli kirjanud lepingu järgi.", "target": "Asi on selles, et see firma ei täida oma kohustusi nii hästi ja korralikult, kui oli kirjas lepingus."}
+{"input": "Asi on selles, et see firma ei täita oma teenust, nii hästi ja korralikult, kui oli kirjanud lepingu järgi.", "target": "Asi on selles, et see firma ei täida oma kohustusi nii hästi ja korralikult, kui oli lubatud lepingu järgi."}
+{"input": "Näiteks: talvel tänavadel ja parkidel olid suured hanged, millest tekkisid avariid ja ohlikuid situatsiooneid.", "target": "Näiteks: talvel olid tänavatel ja parkides suured hanged, millest tekkisid avariid ja ohtlikud situatsioonid."}
+{"input": "Näiteks: talvel tänavadel ja parkidel olid suured hanged, millest tekkisid avariid ja ohlikuid situatsiooneid.", "target": "Näiteks olid talvel tänavatel ja parkides suured hanged, millest tekkisid avariid ja ohtlikud situatsioonid."}
+{"input": "Näiteks: talvel tänavadel ja parkidel olid suured hanged, millest tekkisid avariid ja ohlikuid situatsiooneid.", "target": "Näiteks olid talvel tänavatel ja parkides suured hanged, mis tekitasid avariisid ja ohtlikke situatsioone."}
+{"input": "Sügisel tänavad olid ka väga mustad.", "target": "Sügisel olid tänavad ka väga mustad."}
+{"input": "Sügisel tänavad olid ka väga mustad.", "target": "Sügisel olid ka tänavad väga mustad."}
+{"input": "Sügisel tänavad olid ka väga mustad.", "target": "Ka sügisel olid tänavad väga mustad."}
+{"input": "Sügisel tänavad olid ka väga mustad.", "target": "Tänavad olid ka sügisel väga mustad."}
+{"input": "Aga suvel oli nii palju tolmu ja sori, et see häiris meie elu.", "target": "Aga suvel oli nii palju tolmu ja sodi, et see häiris meie elu."}
+{"input": "Loodan, et Te üle vaadate selle firmaga lepingut ja aidake olukorra lahendada.", "target": "Loodan, et Te vaatate selle firma lepingu üle ja aitate olukorra lahendada."}
+{"input": "Loodan, et Te üle vaadate selle firmaga lepingut ja aidake olukorra lahendada.", "target": "Loodan, et Te vaatate üle lepingu selle firmaga ja aitate olukorda lahendada."}
+{"input": "Lugupidamisega, J. ---", "target": "Lugupidamisega J. ---"}
+{"input": "Lugupeetud omavalitsuse juhataja!", "target": "Lugupeetud omavalitsuse juhataja!"}
+{"input": "mina olen Karl ---, elan aderssil: Mustakivi tee ---, korter ---.", "target": "Mina olen Karl ---, elan aadressil Mustakivi tee ---, korter ---."}
+{"input": "Mina pöördun Teie juurde sellise probleemiga.", "target": "Mina pöördun Teie poole sellise probleemiga."}
+{"input": "Mina pöördun Teie juurde sellise probleemiga.", "target": "Ma pöördun Teie poole sellise probleemiga."}
+{"input": "Eelmisest aastast meie tänavate ja parkide hooldustööd teostatakse uue firmaga \" Mugav linn \".", "target": "Eelmisest aastast teostab meie tänavate ja parkide hooldustööd uus firma Mugav Linn."}
+{"input": "Tahaksin märkida, et teenuste kvaliteet muutus halvemaks", "target": "Tahaksin märkida, et teenuste kvaliteet on muutunud halvemaks."}
+{"input": "Teed on must, parkimiskohad halvas seisundis.", "target": "Teed on mustad, parkimiskohad halvas seisundis."}
+{"input": "Nad pole märgitud selgelt ja õigesti, invaliidi koht ei ole värvitud sinise värviga, märkust ei ole.", "target": "Need pole selgelt ja õigesti märgitud, invaliidikoht ei ole värvitud sinise värviga, märki ei ole."}
+{"input": "Nad pole märgitud selgelt ja õigesti, invaliidi koht ei ole värvitud sinise värviga, märkust ei ole.", "target": "Need pole selgelt ja õigesti märgitud, invaliidikoht ei ole siniseks värvitud, märk on puudu."}
+{"input": "Asfaalt on kahjustustega ja nii edasi, ja nii edasi - te teate kõik ise.", "target": "Asfalt on kahjustustega ja nii edasi ja nii edasi - te teate kõike ise."}
+{"input": "Koristamise tööd teostatakse ainult kord nädalas kella neljast hommikul vaatamata sellele, et kõik magavad sellel ajal.", "target": "Koristamise töid teostatakse ainult kord nädalas kella neljast hommikul vaatamata sellele, et kõik sellel ajal magavad."}
+{"input": "Koristamise tööd teostatakse ainult kord nädalas kella neljast hommikul vaatamata sellele, et kõik magavad sellel ajal.", "target": "Koristustöid teostatakse ainult kord nädalas kella neljast hommikul vaatamata sellele, et kõik sel ajal magavad."}
+{"input": "Meie peres on kaks last ning nad ei saa magada pärast sellist koristamist kuni hommikuni.", "target": "Meie peres on kaks last ning nad ei saa magada pärast sellist koristamist kuni hommikuni."}
+{"input": "Ma tean et teenustasu muutus suuremaks, kas Teie saaksite selgitada meie elanikutele miks nii toimus?", "target": "Ma tean, et teenustasu muutus suuremaks. Kas Teie saaksite selgitada meie elanikele, miks nii tehti?"}
+{"input": "Ma tean et teenustasu muutus suuremaks, kas Teie saaksite selgitada meie elanikutele miks nii toimus?", "target": "Ma tean, et teenustasu muutus suuremaks. Kas Teie saaksite selgitada meie elanikele, miks nii juhtus?"}
+{"input": "Ma tean et teenustasu muutus suuremaks, kas Teie saaksite selgitada meie elanikutele miks nii toimus?", "target": "Ma tean, et teenustasu muutus suuremaks, kas Teie saaksite selgitada meie elanikele, miks nii tehti?"}
+{"input": "Ma tean et teenustasu muutus suuremaks, kas Teie saaksite selgitada meie elanikutele miks nii toimus?", "target": "Ma tean, et teenustasu muutus suuremaks, kas Teie saaksite selgitada meie elanikele, miks nii juhtus?"}
+{"input": "Ma elan selles majas juba kolmkümmend aastat.", "target": "Ma elan selles majas juba kolmkümmend aastat."}
+{"input": "Varem ma millegi ei kohtunud samasuguse probreemidega.", "target": "Ma ei ole varem iialgi ole samasugust probleemi kohanud."}
+{"input": "Varem ma millegi ei kohtunud samasuguse probreemidega.", "target": "Varem ei ole ma millalgi ole samasugust probleemi kohanud."}
+{"input": "Palun läbi vaadata lepingutingimusi, kutsuda omanikukoosolekut ja lahendada kõik küsimusi järgmise kuu jooksul", "target": "Palun lepingutingimused läbi vaadata, kutsuda kokku omanike koosolek ja lahendada kõik küsimused järgmise kuu jooksul."}
+{"input": "Ootan Teie vastust telefooni teel ---- või e-mailile ---@hot.ee", "target": "Ootan Teie vastust telefoni teel ---- või e-postile ---@hot.ee."}
+{"input": "Ootan Teie vastust telefooni teel ---- või e-mailile ---@hot.ee", "target": "Ootan Teie vastust telefoni teel ---- või e-mailile ---@hot.ee."}
+{"input": "Tervitades, Karl ---", "target": "Tervitades Karl ---"}
+{"input": "Tere, lugupeedud Kadri ---.", "target": "Tere, lugupeetud Kadri ---."}
+{"input": "Tere, lugupeedud Kadri ---.", "target": "Tere, lugupeetud Kadri ---!"}
+{"input": "Tere, lugupeedud Kadri ---.", "target": "Tere, lugupeetud Kadri ---"}
+{"input": "Mina olen Juta ---.", "target": "Mina olen Juta ---."}
+{"input": "Ma elan Kundas oma majas Pargi ---.", "target": "Ma elan Kundas oma majas aadressil Pargi ---."}
+{"input": "Eelmisel aastal meie linnas oli vahetanud tänavate ja parkide hooldus firma.", "target": "Eelmisel aastal vahetus meie linnas tänavate ja parkide hooldusfirma."}
+{"input": "Mina ei ole rahul uue firma \" Puhas loodus \" tööga.", "target": "Mina ei ole rahul uue firma Puhas Loodus tööga."}
+{"input": "See firma töötab meie linnas juba pool aasta.", "target": "See firma töötab meie linnas juba pool aastat."}
+{"input": "Nad hakkasid oma tegevus oktoobrist 2017 a.", "target": "Nad alustasid oma tegevust 2017. a oktoobrist."}
+{"input": "See aastas sadas palju lund.", "target": "Sellel aastal sadas palju lund."}
+{"input": "See aastas sadas palju lund.", "target": "Sel aastal sadas palju lund."}
+{"input": "Firma peab puhastada kõik teed.", "target": "Firma peab kõik teed puhastama."}
+{"input": "Nad teevad seda, aga traktorijuhid lükkavad lumi kokku minu värava ees.", "target": "Nad teevad seda, aga traktorijuhid lükkavad lume kokku minu värava ette."}
+{"input": "Pärast seda mina pean puhastada oma trotuariosa.", "target": "Pärast seda pean mina puhastama oma kõnniteeosa."}
+{"input": "Mina olen vana inimene ja minu jaoks see on väga raske.", "target": "Mina olen vana inimene ja minu jaoks on see väga raske."}
+{"input": "Mina olen vana inimene ja minu jaoks see on väga raske.", "target": "Ma olen vana inimene ja minu jaoks on see väga raske."}
+{"input": "Ma provisin rääkida traaktorijuhiga, aga tema ei kuule mind.", "target": "Ma proovisin rääkida traktorijuhiga, aga tema ei kuula mind."}
+{"input": "Linnas räägitakse, et see probleem ei ole ainult mul.", "target": "Linnas räägitakse, et see probleem ei ole ainult mul."}
+{"input": "Minu naabrinaine tütar Liis käib lasteaeda.", "target": "Minu naabrinaise tütar Liis käib lasteaias."}
+{"input": "Tema ema ütles ka, kui hommikuti kell pool kaheksa nad tulevad lasteaeda juurde, seal ei ole veel trotuaar puhas.", "target": "Tema ema ütles ka, et kui nad lähevad hommikuti kell pool kaheksa lasteaia juurde, siis siis ei ole seal veel kõnnitee puhas."}
+{"input": "Tema ema ütles ka, kui hommikuti kell pool kaheksa nad tulevad lasteaeda juurde, seal ei ole veel trotuaar puhas.", "target": "Tema ema ütles ka, et kui nad hommikuti kell pool kaheksa lasteaia juurde lähevad, ei ole seal veel kõnnitee puhas."}
+{"input": "Minu arvates, on vaja vahetada traktorijuhi, kui tema ei oska korralikult oma töö teha.", "target": "Minu arvates on vaja vahetada traktorijuhti, kui tema ei oska korralikult oma tööd teha."}
+{"input": "Minu arvates, on vaja vahetada traktorijuhi, kui tema ei oska korralikult oma töö teha.", "target": "Minu arvates on vaja vahetada traktorijuhti, kui ta ei oska korralikult oma tööd teha."}
+{"input": "Palun rääkige see firma juhatajaga.", "target": "Palun rääkige selle firma juhatajaga."}
+{"input": "Mina ootan Teie vastu.", "target": "Mina ootan Teie vastust."}
+{"input": "Mina ootan Teie vastu.", "target": "Ma ootan Teie vastust."}
+{"input": "Juta --- 15.02.2018a", "target": "Juta --- 15.02.2018a"}
+{"input": "Tere!", "target": "Tere!"}
+{"input": "lugupeetud ametnikud!", "target": "Lugupeetud ametnikud!"}
+{"input": "Eelmisel aastal Te sõlmisite lepingu, mille kohustused on linna tänavate ja parkide hooldamine.", "target": "Eelmisel aastal sõlmisite Te lepingu, mille kohustused on linna tänavate ja parkide hooldamine."}
+{"input": "Mina, nagu linnaelanik, arvan, et firma ei täidetud oma kohustused.", "target": "Mina kui linnaelanik arvan, et firma ei täitnud oma kohustusi."}
+{"input": "Ma ei ole nende tööga rahul jargmistel põhjustel.", "target": "Ma ei ole nende tööga rahul järgmistel põhjustel:"}
+{"input": "1. Talvel firma töötajad algavad kõnniteed puhastamine ainult kell 9.00.", "target": "1. Talvel alustavad firma töötajad kõnniteede puhastamisega alles kell 9.00."}
+{"input": "1. Talvel firma töötajad algavad kõnniteed puhastamine ainult kell 9.00.", "target": "1. Talvel alustavad firma töötajad kõnniteede puhastamist alles kell 9.00."}
+{"input": "See on väga hilja.", "target": "See on väga hilja."}
+{"input": "Inimesed käivad tööl või lapsed koolis on sunnitud minna uppudes põlveni lumes või porises.", "target": "Inimesed käivad tööl või lapsed koolis nad ja on sunnitud minema, uppudes põlvini lumme või porisse."}
+{"input": "Inimesed käivad tööl või lapsed koolis on sunnitud minna uppudes põlveni lumes või porises.", "target": "Inimesed käivad tööl või lapsed koolis nad ning on sunnitud minema, uppudes põlvini lumme või porisse."}
+{"input": "See mitte ainult ebamugav ja raske aga veel on väga ohtlik, sellepärast lume all peitakse jää.", "target": "See pole mitte ainult ebamugav ja raske, aga on ka väga ohtlik, sellepärast et lume all on peidus jää."}
+{"input": "See mitte ainult ebamugav ja raske aga veel on väga ohtlik, sellepärast lume all peitakse jää.", "target": "See pole mitte ainult ebamugav ja raske, aga on ka väga ohtlik, sellepärast et lume all peitub jää."}
+{"input": "2. Varem töötanud firma kõik korjanud linna tänavadel lumi veedas linna väljaspoole.", "target": "2. Varem töötanud firma korjas linna tänavatelt kogu lume ja vedas linnast väljaspoole."}
+{"input": "2. Varem töötanud firma kõik korjanud linna tänavadel lumi veedas linna väljaspoole.", "target": "2. Varem töötanud firma korjas linnatänavatelt kokku kogu lume ja vedas linnast välja."}
+{"input": "Aga uus firma kogub teda ühile hunnikule ( võin öelda ühele mäele ) linna piiril.", "target": "Aga uus firma kogub seda ühte hunnikusse ( võin öelda ühte mäkke ) linna piiril."}
+{"input": "Seda teha ei tohi.", "target": "Seda teha ei tohi."}
+{"input": "Seda teha ei tohi.", "target": "Seda ei tohi teha."}
+{"input": "Lapsed ronivad ja jooksevad sellel mäes aga see on samuti väga ohtlik.", "target": "Lapsed ronivad ja jooksevad sellel mäel, aga see on samuti väga ohtlik."}
+{"input": "Olen kindel, et sarnased ja teised pretensioonid on ka teistel linnaelanikudel.", "target": "Olen kindel, et sarnased ja teised pretensioonid on ka teistel linnaelanikel."}
+{"input": "Olen kindel, et sarnased ja teised pretensioonid on ka teistel linnaelanikudel.", "target": "Olen kindel, et sarnased ja teised pretensioonid on ka teistel linnaelanikkudel."}
+{"input": "Ning neid on palju.", "target": "Ning neid on palju."}
+{"input": "Aga firma töötab linnas ainult kolm kuud.", "target": "Aga firma töötab linnas ainult kolmandat kuud."}
+{"input": "Aga firma töötab linnas ainult kolm kuud.", "target": "Aga firma töötab linnas alles kolmandat kuud."}
+{"input": "Aga firma töötab linnas ainult kolm kuud.", "target": "Aga firma töötab linnas ainult kolm kuud."}
+{"input": "Sellepärast mul on ettepanek.", "target": "Sellepärast on mul ettepanek."}
+{"input": "Korraldada koosolekut, kus linnaelanikud võiksid kohtuda firma esindajatega ja arutleda tekkitud probleemid.", "target": "Korraldada koosolek, kus linnaelanikud võiksid kohtuda firma esindajatega ja arutada tekkinud probleeme."}
+{"input": "Loodan Teie kiire vastust.", "target": "Loodan Teilt kiiret vastust."}
+{"input": "Lugupidamisega, Sergei --- +372--- ---@mail.ee", "target": "Lugupidamisega Sergei --- +372--- ---@mail.ee"}
+{"input": "Kirjutan Teile palvega tänavate ja parkide hooldamist firmat vahetada, sest ma ei ole selle firma tööga rahul.", "target": "Kirjutan Teile palvega vahetada tänavate ja parkide hooldamise firmat, sest ma ei ole selle firma tööga rahul."}
+{"input": "Kirjutan Teile palvega tänavate ja parkide hooldamist firmat vahetada, sest ma ei ole selle firma tööga rahul.", "target": "Kirjutan Teile palvega tänavate ja parkide hooldamise firmat vahetada, sest ma ei ole selle firma tööga rahul."}
+{"input": "Mind häirib see asi, et mul on väike laps, kellel on vaja pärist lõunat magama, aga lõuna ajal algatakse tanävate pesemine ja parkide kohtade hooldamine.", "target": "Mind häirib see asi, et mul on väike laps, kellel on vaja pärast lõunat magada, aga lõuna ajal alustatakse tänavate pesemist ja parkide hooldamist."}
+{"input": "Mind häirib see asi, et mul on väike laps, kellel on vaja pärist lõunat magama, aga lõuna ajal algatakse tanävate pesemine ja parkide kohtade hooldamine.", "target": "Mind häirib see, et mul on väike laps, kellel on vaja pärast lõunat magada, aga lõuna ajal alustatakse tänavate pesemist ja parkide hooldamist."}
+{"input": "Tore on see, et hooldamine tehakse, aga aeg selleks on ebamugav.", "target": "Tore on see, et hooldamist tehakse, aga aeg selleks on ebamugav."}
+{"input": "Tore on see, et hooldamine tehakse, aga aeg selleks on ebamugav.", "target": "Tore on see, et hooldamist tehakse, aga aeg on selleks ebamugav."}
+{"input": "Kohalik omavalitsus sõlmis ainult eelmisel aastal uue teenuspakkujaga lepingu.", "target": "Kohalik omavalitsus sõlmis alles eelmisel aastal lepingu uue teenusepakkujaga."}
+{"input": "Kohalik omavalitsus sõlmis ainult eelmisel aastal uue teenuspakkujaga lepingu.", "target": "Kohalik omavalitsus sõlmis alles eelmisel aastal uue teenusepakkujaga lepingu."}
+{"input": "Võib olla seda ebamugavust hooldamise ajaga saab lahendada.", "target": "Võib-olla saab seda ebamugavust hooldamise ajaga lahendada."}
+{"input": "Võib olla seda ebamugavust hooldamise ajaga saab lahendada.", "target": "Võibolla saab seda ebamugavust hooldamise ajaga lahendada."}
+{"input": "Minu ettepanek on selline, äkki saab meil tänavate ja parkide hooldamise aja muuta hommikupooliku ajaks.", "target": "Minu ettepanek on selline, et äkki saab meil tänavate ja parkide hooldamise aja muuta hommikupoolsemaks."}
+{"input": "Minu ettepanek on selline, äkki saab meil tänavate ja parkide hooldamise aja muuta hommikupooliku ajaks.", "target": "Minu ettepanek on selline: äkki saab meie tänavate ja parkide hooldamise aja tõsta hommikupoolikule."}
+{"input": "Hommikul kõik inimesed on tööl, lapsed lähevad kooli ja see oleks tore aeg tänavate ja parkide hooldamiseks, sest parkide kohad on põhimõtteliselt tühjad.", "target": "Hommikul on kõik inimesed tööl, lapsed lähevad kooli ja see oleks tore aeg tänavate ja parkide hooldamiseks, sest pargid on põhimõtteliselt tühjad."}
+{"input": "Loodan Teie arusaamise eest ja loodan, et minu palve leiab lahenduse tänavate ja parkide hooldamise aja vahetamiseks.", "target": "Loodan Teie arusaamisele ja loodan, et minu palve leiab lahenduse tänavate ja parkide hooldamise aja vahetamiseks."}
+{"input": "Loodan Teie arusaamise eest ja loodan, et minu palve leiab lahenduse tänavate ja parkide hooldamise aja vahetamiseks.", "target": "Tänan Teid arusaamise eest ja loodan, et minu palve tänavate ja parkide hooldamise aja vahetamiseks leiab lahenduse."}
+{"input": "Loodan Teie arusaamise eest ja loodan, et minu palve leiab lahenduse tänavate ja parkide hooldamise aja vahetamiseks.", "target": "Loodan Teie arusaamise eest ja loodan, et minu palve tänavate ja parkide hooldamise aja vahetamiseks leiab lahenduse."}
+{"input": "Teie linna elanik.", "target": "Teie linna elanik"}
+{"input": "Alina.", "target": "Alina"}
+{"input": "Lugupeetud omavalitsuse ametnik, kirjutan teile kaebusega, sest hakkasin märkama, et meie tänavate ja parkide hooldamise tase hakkas halvenema.", "target": "Lugupeetud omavalitsuse ametnik Kirjutan teile kaebusega, sest hakkasin märkama, kuidas meie tänavate ja parkide hooldamise tase hakkas halvenema."}
+{"input": "Lugupeetud omavalitsuse ametnik, kirjutan teile kaebusega, sest hakkasin märkama, et meie tänavate ja parkide hooldamise tase hakkas halvenema.", "target": "Lugupeetud omavalitsuse ametnik! Kirjutan teile kaebusega, sest hakkasin märkama, kuidas meie tänavate ja parkide hooldamise tase hakkas halvenema."}
+{"input": "Ma ei ole rahul sellega, et vähenesid parkimiskohad autodele ja kui ma oma lastedega sõidan pargisse jalutamas, siis ma isegi ei tea kuhu oma auto jätta, sest vaba kohte üldse ei ole.", "target": "Ma ei ole sellega rahul, et vähenesid parkimiskohad autodele, ja kui ma sõidan oma lastega parki jalutama, siis ma isegi ei tea, kuhu oma autot jätta, sest vabu kohti üldse ei ole."}
+{"input": "Teine põhjus on see, et parkides ja tänavatel ei ole uusi laste mänguplatse.", "target": "Teine põhjus on see, et parkides ja tänavatel ei ole uusi laste mänguplatse."}
+{"input": "Eile jalutasime lastedega ja märkasime, et vanad mänguplatsid on juba katki tehtud ja lastedele seal oma aega veeta on väga ohtlik.", "target": "Eile jalutasime lastega ja märkasime, et vanad mänguplatsid on juba katki tehtud ja lastel on seal väga ohtlik oma aega veeta."}
+{"input": "Kolmas põhjus on see, et tänavates ja parkides on palju prügi, aga prügikaste leidub seal väga vähe.", "target": "Kolmas põhjus on see, et tänavatel ja parkides on palju prügi, aga prügikaste leidub seal väga vähe."}
+{"input": "Inimesed viskavad erinevaid pabereid rohile, erinevaid purge ja muu prügi.", "target": "Inimesed viskavad rohule erinevaid pabereid, erinevaid purke ja muud prügi."}
+{"input": "Lahendamisele pakkun teile luua rohkem parkimiskohti autodele või üldse ehitada üks suur parkla.", "target": "Lahenduseks pakun teil luua rohkem parkimiskohti autodele või üldse ehitada üks suur parkla."}
+{"input": "Luua uusi mänguplatse lastedele, kas või korvpalliplatsi või jalgpalliplatsi, ja loomulikult panna rohkem prügikaste, et jalutada oli meeldiv ja õhk parkides oli puhas.", "target": "Luua lastele uusi mänguplatse, kas või korvpalliplats või jalgpalliplats, ja loomulikult panna rohkem prügikaste, et jalutada oleks meeldiv ja õhk parkides oleks puhas."}
+{"input": "Väga loodan, et te loete mu kaebuse ja muudate seda olukorra.", "target": "Väga loodan, et te loete mu kaebust ja muudate seda olukorda."}
+{"input": "Mul tuleb väga meeldiv.", "target": "Mul oleks väga meeldiv."}
+{"input": "Lugupeetud omavalitsus!", "target": "Lugupeetud omavalitsus!"}
+{"input": "Ma olen meie linna elanik Viktor --- ning ma olen mures teenusepakkujaga lepungu, mis Te sõlmisite eelmisel aastal pärast.", "target": "Ma olen meie linna elanik Viktor --- ning ma olen mures teenusepakkuja lepingu pärast, mille Te eelmisel aastal sõlmisite."}
+{"input": "See firma vastas meie linna tänavate ja parkide hooldamise eest ning ma ei jäänud rahule selle firma tööga.", "target": "See firma vastutab meie linna tänavate ja parkide hooldamise eest ning ma ei jäänud selle firma tööga rahule."}
+{"input": "Nagu teenusepakkumise firma rääkis, et kõik meie tänavad on puhas ja korras nende firma töötamise ajal, aga park on restavreeritud.", "target": "Teenusepakkuja firma rääkis, et nende firma töötamise ajal on kõik meie tänavad puhtad ja korras ja park on restaureeritud."}
+{"input": "Aga seda ei juhtinud ning isegi vastupidi, et meie linna tänavatel on palju prügi ning ei keegi ei korista seda, aga park ei olnud restavreeritud ning seisukord pargis praegu halvem, kui viis aastat tagasi.", "target": "Aga seda ei juhtunud ning vastupidi - meie linna tänavatel on palju prügi ning keegi ei korista seda, aga park ei olnud restaureeritud ning seisukord pargis on praegu halvem kui viis aastat tagasi."}
+{"input": "Aga seda ei juhtinud ning isegi vastupidi, et meie linna tänavatel on palju prügi ning ei keegi ei korista seda, aga park ei olnud restavreeritud ning seisukord pargis praegu halvem, kui viis aastat tagasi.", "target": "Aga seda ei juhtunud ning vastupidi - meie linna tänavatel on palju prügi ning keegi ei korista seda, parki aga ei restaureeritud ning pargis on seisukord on praegu halvem kui viis aastat tagasi."}
+{"input": "Praegu pargis on ka nii palju prügi, samuti pargis puuduvad isegi istukohad, sest kõik need on rakendatud.", "target": "Praegu on pargis ka nii palju prügi, samuti puuduvad pargis isegi istekohad, sest kõik need on rakenduses."}
+{"input": "Praegu pargis on ka nii palju prügi, samuti pargis puuduvad isegi istukohad, sest kõik need on rakendatud.", "target": "Praegu on pargis ka nii palju prügi, samuti puuduvad pargis isegi istekohad, sest need on kõik kasutuses."}
+{"input": "Praegu pargis on ka nii palju prügi, samuti pargis puuduvad isegi istukohad, sest kõik need on rakendatud.", "target": "Praegu on pargis ka nii palju prügi, samuti puuduvad pargis isegi istekohad, sest need on kõik võetud."}
+{"input": "Samuti meie pargis ei ole paigaldatud prügikorve ning inimesed viskavad ära prügi kuhu nad tahavad.", "target": "Samuti ei ole meie parki paigaldatud prügikorve ning inimesed viskavad prügi ära, kuhu nad tahavad."}
+{"input": "Järgmine põhjus selles, et meie linnas olid kaks lapseplatsi, aga see firma arvas, et need ei olnud sobivad kohad laste jaoks ning praegu need puuduvad ja mitte midagi ei ehitati nende lapseplatside asemel.", "target": "Järgmine põhjus on selles, et meie linnas oli kaks lasteplatsi, aga see firma arvas, et need ei olnud laste jaoks sobivad kohad ning praegu need puuduvad ja mitte midagi ei ehitatud nende lasteplatside asemele."}
+{"input": "Minu arvates omavalitsusel on vaja vahetada teenusupakkujat meie linna tänavate ja parkide hooldamiseks.", "target": "Minu arvates on omavalitsusel vaja vahetada teenusepakkujat meie linna tänavate ja parkide hooldamiseks."}
+{"input": "Loodan, Te teete midagi selle probleemi lahendamiseks.", "target": "Loodan, et Te teete midagi selle probleemi lahendamiseks."}
+{"input": "Lugupidamisega, Viktor ---, linna kodanik", "target": "Lugupidamisega Viktor ---, linna kodanik"}
+{"input": "Lugupidamisega, Viktor ---, linna kodanik", "target": "Lugupidamisega Viktor ---, linnakodanik"}
+{"input": "Tere, lugupeetud omavalistuse liiged!", "target": "Tere, lugupeetud omavalitsuse liikmed!"}
+{"input": "Eelmisel aastal meie omavalitsus sõlmis tänavate ja parkide hooldamiseks lepingu uue teenusefirmaga nimega \" Uus täht \".", "target": "Eelmisel aastal sõlmis meie omavalitsus tänavate ja parkide hooldamiseks lepingu uue teenusefirmaga nimega Uus Täht."}
+{"input": "Mina olen maja omanik ja elan Piiri tänaval ( maja number --- ), kus firma \" Uus täht \" on renoveerinud teed.", "target": "Mina olen majaomanik ja elan Piiri tänaval ( majas number --- ), kus firma Uus Täht on renoveerinud teid."}
+{"input": "Mina olen maja omanik ja elan Piiri tänaval ( maja number --- ), kus firma \" Uus täht \" on renoveerinud teed.", "target": "Mina olen majaomanik ja elan Piiri tänaval ( majas number --- ), kus firma Uus Täht teed renoveerinud teed."}
+{"input": "Ma ei ole selle firma tööga rahul üldse.", "target": "Ma ei ole selle firma tööga rahul üldse."}
+{"input": "Ma ei ole selle firma tööga rahul üldse.", "target": "Ma ei ole selle firma tööga üldse rahul."}
+{"input": "Teekate kvaliteet on nii madal, et esimese vihma pärast sai tee vigu ja minu auto ratas oli parandatud.", "target": "Teekatte kvaliteet on nii madal, et pärast esimest vihma sai tee viga ja minu auto ratast oli vaja parandada."}
+{"input": "Õnneks, mul on kasko kindlustus, aga omavastutus minu paketis on 200 eurot, mida ma pean maksma oma taskust igal juhul.", "target": "Õnneks on mul kaskokindlustus, aga omavastutus on minu paketis 200 eurot, mille ma pean maksma oma taskust igal juhul."}
+{"input": "Õnneks, mul on kasko kindlustus, aga omavastutus minu paketis on 200 eurot, mida ma pean maksma oma taskust igal juhul.", "target": "Õnneks on mul kaskokindlustus, aga omavastutus minu paketis on 200 eurot, mille ma pean maksma oma taskust igal juhul."}
+{"input": "Mina pöördasin kohe firma \" Uus täht \" poole ja sain vastus, et see on täiesti minu süüdi: mina ei olnud piisavalt ettevaatlik.", "target": "Mina pöördusin kohe firma Uus Täht poole ja sain vastuse, et see on täiesti minu süü: mina ei olnud piisavalt ettevaatlik."}
+{"input": "See on aga vale!", "target": "See on aga vale!"}
+{"input": "Mul on autojuhiluba juba 20 aastat ja ma ei olnud mitte kordagi liiklusõnnestuses.", "target": "Mul on autojuhiluba juba 20 aastat ja ma pole mitte kordagi liiklusõnnetuses olnud."}
+{"input": "Lisan, et teised autoomanikud on ka ei ole selle firma tööga.", "target": "Lisan, et teised autoomanikud ei ole ka selle firma tööga rahul."}
+{"input": "Nad on valmis seda tõdema.", "target": "Nad on valmis seda tõdema."}
+{"input": "Minu arvates, olukorra võiks lahendada sellisel viisil.", "target": "Minu arvates võiks olukorra sellisel viisil lahendada."}
+{"input": "Minu arvates, olukorra võiks lahendada sellisel viisil.", "target": "Minu arvates võiks olukorra lahendada sellisel viisil."}
+{"input": "Firma \" Uus täht \" viib mulle tagasi 200 eurot, mida ma kaotasin nende töö parast, omavalitsus aga sõlmib sellel aastal teise firma uue lepungu.", "target": "Firma Uus Täht annab mulle tagasi 200 eurot, mille ma kaotasin nende töö pärast, omavalitsus aga sõlmib sellel aastal teise firmaga uue lepingu."}
+{"input": "Mina pakun firma \" Suitsupääsuke \".", "target": "Mina pakun firmat Suitsupääsuke."}
+{"input": "Mina pakun firma \" Suitsupääsuke \".", "target": "Ma pakun välja firma Suitsupääsuke."}
+{"input": "Lugupidamisega, NS.", "target": "Lugupidamisega NS."}
+{"input": "Lugupeetud hr ---,", "target": "Lugupeetud hr ---"}
+{"input": "Meie asutuse sünnipäevaks plaanitakse välja anda asutust tutvustav raamat.", "target": "Meie asutuse sünnipäevaks plaanitakse välja anda asutust tutvustav raamat."}
+{"input": "Me mõtlesime kolleegide ringis, millised mõtted on meil oma asutuse kohta.", "target": "Me mõtlesime kolleegide ringis, millised mõtted on meil oma asutuse kohta."}
+{"input": "Me mõtlesime kolleegide ringis, millised mõtted on meil oma asutuse kohta.", "target": "Me mõtlesime kolleegide ringis, millised mälestused on meil oma asutusest."}
+{"input": "Ma tulin sellesse asutusse töötama juba 6 aastat tagasi.", "target": "Ma tulin sellesse asutusse tööle juba 6 aastat tagasi."}
+{"input": "Minu vana töökoha ülemus pakkus mul teie kollektiivi tulla, sest siin on väga sõbralik tööõhkkond.", "target": "Minu vana töökoha ülemus soovitas mul teie kollektiivi tulla, sest siin on väga sõbralik tööõhkkond."}
+{"input": "Meie asutuses töötavad enesekindlad, viisakad ja töökad inimesed.", "target": "Meie asutuses töötavad enesekindlad, viisakad ja töökad inimesed."}
+{"input": "Ma leidsin siin palju uut sõpru, kes võib aidata, kui ma palusin neid.", "target": "Ma leidsin siin palju uusi sõpru, kes võivad aidata, kui ma neid palun."}
+{"input": "Mulle see atmosfäär kollektiivis väga meeldib ja ma tulen tööle iga päev hea meelega, eriti kui on vaja teha palju töid.", "target": "Mulle see atmosfäär kollektiivis väga meeldib ja ma tulen iga päev hea meelega tööle, eriti kui on vaja teha palju töid."}
+{"input": "Ma soovin kõike head meie asutusele.", "target": "Ma soovin meie asutusele kõike head."}
+{"input": "Minu meelest, 10-15 aasta pärast asutus võiks olla samasugune, võib olla midagi uuendab, aga õhkkond jääb samaks.", "target": "Minu meelest võiks asutus 10-15 aasta pärast olla samasugune, võib-olla midagi uuendatakse, aga õhkkond jääks samaks."}
+{"input": "Minu meelest, 10-15 aasta pärast asutus võiks olla samasugune, võib olla midagi uuendab, aga õhkkond jääb samaks.", "target": "Minu meelest võiks asutus 10-15 aasta pärast olla samasugune, võibolla midagi uuendatakse, aga õhkkond jääks samaks."}
+{"input": "See on väga tähtis, et te tunnete huvi oma mõtte kohta.", "target": "See on väga tähtis, et te tunnete huvi meie mõtete vastu."}
+{"input": "Ma olen väga rõõmus, et töötan selle asutuses.", "target": "Ma olen väga rõõmus, et töötan selles asutuses."}
+{"input": "Lugupidamisega, Liina ---.", "target": "Lugupidamisega Liina ---"}
+{"input": "Personalijuhile kiri.", "target": "Kiri personalijuhile."}
+{"input": "Tere, Tõnis, kirjutan teile seda lühike kiri, et tahaksin saata oma mõtteid oma asutuse kohta uue raamatu jaoks.", "target": "Tere, Tõnis! Kirjutan Teile selle lühikese kirja, sest tahaksin uue raamatu jaoks oma asutuse kohta oma mõtteid saata."}
+{"input": "Tere, Tõnis, kirjutan teile seda lühike kiri, et tahaksin saata oma mõtteid oma asutuse kohta uue raamatu jaoks.", "target": "Tere, Tõnis! Kirjutan teile selle lühikese kirja, sest tahaksin uue raamatu jaoks oma asutuse kohta oma mõtteid saata."}
+{"input": "Mul on huvi rääkida, kuidas mina üldse sattusin sellesse asutusse töötama.", "target": "Mul on huvi rääkida, kuidas mina üldse sattusin sellesse asutusse töötama."}
+{"input": "Minul olid probleemid eelmises töökohas kollektiiviga ja mul pole võimalusi uut kohta leida, aga üks minu sõber soovitan minna sinna ja vestelda direktoriga, seda ma tegin ja praegu mul on nii hästi amet.", "target": "Minul olid eelmises töökohas probleemid kollektiiviga kollektiiviga ja mul polnud võimalust uut kohta leida, aga üks minu sõber soovitas tulla siia ja vestelda direktoriga, seda ma tegin ja praegu on mul nii hea amet."}
+{"input": "Meie kollektiivis on ainult elurõõmsad ja abivalmsad inimesed, mulle sajaprotsendiliselt meeldib see asi.", "target": "Meie kollektiivis on ainult elurõõmsad ja abivalmid inimesed, mulle sajaprotsendiliselt meeldib see asi."}
+{"input": "Tööõhkkond on ka muidugi, parem, kui teistes kohtades kus ma töötasin.", "target": "Tööõhkkond on ka muidugi parem kui teistes kohtades, kus ma töötasin."}
+{"input": "Mulle meeldib, arvatavasti, kõik mida meil on, siin ka väikesed probleemid on ka olemas, aga neid me parandame kõik koos.", "target": "Mulle meeldib arvatavasti kõik, mis meil on, siin on ka väikesed probleemid olemas, aga need lahendame me kõik koos."}
+{"input": "Usun, et 10-15 aasta pärast võivad olla siin ainult head muutused, võimalikult ehitati kõrval ilust parki, võib olla palk saab rohkem, ei tea, aga soovin ainult head.", "target": "Usun, et 10-15 aasta pärast võivad olla siin ainult head muudatused, võimalik et, kõrvale ehitatakse ilus park, võib-olla saab rohkem palka, ei tea, aga soovin ainult head."}
+{"input": "Usun, et 10-15 aasta pärast võivad olla siin ainult head muutused, võimalikult ehitati kõrval ilust parki, võib olla palk saab rohkem, ei tea, aga soovin ainult head.", "target": "Usun, et 10-15 aasta pärast võivad olla siin ainult head muudatused, võimalik et, kõrvale ehitatakse ilus park, võibolla saab rohkem palka, ei tea, aga soovin ainult head."}
+{"input": "Usun, et 10-15 aasta pärast võivad olla siin ainult head muutused, võimalikult ehitati kõrval ilust parki, võib olla palk saab rohkem, ei tea, aga soovin ainult head.", "target": "Usun, et 10-15 aasta pärast võivad olla siin ainult head muudatused, võimalikult kõrvale ehitatakse ilus park, võib-olla saab rohkem palka, ei tea, aga soovin ainult head."}
+{"input": "Usun, et 10-15 aasta pärast võivad olla siin ainult head muutused, võimalikult ehitati kõrval ilust parki, võib olla palk saab rohkem, ei tea, aga soovin ainult head.", "target": "Usun, et 10-15 aasta pärast võivad olla siin ainult head muudatused, võimalikult kõrvale ehitatakse ilus park, võibolla saab rohkem palka, ei tea, aga soovin ainult head."}
+{"input": "Sellega ma lõpetan, ootan teie vastust, kas oli minu kiri kasulik või mitte?", "target": "Sellega ma lõpetan. Ootan Teie vastust, kas minu kiri oli kasulik või mitte?"}
+{"input": "Sellega ma lõpetan, ootan teie vastust, kas oli minu kiri kasulik või mitte?", "target": "Sellega ma lõpetan. Ootan teie vastust, kas minu kiri oli kasulik või mitte?"}
+{"input": "Viktor.", "target": "Viktor."}
+{"input": "Lugupeetud Kadri ---!", "target": "Lugupeetud Kadri ---!"}
+{"input": "Eile mul oli hea meel, et meie asutuse sünnipäevaks plaanitakse välja anda asutust tutvustav raamat, sest töötajatel on palju erinevad loost, mis on seotud meie asutusega.", "target": "Eile oli mul hea meel, et meie asutuse sünnipäevaks plaanitakse välja anda asutust tutvustav raamat, sest töötajatel on palju erinevaid lugusid, mis on seotud meie asutusega."}
+{"input": "Eile mul oli hea meel, et meie asutuse sünnipäevaks plaanitakse välja anda asutust tutvustav raamat, sest töötajatel on palju erinevad loost, mis on seotud meie asutusega.", "target": "Eile oli mul hea meel, et meie asutuse sünnipäevaks plaanitakse välja anda asutust tutvustav raamat, sest töötajatel on palju erinevaid lugusid, mis on meie asutusega seotud."}
+{"input": "Ma ka tahan oma mõtteid asutuse kohta saata.", "target": "Ma tahan ka oma mõtteid asutuse kohta saata."}
+{"input": "Ma ka tahan oma mõtteid asutuse kohta saata.", "target": "Ma tahan ka saata oma mõtteid asutuse kohta."}
+{"input": "Pärast põhikooli lõpetamist otsisin töö Narvas, ajalehes oli näinud, et meie linnas avatakse uus raamatukogu, pärast paar nädalat ma juba töötasin meie raamatukogus \" Ühiskond \".", "target": "Pärast põhikooli lõpetamist otsisin tööd Narvas, ajalehest olin näinud, et meie linnas avatakse uus raamatukogu, pärast paari nädalat töötasin ma juba meie raamatukogus Ühiskond."}
+{"input": "Paljud arvavad, et raamatupidaja töö on kergem kui teised tööd, aga see poole nii.", "target": "Paljud arvavad, et raamatukoguhoidja töö on kergem kui teised tööd, aga see pole nii."}
+{"input": "Ühelt poolt see töö on kerge, sest sa ainult pead istuma ja anna raamatuid, teiselt poolt sa pead teama missugused raamatud on raamatukogus, millest need on, teatama missugused raamatud sobivad näiteks noortele, nõu anda ja sa veel pead arvutis oskama töötada.", "target": "Ühelt poolt on see töö kerge, sest sa pead ainult istuma ja andma raamatuid, teiselt poolt pead sa teadma, missugused raamatud on raamatukogus, millest need on, teadma missugused raamatud sobivad näiteks noortele, nõu andma ja sa pead veel oskama arvutiga töötada."}
+{"input": "See on väga oluline veel missugune inimene sa oled, sest me töötame kollektiivis, ja inimesed on väga sarnased, aga meie kolletiivis töötavad ainult sõbralikud, abivalmised inimesed ja me oleme kõik sõbrad.", "target": "Väga oluline on veel see, missugune inimene sa oled, sest me töötame kollektiivis ja inimesed on väga sarnased, aga meie kollektiivis töötavad ainult sõbralikud, abivalmid inimesed ja me oleme kõik sõbrad."}
+{"input": "See on väga oluline veel missugune inimene sa oled, sest me töötame kollektiivis, ja inimesed on väga sarnased, aga meie kolletiivis töötavad ainult sõbralikud, abivalmised inimesed ja me oleme kõik sõbrad.", "target": "Väga oluline on veel see, missugune inimene sa oled, sest me töötame kollektiivis ja inimesed on väga sarnased, aga meie kollektiivis töötavad ainult sõbralikud ning abivalmid inimesed ja me oleme kõik sõbrad."}
+{"input": "Meie tööõhkonnas töötavad ainult head inimesed, kellele on väga olulised kõik inimesed kes töötavad meie raamatukogus.", "target": "Meie töökeskkonnas töötavad ainult head inimesed, kellele on väga olulised kõik inimesed, kes töötavad meie raamatukogus."}
+{"input": "Meie tööõhkonnas töötavad ainult head inimesed, kellele on väga olulised kõik inimesed kes töötavad meie raamatukogus.", "target": "Meil töötavad ainult head inimesed, kellele on väga olulised kõik inimesed, kes töötavad meie raamatukogus."}
+{"input": "Meie tööõhkonnas töötavad ainult head inimesed, kellele on väga olulised kõik inimesed kes töötavad meie raamatukogus.", "target": "Meil töötavad ainult head inimesed, kellele on väga olulised kõik teised, kes töötavad meie raamatukogus."}
+{"input": "Meie tööõhkonnas töötavad ainult head inimesed, kellele on väga olulised kõik inimesed kes töötavad meie raamatukogus.", "target": "Meil töötavad ainult head inimesed, kellele on väga olulised kõik kolleegid, kes töötavad meie raamatukogus."}
+{"input": "Sel aastal meil on ainult kolmas sünnipäev, aga ma olen kindel, et meie raamatukogu võib töötada rohkem kui 30 aastat.", "target": "Sel aastal on meil alles kolmas sünnipäev, aga ma olen kindel, et meie raamatukogu võib töötada rohkem kui 30 aastat."}
+{"input": "Sel aastal meil on ainult kolmas sünnipäev, aga ma olen kindel, et meie raamatukogu võib töötada rohkem kui 30 aastat.", "target": "Sel aastal on meil alles kolmas sünnipäev, aga ma olen kindel, et meie raamatukogu võib kesta rohkem kui 30 aastat."}
+{"input": "Sel aastal meil on ainult kolmas sünnipäev, aga ma olen kindel, et meie raamatukogu võib töötada rohkem kui 30 aastat.", "target": "Sel aastal on meil alles kolmas sünnipäev, aga ma olen kindel, et meie raamatukogu võib püsida rohkem kui 30 aastat."}
+{"input": "Praegu meie asutuses on kõik ideaalne meie raamatukogu hoone on uus, kolme korruseline, meil on kõik uus raamatud nii eesti keeles, kui ka vene keeles ja inglise keeles, meil on ka e-leht kus võib ka raamatuid lugema ja vaadata missugused raamatud on, veel vanad raamatud ja sõnastikud ( 100 aastat vana ), meil toimuvad ka erinevad näitused, ja kirjanikke kokkutulekud.", "target": "Praegu on meie asutuses kõik ideaalne: meie raamatukoguhoone on uus ja kolmekorruseline, meil on ka kõik uued raamatud nii eesti keeles kui ka vene keeles ja inglise keeles, meil on ka veebileht, kust võib ka raamatuid lugeda ja vaadata, missuguseid raamatuid meil on. Veel veel meil on vanu raamatuid ja sõnastikke ( 100 aastat vanad ). Meil meil toimuvad ka erinevad näitused ja kirjanike kokkutulekud."}
+{"input": "Praegu meie asutuses on kõik ideaalne meie raamatukogu hoone on uus, kolme korruseline, meil on kõik uus raamatud nii eesti keeles, kui ka vene keeles ja inglise keeles, meil on ka e-leht kus võib ka raamatuid lugema ja vaadata missugused raamatud on, veel vanad raamatud ja sõnastikud ( 100 aastat vana ), meil toimuvad ka erinevad näitused, ja kirjanikke kokkutulekud.", "target": "Praegu on meie asutuses kõik ideaalne: meie raamatukoguhoone on uus, kolmekorruseline; meil on ka kõik uued raamatud nii eesti keeles kui ka vene keeles ja inglise keeles; meil on ka veebileht, kust võib samuti raamatuid lugeda ja vaadata, missuguseid raamatuid meil on; meil on veel meil on vanu raamatuid ja sõnastikke ( 100 aastat vanad ); meil toimuvad ka erinevad näitused ja kirjanike kokkutulekud."}
+{"input": "Praegu meie asutuses on kõik ideaalne meie raamatukogu hoone on uus, kolme korruseline, meil on kõik uus raamatud nii eesti keeles, kui ka vene keeles ja inglise keeles, meil on ka e-leht kus võib ka raamatuid lugema ja vaadata missugused raamatud on, veel vanad raamatud ja sõnastikud ( 100 aastat vana ), meil toimuvad ka erinevad näitused, ja kirjanikke kokkutulekud.", "target": "Praegu on meie asutuses kõik ideaalne. Meie meie raamatukoguhoone on uus ja kolmekorruseline. Meil meil on kõik uued raamatud nii eesti keeles kui ka vene keeles ja inglise keeles. Meil meil on ka veebileht, kust võib ka raamatuid lugeda ja vaadata, missuguseid raamatuid meil on. Veel veel meil on vanu raamatuid ja sõnastikke ( 100 aastat vanad ). Meil meil toimuvad ka erinevad näitused ja kirjanike kokkutulekud."}
+{"input": "Tahan, et meie raamatukogus kõik jäätsid nii, nagu praegu ja 10-15 aastat pärast ka, ja meie ühiskonnas loetakse rohkem raamatuid.", "target": "Tahan, et meie raamatukogus jääks kõik nii nagu praegu ja 10-15 aasta pärast ka, ja meie ühiskonnas loetaks rohkem raamatuid."}
+{"input": "Tahan, et meie raamatukogus kõik jäätsid nii, nagu praegu ja 10-15 aastat pärast ka, ja meie ühiskonnas loetakse rohkem raamatuid.", "target": "Tahan, et meie raamatukogus jääks ka 10-15 aasta pärast kõik nii nagu praegu ja meie ühiskonnas loetaks rohkem raamatuid."}
+{"input": "Niisugused on minu mõtteid meie asutuse kohta, võin öelda et minu arvamus oli vajalik.", "target": "Niisugused on minu mõtted meie asutuse kohta, võin öelda, et minu arvamus oli vajalik."}
+{"input": "Niisugused on minu mõtteid meie asutuse kohta, võin öelda et minu arvamus oli vajalik.", "target": "Niisugused on minu mõtted meie asutuse kohta ja loodan, et minu arvamus oli kasulik."}
+{"input": "Niisugused on minu mõtteid meie asutuse kohta, võin öelda et minu arvamus oli vajalik.", "target": "Niisugused on minu mõtted meie asutuse kohta ja loodan, et minu arvamus oli asjalik."}
+{"input": "Niisugused on minu mõtteid meie asutuse kohta, võin öelda et minu arvamus oli vajalik.", "target": "Niisugused on minu mõtted meie asutuse kohta ja loodan, et minu arvamus oli asjakohane."}
+{"input": "Aitäh, et ma töötan meie raamatukogus, sest ta on vajalik tänapäevase inimestele!", "target": "Aitäh, et ma saan töötada meie raamatukogus, sest see on vajalik tänapäeva inimesele!"}
+{"input": "Aitäh, et ma töötan meie raamatukogus, sest ta on vajalik tänapäevase inimestele!", "target": "Aitäh, et ma saan töötada meie raamatukogus, sest see on vajalik tänapäevastele inimestele!"}
+{"input": "Aitäh, et ma töötan meie raamatukogus, sest ta on vajalik tänapäevase inimestele!", "target": "Aitäh, et ma saan töötada meie raamatukogus, sest see on vajalik tänapäeva inimestele!"}
+{"input": "Lugupidamisega, Polina ---.", "target": "Lugupidamisega Polina ---"}
+{"input": "Lugupeetud Anna ---", "target": "Lugupeetud Anna ---"}
+{"input": "Lugupeetud Anna ---", "target": "Lugupeetud Anna ---!"}
+{"input": "Meie haiglal 2019. aastal on sünnipäev, tä töötab juba 20 aastat.", "target": "Meie haiglal on 2019. aastal sünnipäev, see töötab juba 20 aastat."}
+{"input": "Meie haiglal 2019. aastal on sünnipäev, tä töötab juba 20 aastat.", "target": "Meie haiglal on 2019. aastal sünnipäev, ta töötab juba 20 aastat."}
+{"input": "Kuidas me kõik teame haigla sünnipäevaks plaanitkse välja anda tutvustav raamat, sest ma tahan kirjutada oma mõtteid asutuse kohta.", "target": "Nagu me kõik teame, plaanitakse haigla sünnipäevaks välja anda seda tutvustav raamat, ja ma tahan kirjutada teile oma mõtteid asutuse kohta."}
+{"input": "Kuidas me kõik teame haigla sünnipäevaks plaanitkse välja anda tutvustav raamat, sest ma tahan kirjutada oma mõtteid asutuse kohta.", "target": "Nagu me kõik teame, plaanitakse haigla sünnipäevaks välja anda seda tutvustav raamat, seetõttu tahan ma teile kirjutada oma mõtteid asutuse kohta."}
+{"input": "Kuidas me kõik teame haigla sünnipäevaks plaanitkse välja anda tutvustav raamat, sest ma tahan kirjutada oma mõtteid asutuse kohta.", "target": "Nagu me kõik teame, plaanitakse haigla sünnipäevaks välja anda seda tutvustav raamat, seepärast tahan ma teile kirjutada oma mõtteid asutuse kohta."}
+{"input": "Kuidas me kõik teame haigla sünnipäevaks plaanitkse välja anda tutvustav raamat, sest ma tahan kirjutada oma mõtteid asutuse kohta.", "target": "Nagu me kõik teame, plaanitakse haigla sünnipäevaks välja anda seda tutvustav raamat, mistõttu tahan ma teile kirjutada oma mõtteid asutuse kohta."}
+{"input": "Kuidas me kõik teame haigla sünnipäevaks plaanitkse välja anda tutvustav raamat, sest ma tahan kirjutada oma mõtteid asutuse kohta.", "target": "Nagu me kõik teame, plaanitakse haigla sünnipäevaks välja anda seda tutvustav raamat, mispärast tahan ma teile kirjutada oma mõtteid asutuse kohta."}
+{"input": "Ma olen üsna uss töötaja ning töötan haiglas vaid ühe aasta jooksul.", "target": "Ma olen üsna uus töötaja ning olen haiglas töötanud vaid ühe aasta."}
+{"input": "Alustasin töötada haiglas päras ülikooli lõppu.", "target": "Alustasin haiglas töötamist pärast ülikooli lõppu."}
+{"input": "Mul oli väga suur rõõm, et mul pakutud töötama erakoralise meditsiini osakonnas.", "target": "Mul oli väga suur rõõm, et mulle pakuti tööd erakorralise meditsiini osakonnas."}
+{"input": "Kuid meie töö on raske ja seal on palju stressi, mulle meeldib, et meie töökollektiiv on väga sõbralik ja abivalmis.", "target": "Kuigi meie töö on raske ja seal on palju stressi, meeldib mulle, et meie töökollektiiv on väga sõbralik ja abivalmis."}
+{"input": "Kuid meie töö on raske ja seal on palju stressi, mulle meeldib, et meie töökollektiiv on väga sõbralik ja abivalmis.", "target": "Kuigi meie töö on raske ja väga stressirohke, meeldib mulle, et meie töökollektiiv on väga sõbralik ja abivalmis."}
+{"input": "Tööõhkkond on väga rahulik, kõik teavad, et me töötame meeskonnas.", "target": "Tööõhkkond on väga rahulik, kõik teavad, et me töötame meeskonnas."}
+{"input": "Veel meie osakonnas eelmisel aastal oli tehtud remont, sest kõik ruumid on ilusad ja mugavad.", "target": "Veel oli meie osakonnas eelmisel aastal tehtud remont, nüüd on kõik ruumid ilusad ja mugavad."}
+{"input": "Veel meie osakonnas eelmisel aastal oli tehtud remont, sest kõik ruumid on ilusad ja mugavad.", "target": "Meie osakonnas tehti veel eelmisel aastal remont, nüüd on kõik ruumid ilusad ja mugavad."}
+{"input": "Kokkuvõtteks tahan öelda, et 10-15 aasta pärast meie haigla võiks olla suurem, sest meiel on palju arengu ruumi.", "target": "Kokkuvõtteks tahan öelda, et 10-15 aasta pärast võiks meie haigla suurem olla, sest meil on palju arenguruumi."}
+{"input": "Lugupidamisega Juta --- e-post: ---@---.ee tel. +372------", "target": "Lugupidamisega Juta --- e-post: ---@---.ee tel +372------"}
+{"input": "Lugupidamisega Juta --- e-post: ---@---.ee tel. +372------", "target": "Lugupidamisega Juta --- e-post: ---@---.ee tel. +372------"}
+{"input": "Lugupeetud lugejaid!", "target": "Lugupeetud lugejad!"}
+{"input": "Sel nädalal on meie asutuse sünnipäev ja ma tahaksin jutustada meie asutusest.", "target": "Sel nädalal on meie asutuse sünnipäev ja ma tahaksin jutustada meie asutusest."}
+{"input": "Kaks aastat tagasi ma nägin reklaami, et meie asutus otsib uusi töötajaid tööle.", "target": "Kaks aastat tagasi nägin ma reklaami, et meie asutus otsib uusi töötajaid tööle."}
+{"input": "Sest minu elukutse sobib asutusele, ma otsustasin proovida saada oma CV ja õnneks, minu kanditatuur meeldis nendele.", "target": "Kuna minu elukutse sobis asutusele, otsustasin ma proovida saata oma CVd ja õnneks minu kandidatuur meeldis nendele."}
+{"input": "Sest minu elukutse sobib asutusele, ma otsustasin proovida saada oma CV ja õnneks, minu kanditatuur meeldis nendele.", "target": "Et minu elukutse sobis asutusele, otsustasin ma proovida saata oma CVd ja õnneks minu kandidatuur meeldis nendele."}
+{"input": "Sest minu elukutse sobib asutusele, ma otsustasin proovida saada oma CV ja õnneks, minu kanditatuur meeldis nendele.", "target": "Kuna minu elukutse sobis asutusele, otsustasin ma proovida saata oma CV ja õnneks minu avaldus meeldis nendele."}
+{"input": "Sest minu elukutse sobib asutusele, ma otsustasin proovida saada oma CV ja õnneks, minu kanditatuur meeldis nendele.", "target": "Kuna minu elukutse sobis asutusele, otsustasin ma proovida saata oma CV ja õnneks minu taotlus meeldis nendele."}
+{"input": "Sest minu elukutse sobib asutusele, ma otsustasin proovida saada oma CV ja õnneks, minu kanditatuur meeldis nendele.", "target": "Et minu elukutse sobis asutusele, otsustasin ma proovida saata oma CV ja õnneks minu avaldus meeldis nendele."}
+{"input": "Sest minu elukutse sobib asutusele, ma otsustasin proovida saada oma CV ja õnneks, minu kanditatuur meeldis nendele.", "target": "Et minu elukutse sobis asutusele, otsustasin ma proovida saata oma CV ja õnneks minu taotlus meeldis nendele."}
+{"input": "Esimesest tööpäevast tänanpäevani mulle meeldib kõik.", "target": "Esimesest tööpäevast tänapäevani meeldib mulle kõik."}
+{"input": "Esimesest tööpäevast tänanpäevani mulle meeldib kõik.", "target": "Esimesest tööpäevast tänaseni meeldib mulle kõik."}
+{"input": "Meie kollektiiv on arusaadav, kui tekitavad mingeid probleeme, siis nad kergesti leiavad aega aitamisele.", "target": "Meie kollektiiv on mõistev, kui tekivad mingid probleemid, siis leiavad nad kergesti aega aitamiseks."}
+{"input": "Meie kollektiiv on arusaadav, kui tekitavad mingeid probleeme, siis nad kergesti leiavad aega aitamisele.", "target": "Meie kollektiiv on mõistev, kui tekivad mingisugused probleemid, siis leiavad nad kergesti aega aitamiseks."}
+{"input": "Ka mulle meeldib, et kogu töö on jagatud töötajate vahel ausalt.", "target": "Mulle meeldib ka, et kogu töö on töötajate vahel ausalt jagatud."}
+{"input": "Meie asutuses valitseb positiivne ja rõõmus tööõhkkond.", "target": "Meie asutuses valitseb positiivne ja rõõmus tööõhkkond."}
+{"input": "Ka meie töö eelis, et meil on kõrged palgad, mida väga rõõmustab.", "target": "Ka on meie töö eelis, et meil on kõrged palgad, mis väga rõõmustab."}
+{"input": "Mulle tundub, et tulevikus meie asutus suurenes.", "target": "Mulle tundub, et tulevikus meie asutus suureneb."}
+{"input": "Meil on plaanis uuendada oma töövahendeid ja teha uue nüüdisaegse hoone meie asutusele.", "target": "Meil on plaanis uuendada oma töövahendeid ja teha meie asutusele uus nüüdisaegne hoone."}
+{"input": "Oleks parem, et meie asutus töötaks ka välismaal, minu arvates see suureneb meie võimalusi.", "target": "Oleks parem, kui meie asutus töötaks ka välismaal, minu arvates see suurendaks meie võimalusi."}
+{"input": "Aga muidugi head ideed ilmuvad töös.", "target": "Aga muidugi head ideed ilmuvad töö käigus."}
+{"input": "Aga muidugi head ideed ilmuvad töös.", "target": "Aga head ideed ilmuvad muidugi töö käigus käigus."}
+{"input": "Ma arvan, et alguseks see piisab, selleks et parandada meie asutust tulevikus.", "target": "Ma arvan, et alustuseks sellest piisab, selleks et meie asutust tulevikus parandada."}
+{"input": "Kokkuvõtteks võin öelda, et töötamine selles asutuses on minu parim otsus, sest seal on väga hea kollektiiv ja töötingimused minu jaoks.", "target": "Kokkuvõtteks võin öelda, et töötamine selles asutuses on minu parim otsus, sest seal on minu jaoks väga hea kollektiiv ja töötingimused."}
+{"input": "Austatud hr. ---!", "target": "Austatud hr. ---!"}
+{"input": "Nagu varsti meie kooli ootab sünnipäevapidu, milleks plaanitakse välja anda asutust tutvustav raamat, ma tahaksin kirjutada oma töökogemuse, kollektiivi ja kooli elus osalemise kohta.", "target": "Varsti ootab meie kooli sünnipäevapidu, milleks plaanitakse välja anda asutust tutvustav raamat, ja ma tahaksin kirjutada oma töökogemuse, kollektiivi ja koolielus osalemise kohta."}
+{"input": "Nagu varsti meie kooli ootab sünnipäevapidu, milleks plaanitakse välja anda asutust tutvustav raamat, ma tahaksin kirjutada oma töökogemuse, kollektiivi ja kooli elus osalemise kohta.", "target": "Varsti ootab meie kooli sünnipäevapidu, milleks plaanitakse välja anda asutust tutvustav raamat, ning ma tahaksin kirjutada oma töökogemuse, kollektiivi ja koolielus osalemise kohta."}
+{"input": "Nagu varsti meie kooli ootab sünnipäevapidu, milleks plaanitakse välja anda asutust tutvustav raamat, ma tahaksin kirjutada oma töökogemuse, kollektiivi ja kooli elus osalemise kohta.", "target": "Nagu, teate ootab varsti meie kooli sünnipäevapidu, milleks plaanitakse välja anda asutust tutvustav raamat, ja ma tahaksin kirjutada oma töökogemuse, kollektiivi ja koolielus osalemise kohta."}
+{"input": "Nagu varsti meie kooli ootab sünnipäevapidu, milleks plaanitakse välja anda asutust tutvustav raamat, ma tahaksin kirjutada oma töökogemuse, kollektiivi ja kooli elus osalemise kohta.", "target": "Nagu, teate ootab varsti meie kooli sünnipäevapidu, milleks plaanitakse välja anda asutust tutvustav raamat, ning ma tahaksin kirjutada oma töökogemuse, kollektiivi ja koolielus osalemise kohta."}
+{"input": "Nagu varsti meie kooli ootab sünnipäevapidu, milleks plaanitakse välja anda asutust tutvustav raamat, ma tahaksin kirjutada oma töökogemuse, kollektiivi ja kooli elus osalemise kohta.", "target": "Et varsti ootab meie kooli sünnipäevapidu, milleks plaanitakse välja anda asutust tutvustav raamat, tahaksin ma kirjutada oma töökogemuse, kollektiivi ja koolielus osalemise kohta."}
+{"input": "Nagu varsti meie kooli ootab sünnipäevapidu, milleks plaanitakse välja anda asutust tutvustav raamat, ma tahaksin kirjutada oma töökogemuse, kollektiivi ja kooli elus osalemise kohta.", "target": "Kuna varsti ootab meie kooli sünnipäevapidu, milleks plaanitakse välja anda asutust tutvustav raamat, tahaksin ma kirjutada oma töökogemuse, kollektiivi ja koolielus osalemise kohta."}
+{"input": "Ma töötan meie koolis juba 7 aastat huvijuhina ning korraldan erinevaid proekte, reisi ja üritusi.", "target": "Ma töötan meie koolis juba 7 aastat huvijuhina ning korraldan erinevaid projekte, reise ja üritusi."}
+{"input": "Ma töötan meie koolis juba 7 aastat huvijuhina ning korraldan erinevaid proekte, reisi ja üritusi.", "target": "Ma töötan meie kooli huvijuhina juba 7 aastat ning korraldan erinevaid projekte, reise ja üritusi."}
+{"input": "Millal ma tulin kooli tööle huvijuhi ametisse, siis sellele ametikohale oli mitu vabatahtlikke ja konkursi jaoks oli vaja välja mõtelda kõige huvitavam üritust.", "target": "Kui ma tulin kooli tööle huvijuhi ametisse, siis oli sellele ametikohale mitu kandidaati ja konkursi jaoks oli vaja välja mõtelda kõige huvitavam üritus."}
+{"input": "Ma korraldasin spordivõistlusi, mille meeskondades olid nii õpilased kui ka õpetajad.", "target": "Ma korraldasin spordivõistluse, mille meeskondades olid nii õpilased kui ka õpetajad."}
+{"input": "Kõigele see üritus väga meeldis ja direktor nimetas mind sellesse ametisse.", "target": "Kõigile meeldis see üritus väga ja direktor nimetas mind sellesse ametisse."}
+{"input": "Meie asutuses on väga sõbralik õpetajate kollektiiv ning õpilased ka on väga aktiivsed ja vastutustundlikud, mis loob head tööõhkkonda, kus kõik oma asjadega tegelevad, aga üritustel kõik koos töötavad.", "target": "Meie asutuses on väga sõbralik õpetajate kollektiiv ning õpilased on ka väga aktiivsed ja vastutustundlikud, mis loob hea tööõhkkonna, kus kõik tegelevad oma asjadega, aga üritustel töötavad kõik koos."}
+{"input": "Minu arvates, 10-15 aasta pärast meie kool oleks veel rohkem aktiivsete ja sõbralikute inimestega, kui tänapäeval.", "target": "Minu arvates on meie koolis 10-15 aasta pärast veel rohkem aktiivseid ja sõbralikke inimesi kui tänapäeval."}
+{"input": "Ka loodan et ma jään töötada sellises koolis, kuna töö korraldamine siin mulle väga meeldib.", "target": "Loodan ka, et ma jään sellesse kooli töötama, kuna töö korraldamine meedlib mulle siin väga."}
+{"input": "Soovin meie koolile edaspidiseid saavutusi ja häid tulemisi!", "target": "Soovin meie koolile edaspidiseks saavutusi ja häid tulemusi!"}
+{"input": "Lugupidamisega Viktor ---, kooli huvijuht", "target": "Lugupidamisega Viktor ---, kooli huvijuht"}
+{"input": "Lugupeetud asutuse personalijuht,", "target": "Lugupeetud asutuse personalijuht"}
+{"input": "Minu nimi on Viktor ---, ma olen teie vanem programmeerija.", "target": "Minu nimi on Viktor ---, ma olen teie vanemprogrammeerija."}
+{"input": "Ma kirjutan teile, et kirjeldata kuidas ma sattusin siia töötama, mis mulle siin meeldib ja mis ma tahaks näha tulevikus.", "target": "Ma kirjutan teile, et kirjeldada, kuidas ma sattusin siia töötama, mis mulle siin meeldib ja mida ma tahaks näha tulevikus."}
+{"input": "Kui ma olin 10 aasta noorem, ma just lõpetasin ülikooli ja otsisin endale töökohta.", "target": "Kui ma olin 10 aastat noorem, lõpetasin ma just ülikooli ja otsisin endale töökohta."}
+{"input": "See olid keerulised ajad minu jaoks ning ma juba kaotasin lootust, aga ühel päeval minu sõber, kellega ma õppisin ülikoolis, helistas ja jutustas mulle, et ta leidis uut ja huvitavat asutust, kus on vajalikud töötajäd.", "target": "Need olid minu jaoks keerulised ajad ning ma kaotasin juba lootuse, aga ühel päeval minu sõber, kellega koos ma ülikoolis õppisin, helistas ja jutustas mulle, et ta leidis uue ja huvitava asutuse, kus on vaja töötajaid."}
+{"input": "See olid keerulised ajad minu jaoks ning ma juba kaotasin lootust, aga ühel päeval minu sõber, kellega ma õppisin ülikoolis, helistas ja jutustas mulle, et ta leidis uut ja huvitavat asutust, kus on vajalikud töötajäd.", "target": "Need olid minu jaoks keerulised ajad ning ma kaotasin juba lootust, aga ühel päeval helistas minu sõber, kellega ma ülikoolis õppisin, ja jutustas mulle, et ta leidis uue ja huvitava asutuse, kus on vaja töötajaid."}
+{"input": "Ma kirjutasin kirja minust ja mulle pakuti töökohta.", "target": "Ma kirjutasin endast kirja ja mulle pakuti töökohta."}
+{"input": "Selles kollektiivis mulle väga meeldib see, et igaüks on hea ja südamlik, igaüks on valmis aitama, kui sul elus või töös on mingi probleem, alati võib saada head soovitust.", "target": "Selles kollektiivis meeldib mulle väga see, et igaüks on hea ja südamlik, igaüks on valmis aitama, kui sul elus või töös on mingi probleem, alati võib saada head soovitust."}
+{"input": "Selles kollektiivis mulle väga meeldib see, et igaüks on hea ja südamlik, igaüks on valmis aitama, kui sul elus või töös on mingi probleem, alati võib saada head soovitust.", "target": "Selles kollektiivis meeldib mulle väga see, et igaüks on hea ja südamlik, igaüks on valmis aitama, kui sul on elus või töös mingi probleem, alati võib saada häid soovitusi."}
+{"input": "Tööõhkkond on väga sõbralik ja meeldiv, pärast tööpäeva me tihti lõõgastume koos.", "target": "Tööõhkkond on väga sõbralik ja meeldiv, pärast tööpäeva me tihti lõõgastume koos."}
+{"input": "10-15 aasta pärast ma ootan, et asutus veel suureneb ning loodan, et siin hakkavad töötama palju noorte eriteadlasi.", "target": "10-15 aasta pärast ma ootan, et asutus suureneb veel, ning loodan, et siin hakkab töötama palju noori eriteadlasi."}
+{"input": "10-15 aasta pärast ma ootan, et asutus veel suureneb ning loodan, et siin hakkavad töötama palju noorte eriteadlasi.", "target": "Ma ootan, et 10-15 aasta pärast suureneb asutus veel, ning loodan, et siin hakkab töötama palju noori eriteadlasi."}
+{"input": "Lugupidamisega, Viktor ---, vanemprogrammeerija vanem programmeerija +372--- ---@hot.ee", "target": "Lugupidamisega Viktor --- vanemprogrammeerija +372--- ---@hot.ee"}
+{"input": "Tere Paul!", "target": "Tere, Paul!"}
+{"input": "Meie asutusel on varsti sünnipäev.", "target": "Meie asutusel on varsti sünnipäev."}
+{"input": "Seoses sellega tahan jutustada oma töökohast.", "target": "Seoses sellega tahan jutustada oma töökohast."}
+{"input": "Seoses sellega tahan jutustada oma töökohast.", "target": "Sellega seoses tahan jutustada oma töökohast."}
+{"input": "5 aastat tagasi alustasin töötada Narva polikliinikus silmaarstina.", "target": "5 aastat tagasi alustasin töötamist Narva polikliinikus silmaarstina."}
+{"input": "5 aastat tagasi alustasin töötada Narva polikliinikus silmaarstina.", "target": "5 aastat tagasi alustasin tööd Narva polikliinikus silmaarstina."}
+{"input": "5 aastat tagasi alustasin töötada Narva polikliinikus silmaarstina.", "target": "5 aastat tagasi alustasin Narva polikliinikus tööd silmaarstina."}
+{"input": "Tahtsin elada selles linnas, siis see töökoht sobis mulle.", "target": "Tahtsin elada selles linnas, seega see töökoht sobis mulle."}
+{"input": "Tahtsin elada selles linnas, siis see töökoht sobis mulle.", "target": "Tahtsin selles linnas elada, seega see töökoht sobis mulle."}
+{"input": "Meil on sõbralik ja vastutundlik kollektiiv ja mugav ja rahulik tööõhkkond.", "target": "Meil on sõbralik ja vastutustundlik kollektiiv ning mugav ja rahulik tööõhkkond."}
+{"input": "Meil on sõbralik ja vastutundlik kollektiiv ja mugav ja rahulik tööõhkkond.", "target": "Meil on sõbralik ja vastuvõtlik kollektiiv ning mugav ja rahulik tööõhkkond."}
+{"input": "Meil on sõbralik ja vastutundlik kollektiiv ja mugav ja rahulik tööõhkkond.", "target": "Meil on sõbralik ja vastutulelik kollektiiv ning mugav ja rahulik tööõhkkond."}
+{"input": "Kõik töötajad aitavad teine teistele.", "target": "Kõik töötajad aitavad teineteist."}
+{"input": "Kui kollektiivis ilmub probleem või raskus, alati lahendame seda koos.", "target": "Kui kollektiivis ilmneb probleem või raskus, lahendame selle alati koos."}
+{"input": "Kui patsiendil on küsimused, siis kõik arstid või meditsiini töötajad aitavad leida vastust.", "target": "Kui patsiendil on küsimusi, siis aitavad kõik arstid või meditsiinitöötajad vastuseid leida."}
+{"input": "See tähendab, et oleme abivalmis.", "target": "See tähendab, et oleme abivalmid."}
+{"input": "Tööõhkkond sõltub ka juhatajast.", "target": "Tööõhkkond sõltub ka juhatajast."}
+{"input": "Meie juhataja alati aitab leida ühist keelt ja ei loo probleeme või tülisid.", "target": "Meie juhataja aitab alati ühist keelt leida ja ei loo probleeme või tülisid."}
+{"input": "Meie juhataja alati aitab leida ühist keelt ja ei loo probleeme või tülisid.", "target": "Meie juhataja aitab alati leida ühist keelt ja ei loo probleeme või tülisid."}
+{"input": "Kahjuks meie polikliinikus on vana mööbel ja tehnika.", "target": "Kahjuks on meie polikliinikus vana mööbel ja tehnika."}
+{"input": "Loodan, et 10-15 aasta pärast meil tuleb remondi ja uut tehnikat.", "target": "Loodan, et 10-15 aasta pärast tuleb meil remont ja uus tehnika."}
+{"input": "Loodan, et 10-15 aasta pärast meil tuleb remondi ja uut tehnikat.", "target": "Loodan, et 10-15 aasta pärast on meil tehtud remont ja oleme saanud uut tehnikat."}
+{"input": "Loodan, et 10-15 aasta pärast meil tuleb remondi ja uut tehnikat.", "target": "Loodan, et 10-15 aasta pärast on meil tehtud remonti ja oleme saanud uut tehnikat."}
+{"input": "See aitab kiiresti aidata inimesi ja ravida neid.", "target": "See aitab inimesi kiiresti aidata ja neid ravida."}
+{"input": "Veel arvan, et meil on vaja rohkem inimest, sest suur osa meditsiinitöötajadest elab suurtes linnades.", "target": "Arvan veel, et meil on vaja rohkem inimesi, sest suur osa meditsiinitöötajatest elab suurtes linnades."}
+{"input": "Loodan, et kohalik omavalitsus jõuab lahendada selle probleemi.", "target": "Loodan, et kohalik omavalitsus jõuab selle probleemi lahendada."}
+{"input": "Loodan, et kohalik omavalitsus jõuab lahendada selle probleemi.", "target": "Loodan, et kohalik omavalitsus jõuab seda probleemi lahendada."}
+{"input": "Lõpuks tähan lisada, et mulle meeldib töötada selles asutuses, sest sõbralik töökeskond aitab töötada kergelt ja rahulikult.", "target": "Lõpuks tahan lisada, et mulle meeldib selles asutuses töötada, sest sõbralik töökeskkond aitab töötada kergelt ja rahulikult."}
+{"input": "Tere, minu nimi on Martin ja tahaksin natuke rääkida meie asutusest, kus ma töötan.", "target": "Tere! Minu nimi on Martin ja tahaksin natuke rääkida meie asutusest, kus ma töötan."}
+{"input": "Ma alustan sellest, et sattusin sellesse asutusse töötama kaheksa aastat tagasi, mul oli kutsesobivusvestlus milleks ma valmistasin ette umbes 2 nädalat, oli raske aga ma sain sellega hakkama.", "target": "Ma alustan sellest, et sattusin sellesse asutusse töötama kaheksa aastat tagasi, mul oli kutsesobivusvestlus, milleks ma valmistusin ette umbes 2 nädalat, oli raske, aga ma sain sellega hakkama."}
+{"input": "Ma alustan sellest, et sattusin sellesse asutusse töötama kaheksa aastat tagasi, mul oli kutsesobivusvestlus milleks ma valmistasin ette umbes 2 nädalat, oli raske aga ma sain sellega hakkama.", "target": "Ma alustan sellest, et sattusin sellesse asutusse tööle kaheksa aastat tagasi, mul oli kutsesobivusvestlus, milleks ma valmistasin ette umbes 2 nädalat, oli raske, aga ma sain sellega hakkama."}
+{"input": "Teine etapp oli tutvumine kolektiiviga.", "target": "Teine etapp oli kollektiiviga tutvumine."}
+{"input": "See oli närviline moment minu eest ja ma arvasin, et ma olen võõras inimene selles inimkonnas.", "target": "See oli närviline moment minu jaoks ja ma arvasin, et ma olen võõras inimene selles seltskonnas."}
+{"input": "See oli närviline moment minu eest ja ma arvasin, et ma olen võõras inimene selles inimkonnas.", "target": "See oli minu jaoks närviline moment ja ma arvasin, et ma olen selles seltskonnas võõras inimene."}
+{"input": "Aga ma olin väga rõõmus, kui sain teada, et kõik inimesed, kes töötavad selles asutuses on üsna lahked ja lõbusad.", "target": "Aga ma olin väga rõõmus, kui sain teada, et kõik inimesed, kes töötavad selles asutuses, on üsna lahked ja lõbusad."}
+{"input": "Aga ma olin väga rõõmus, kui sain teada, et kõik inimesed, kes töötavad selles asutuses on üsna lahked ja lõbusad.", "target": "Aga ma olin väga rõõmus, kui sain teada, et kõik inimesed, kes selles asutuses töötavad, on üsna lahked ja lõbusad."}
+{"input": "Nad alati aitavad raskel hetkel, toetavad mind ja annavad nõu kui midagi läheb halvasti.", "target": "Nad aitavad alati raskel hetkel, toetavad mind ja annavad nõu, kui midagi läheb halvasti."}
+{"input": "Saan ka öelda, et nad edukad on väga nii töökohal kui ka isiklikus elus.", "target": "Saan ka öelda, et nad on väga edukad nii töökohal kui ka isiklikus elus."}
+{"input": "Ma olen veendunud, et meil on üsna sõbralik ja edukas töökollektiiv.", "target": "Ma olen veendunud, et meil on üsna sõbralik ja edukas töökollektiiv."}
+{"input": "Ma ei saa täpselt öelda milline võib asutus olla 10 aasta pärast aga olen kindel, et tulevikus selliste inimestega ja selles tööõhkkonnas me täpselt saavutame edu.", "target": "Ma ei saa täpselt öelda, milline võib asutus olla 10 aasta pärast, aga olen kindel, et tulevikus saavutame me edu täpselt selliste inimestega ja selles tööõhkkonnas."}
+{"input": "Loodan, et sul läheb hästi.", "target": "Loodan, et sul läheb hästi."}
+{"input": "Loodan, et sul läheb hästi.", "target": "Loodan, et sul läheb hästi!"}
+{"input": "Kirjutan sulle seoses ühe probleemiga tööl, mis juba pika aja jooksul ei jätta mind rahule.", "target": "Kirjutan sulle seoses ühe probleemiga tööl, mis mind juba pika aja jooksul rahule ei jäta."}
+{"input": "Kirjutan sulle seoses ühe probleemiga tööl, mis juba pika aja jooksul ei jätta mind rahule.", "target": "Kirjutan sulle seoses ühe tööprobleemiga, mis mulle juba pikka aega rahu ei anna."}
+{"input": "Kirjutan sulle seoses ühe probleemiga tööl, mis juba pika aja jooksul ei jätta mind rahule.", "target": "Kirjutan sulle seoses ühe tööprobleemiga, mis mulle juba pikemat aega rahu ei anna."}
+{"input": "Mõtlesin kuidas seda probleemi lahendada ja tuli meelde et paar aastat tagasi sa rääkis mulle samast olukorrast.", "target": "Mõtlesin, kuidas seda probleemi lahendada, ja tuli meelde, et paar aastat tagasi rääkisid sa mulle samast olukorrast."}
+{"input": "Mõtlesin kuidas seda probleemi lahendada ja tuli meelde et paar aastat tagasi sa rääkis mulle samast olukorrast.", "target": "Mõtlesin, kuidas seda probleemi lahendada, ja tuli meelde, et paar aastat tagasi rääkisid sa mulle sarnasest olukorrast."}
+{"input": "Kõigepealt seletan sulle lühidalt milles asi on.", "target": "Kõigepealt seletan sulle lühidalt, milles asi on."}
+{"input": "Kõigepealt seletan sulle lühidalt milles asi on.", "target": "Kõigepealt seletan sulle lühidalt, milles on asi."}
+{"input": "Sa ju tead, et viimastel aastatel Eestis on olnud päris suur ja pidev palgakasv, mis ma loodan väljendas ka sinu sissetulekus.", "target": "Sa ju tead, et viimastel aastatel on Eestis olnud päris suur ja pidev palgakasv, mis, ma loodan, väljendus ka sinu sissetulekus."}
+{"input": "Sa ju tead, et viimastel aastatel Eestis on olnud päris suur ja pidev palgakasv, mis ma loodan väljendas ka sinu sissetulekus.", "target": "Sa ju tead, et viimastel aastatel on Eestis olnud päris suur ja pidev palgakasv, mis loodetavasti väljendus ka sinu sissetulekus."}
+{"input": "Vaatamata sellele minu palk on jäänud viimase kolme aasta jooksul muutmata.", "target": "Vaatamata sellele on minu palk jäänud viimase kolme aasta jooksul muutmata."}
+{"input": "Vaatamata sellele minu palk on jäänud viimase kolme aasta jooksul muutmata.", "target": "Vaatamata sellele on minu palk jäänud viimase kolme aasta jooksul muutumata."}
+{"input": "Vaatamata sellele minu palk on jäänud viimase kolme aasta jooksul muutmata.", "target": "Vaatamata sellele on minu palk püsinud viimase kolme aasta jooksul muutumata."}
+{"input": "Töökoormus ja vastutus aga on suurenenud, mis teeb olukorda veel pingeliseks.", "target": "Töökoormus ja vastutus on aga suurenenud, mis teeb olukorra veel pingelisemaks."}
+{"input": "Töökoormus ja vastutus aga on suurenenud, mis teeb olukorda veel pingeliseks.", "target": "Töökoormus ja vastutus on aga suurenenud, mis teeb olukorda veel pingelisemaks."}
+{"input": "Käisin kaks korda sellest rääkimas.", "target": "Käisin kaks korda sellest rääkimas."}
+{"input": "Käisin kaks korda sellest rääkimas.", "target": "Käisin sellest kaks korda rääkimas."}
+{"input": "Kahjuks tulemuseta.", "target": "Kahjuks tulemuseta."}
+{"input": "Minu ülemus vastas mulle, et ettevõtte kasumlikkus kahaneb iga aasta, seega ta peab kulusid kontrolli all hoidma ja tööviljakust tõstma.", "target": "Minu ülemus vastas mulle, et ettevõtte kasumlikkus kahaneb iga aasta, seega peab ta kulusid kontrolli all hoidma ja tööviljakust tõstma."}
+{"input": "Minu ülemus vastas mulle, et ettevõtte kasumlikkus kahaneb iga aasta, seega ta peab kulusid kontrolli all hoidma ja tööviljakust tõstma.", "target": "Minu ülemus vastas mulle, et ettevõtte kasumlikkus kahaneb iga aastaga, seega peab ta kulusid kontrolli all hoidma ja tööviljakust tõstma."}
+{"input": "Minu ülemus vastas mulle, et ettevõtte kasumlikkus kahaneb iga aasta, seega ta peab kulusid kontrolli all hoidma ja tööviljakust tõstma.", "target": "Minu ülemus vastas mulle, et ettevõtte kasumlikkus kahaneb igal aastal, seega peab ta kulusid kontrolli all hoidma ja tööviljakust tõstma."}
+{"input": "Mul on kahju, aga olen sunnitud otsima lahendusi väljaspool meie ettevõtte, kus ma veetsin kümme aastat.", "target": "Mul on kahju, aga olen sunnitud otsima lahendusi väljastpoolt meie ettevõtet, kus ma olen veetnud kümme aastat."}
+{"input": "Mul on kahju, aga olen sunnitud otsima lahendusi väljaspool meie ettevõtte, kus ma veetsin kümme aastat.", "target": "Mul on kahju, aga olen sunnitud otsima lahendusi väljaspool meie ettevõtet, kus ma olen veetnud kümme aastat."}
+{"input": "Pöördusin personaaliotsingu firma poole, kuna ma ei taha otseselt kandideerida läbi cv online või cv keskus portaali.", "target": "Pöördusin personaliotsingu firma poole, kuna ma ei taha otseselt kandideerida läbi CV-Online'i või CV Keskuse portaali."}
+{"input": "Pöördusin personaaliotsingu firma poole, kuna ma ei taha otseselt kandideerida läbi cv online või cv keskus portaali.", "target": "Pöördusin personaliotsingu firma poole, kuna ma ei taha otseselt kandideerida CV-Online'i või CV Keskuse portaali kaudu."}
+{"input": "Pöördusin personaaliotsingu firma poole, kuna ma ei taha otseselt kandideerida läbi cv online või cv keskus portaali.", "target": "Pöördusin personaliotsingu firma poole, kuna ma ei taha otseselt kandideerida portaali CV-Online või CV Keskus kaudu."}
+{"input": "Ma kardan, et siis info võib lekkida ja jõuda minu ülemuseni.", "target": "Ma kardan, et siis võib info lekkida ja jõuda minu ülemuseni."}
+{"input": "Sul oli aga samasugune probleem.", "target": "Sul oli aga samasugune probleem."}
+{"input": "Sa oled kuidagi hakkama saanud, seega loodan et sa saad mulle nõuannet anda ja oma kogemusest natuke rääkida.", "target": "Sa oled kuidagi hakkama saanud, seega loodan, et sa saad mulle nõuande anda ja oma kogemusest natuke rääkida."}
+{"input": "Sa oled kuidagi hakkama saanud, seega loodan et sa saad mulle nõuannet anda ja oma kogemusest natuke rääkida.", "target": "Sa oled kuidagi hakkama saanud, seega loodan, et sa saad mulle nõuandeid anda ja oma kogemusest natuke rääkida."}
+{"input": "Sa oled kuidagi hakkama saanud, seega loodan et sa saad mulle nõuannet anda ja oma kogemusest natuke rääkida.", "target": "Sa oled kuidagi hakkama saanud, seega loodan, et sa saad mulle nõu anda ja natuke oma kogemusest rääkida."}
+{"input": "Kindlasti see aitaks mulle leida lahendust ja maandada riske.", "target": "Kindlasti aitaks see mul lahendust leida ja riske maandada."}
+{"input": "Kindlasti see aitaks mulle leida lahendust ja maandada riske.", "target": "Kindlasti aitaks see mul lahenduse leida ja maandada riske."}
+{"input": "Jään ootama sinu vastust.", "target": "Jään sinu vastust ootama."}
+{"input": "Kõige paremat!", "target": "Kõike paremat!"}
+{"input": "Peeter", "target": "Peeter"}
+{"input": "Tere Mari, kirjutan sulle, sest minu tuttavatest ainult sina saad aidata mulle.", "target": "Tere, Mari! Kirjutan sulle, sest minu tuttavatest saad ainult sina mind aidata."}
+{"input": "Tere Mari, kirjutan sulle, sest minu tuttavatest ainult sina saad aidata mulle.", "target": "Tere, Mari Kirjutan sulle, sest minu tuttavatest saad ainult sina mind aidata."}
+{"input": "Minu direktor palus mind koostada ühe diagrammi, programmis, millega ma ei ole kunagi töötanud.", "target": "Minu direktor palus mul koostada ühe diagrammi programmis, millega ma ei ole kunagi töötanud."}
+{"input": "Tean et sina tead seda programmi hästi ja sul on praegu palju vaba aega.", "target": "Tean, et sina tead seda programmi hästi ja sul on praegu palju vaba aega."}
+{"input": "Tean et sina tead seda programmi hästi ja sul on praegu palju vaba aega.", "target": "Tean, et sina tunned seda programmi hästi ja sul on praegu palju vaba aega."}
+{"input": "Oleks väga hea kui me kohtuksime minu või sinu juures ja sa õppetaksid mind sellega hakkama saada.", "target": "Oleks väga hea, kui me kohtuksime minu või sinu juures ja sa õpetaksid mind sellega hakkama saama."}
+{"input": "Oleks väga hea kui me kohtuksime minu või sinu juures ja sa õppetaksid mind sellega hakkama saada.", "target": "Oleks väga hea, kui me minu või sinu juures kohtuksime ja sa õpetaksid mind sellega hakkama saama."}
+{"input": "Probleem veel koosneb sellest, et see diagramm on mul vaja ülehomseks ja kui ma ei jõua selleks ajaks, ma ei saa boonuse ja minu reputatsioon saab kahju.", "target": "Probleem seisneb veel selles, et seda diagrammi on mul vaja ülehomseks ja kui ma selleks ajaks ei jõua, siis ei saa ma boonust ja minu reputatsioon saab kahju."}
+{"input": "Probleem veel koosneb sellest, et see diagramm on mul vaja ülehomseks ja kui ma ei jõua selleks ajaks, ma ei saa boonuse ja minu reputatsioon saab kahju.", "target": "Probleem seisneb veel selles, et seda diagrammi on mul vaja ülehomseks, ja kui ma ei jõua selleks ajaks, siis ma ei saa boonust ja minu reputatsioon saab kahjustada."}
+{"input": "Diagramm ei ole suur, kuid ma ei saa aru kuidas programm, millega mind paluti töötada, töötab.", "target": "Diagramm ei ole suur, kuid ma ei saa aru, kuidas programm, millega mul paluti töötada, töötab."}
+{"input": "Kuna aitamine võtab natuke aja sinu poolt, ma võin sulle pakkuda piletid kontserdile, millele sa väga tahtsid minna.", "target": "Kuna aitamine võtab sinu poolt natuke aega, võin ma sulle pakkuda pileteid kontserdile, millele sa tahtsid väga minna."}
+{"input": "Kuna aitamine võtab natuke aja sinu poolt, ma võin sulle pakkuda piletid kontserdile, millele sa väga tahtsid minna.", "target": "Kuna aitamine võtab natuke sinu aega, siis võin sulle pakkuda pileteid kontserdile, millele sa väga minna tahtsid."}
+{"input": "Kuna aitamine võtab natuke aja sinu poolt, ma võin sulle pakkuda piletid kontserdile, millele sa väga tahtsid minna.", "target": "Kuna aitamine võtab sinult natuke aega, võin ma sulle pakkuda pileteid kontserdile, millele sa väga minna tahtsid."}
+{"input": "Me võiksime minna koos, kuna minu abikaasa kontserdi ajal sõidab välismaale.", "target": "Me võiksime minna koos, kuna minu abikaasa sõidab kontserdi ajal välismaale."}
+{"input": "Me võiksime minna koos, kuna minu abikaasa kontserdi ajal sõidab välismaale.", "target": "Me võiksime minna koos, kuna minu abikaasa sõidab kontserdi ajaks välismaale."}
+{"input": "Ootan sinu vastust ja loodan, et sa oled vaba täna õhtul või homme.", "target": "Ootan sinu vastust ja loodan, et sa oled vaba täna õhtul või homme."}
+{"input": "Ootan sinu vastust ja loodan, et sa oled vaba täna õhtul või homme.", "target": "Ootan sinu vastust ja loodan, et sa oled täna õhtul või homme vaba."}
+{"input": "Tervist!", "target": "Tervist!"}
+{"input": "Anton olen.", "target": "Anton olen."}
+{"input": "Anton olen.", "target": "Olen Anton."}
+{"input": "Anton olen.", "target": "Anton siinpool."}
+{"input": "Kuule, nagu sa tead olen meie firmas tarkvara arendaja.", "target": "Kuule, nagu sa tead, olen meie firmas tarkvaraarendaja."}
+{"input": "Paar päeva tagasi ülemus on otsustanut, et uue suure projekti arendamiseks neil on piisav resourse.", "target": "Paar päeva tagasi otsustas ülemus, et neil on uue suure projekti arendamiseks piisavalt ressursse."}
+{"input": "Paar päeva tagasi ülemus on otsustanut, et uue suure projekti arendamiseks neil on piisav resourse.", "target": "Ülemus on paar päeva tagasi otsustanud, et meil on uue suure projekti arendamiseks piisavalt ressursse."}
+{"input": "Samal ajal meie töötajad sellest üldse pole midagi teadnud.", "target": "Samal ajal polnud meie töötajad sellest üldse midagi teadnud."}
+{"input": "Samal ajal meie töötajad sellest üldse pole midagi teadnud.", "target": "Samal ajal polnud meie töötajad sellest üldse teadlikud."}
+{"input": "Samal ajal meie töötajad sellest üldse pole midagi teadnud.", "target": "Samal ajal ei teadnud meie töötajad sellest üldse midagi."}
+{"input": "Aga, nagu sa saad aru, projekt on juba käes ja loobuda ei saa, vaid firmast lahkuda.", "target": "Aga nagu sa aru saad, on projekt juba käes ja sellest loobuda ei saa, saab vaid firmast lahkuda."}
+{"input": "Aga, nagu sa saad aru, projekt on juba käes ja loobuda ei saa, vaid firmast lahkuda.", "target": "Aga nagu sa aru saad, on projekt juba käes ja sellest loobuda ei saa, saan vaid firmast lahkuda."}
+{"input": "Aga, nagu sa saad aru, projekt on juba käes ja loobuda ei saa, vaid firmast lahkuda.", "target": "Aga, nagu sa aru saad, on projekt juba käes ja loobuda sellest ei saa, saab vaid firmast lahkuda."}
+{"input": "Aga, nagu sa saad aru, projekt on juba käes ja loobuda ei saa, vaid firmast lahkuda.", "target": "Aga, nagu sa aru saad, on projekt juba käes ja loobuda sellest ei saa, saan vaid firmast lahkuda."}
+{"input": "Ma tunnen, et sa võiks mulle aidata!", "target": "Ma tunnen, et sa võiks mind aidata!"}
+{"input": "Ma tunnen, et sa võiks mulle aidata!", "target": "Ma tunnen, et sa saaks mind aidata."}
+{"input": "Ma tunnen, et sa võiks mulle aidata!", "target": "Ma tunnen, et sa oskaks mind aidata."}
+{"input": "Ma tunnen, et sa võiks mulle aidata!", "target": "Ma arvan, et sa saaks mind aidata."}
+{"input": "Ma tunnen, et sa võiks mulle aidata!", "target": "Ma arvan, et sa oskaks mind aidata."}
+{"input": "Esimeses, sa oled tark ja sellepärast meil enam ei tööta.", "target": "Esiteks, sa oled tark ja sellepärast meil enam ei tööta."}
+{"input": "Esimeses, sa oled tark ja sellepärast meil enam ei tööta.", "target": "Esiteks, sa oled tark ja sellepärast enam meil ei tööta."}
+{"input": "Esimeses, sa oled tark ja sellepärast meil enam ei tööta.", "target": "Esiteks oled sa tark ja sellepärast enam meil ei tööta."}
+{"input": "Ise probleem on selles, et me nüüd peame mobiilirakendused arendama.", "target": "Probleem ise on selles, et me peame nüüd mobiilirakendusi arendama."}
+{"input": "Ise probleem on selles, et me nüüd peame mobiilirakendused arendama.", "target": "Probleem on selles, et me peame nüüd arendama mobiilirakendusi."}
+{"input": "Kas kujutad ette?", "target": "Kas kujutad ette?"}
+{"input": "Meie sellest midagi ei tea!", "target": "Meie ei tea sellest midagi!"}
+{"input": "Uus programmeerimiskeel, keskkond ja arendusviis.", "target": "Uus programmeerimiskeel, keskkond ja arendusviis."}
+{"input": "Muidugi meie küll võiks proovida uues keeles kirjutada hakkama, see ongi kõige targem lahendus, kuid ei ole kiire ja nõuab aega.", "target": "Muidugi me võiks küll proovida uues keeles kirjutama hakata, see ongi kõige targem lahendus, kuid ei ole kiire ja nõuab aega."}
+{"input": "Muidugi meie küll võiks proovida uues keeles kirjutada hakkama, see ongi kõige targem lahendus, kuid ei ole kiire ja nõuab aega.", "target": "Muidugi võiks me proovida uues keeles kirjutama hakata. See ongi kõige targem lahendus, kuid ei ole kiire ja nõuab aega."}
+{"input": "Muidugi meie küll võiks proovida uues keeles kirjutada hakkama, see ongi kõige targem lahendus, kuid ei ole kiire ja nõuab aega.", "target": "Me võiks küll muidugi proovida uues keeles kirjutama hakata. See ongi kõige targem lahendus, kuid ei käi kiiresti ja nõuab aega."}
+{"input": "Nagu mul on teadav, sina praegu tegeled mobiilirakendusega.", "target": "Nagu mulle on teada, tegeled sina praegu mobiilirakendusega."}
+{"input": "Nagu mul on teadav, sina praegu tegeled mobiilirakendusega.", "target": "Nagu mulle teada on, tegeled sa praegu mobiilirakendustega."}
+{"input": "Samamoodi ma tean, et igasugusel platvormi peal olemas alternatiivsed keeled.", "target": "Samamoodi tean, et igasugusel platvormil on olemas alternatiivsed keeled."}
+{"input": "Samamoodi ma tean, et igasugusel platvormi peal olemas alternatiivsed keeled.", "target": "Samamoodi tean ma, et iga platvormi jaoks on olemas alternatiivsed keeled."}
+{"input": "See mõte mulle magada et anna!", "target": "See mõte ei lase mul magada!"}
+{"input": "See mõte mulle magada et anna!", "target": "See mõte ei anna mulle magades rahu!"}
+{"input": "Oled ju asjatundja selles valdkonnas?", "target": "Oled ju selles valdkonnas asjatundja?"}
+{"input": "Oled ju asjatundja selles valdkonnas?", "target": "Oled ju selle valdkonna asjatundja?"}
+{"input": "On ju?", "target": "On ju?"}
+{"input": "Äkki sa annad nõu, kuidas edasi liikuda?", "target": "Äkki sa annad nõu, kuidas edasi liikuda?"}
+{"input": "Äkki sa annad nõu, kuidas edasi liikuda?", "target": "Äkki annad sa nõu, kuidas edasi liikuda?"}
+{"input": "Äkki sa annad nõu, kuidas edasi liikuda?", "target": "Äkki annad nõu, kuidas edasi liikuda?"}
+{"input": "Soovitad mulle teised platvormikeeled, valmis lahendused.", "target": "Soovitad mulle teisi platvormikeeli, valmis lahendusi."}
+{"input": "Soovitad mulle teised platvormikeeled, valmis lahendused.", "target": "Soovitad mulle teisi platvormikeeli, valmislahendusi."}
+{"input": "Või oleks targem tööst lahkuda?", "target": "Või oleks targem töölt lahkuda?"}
+{"input": "Kuidas sa mõtled?", "target": "Kuidas sa mõtled?"}
+{"input": "Kuidas sa mõtled?", "target": "Mida sa mõtled?"}
+{"input": "Kuidas sa mõtled?", "target": "Mida sa arvad?"}
+{"input": "Palun, aita mulle otsustada.", "target": "Palun aita mul otsustada."}
+{"input": "Palun, aita mulle otsustada.", "target": "Palun aita mul otsustada!"}
+{"input": "Ootan väga sinu vastust, Anton", "target": "Ootan väga sinu vastust! Anton"}
+{"input": "Ootan väga sinu vastust, Anton", "target": "Ootan väga sinu vastust. Anton"}
+{"input": "Tere, Tõnis.", "target": "Tere, Tõnis!"}
+{"input": "Tere, Tõnis.", "target": "Tere, Tõnis"}
+{"input": "Kuidas läheb?", "target": "Kuidas läheb?"}
+{"input": "Minul kõik on korras, aga ainult tööl on mure.", "target": "Minul on kõik korras, ainult tööl on mure."}
+{"input": "Minul kõik on korras, aga ainult tööl on mure.", "target": "Mul on kõik korras, ainult et tööl on mure."}
+{"input": "Sa tead, et mina töötan laos ja tihti kasutan elektritõstukit.", "target": "Sa tead, et mina töötan laos ja kasutan tihti elektritõstukit."}
+{"input": "Sa tead, et mina töötan laos ja tihti kasutan elektritõstukit.", "target": "Sa tead, et ma töötan laos ja kasutan tihti elektritõstukit."}
+{"input": "Tõstuki seisukord on kahtlane.", "target": "Tõstuki seisukord on kahtlane."}
+{"input": "Ta on vanem, kui 10 aastat.", "target": "See on vanem kui 10 aastat."}
+{"input": "Ta on vanem, kui 10 aastat.", "target": "Ta on vanem kui 10 aastat."}
+{"input": "Kogu aeg midagi läheb katki ja mina ei saa teha tööd normaalselt.", "target": "Kogu aeg läheb midagi katki ja mina ei saa normaalselt tööd teha."}
+{"input": "Kogu aeg midagi läheb katki ja mina ei saa teha tööd normaalselt.", "target": "Kogu aeg läheb midagi katki ja ma ei saa normaalselt tööd teha."}
+{"input": "Pean kasutada käsiroklat, millega üldse ei ole nii mugav.", "target": "Pean kasutama käsiroklat, millega ei ole üldse nii mugav töötada."}
+{"input": "Pean kasutada käsiroklat, millega üldse ei ole nii mugav.", "target": "Pean kasutama käsiroklat, mis ei ole üldse nii mugav."}
+{"input": "Kõrge rohkem mina kardan, et sõidukil sõidu ajal juhtub midagi piduriga, aga see on väga ohtlik minu jaoks ja teiste jaoks ka.", "target": "Kõige rohkem kardan ma, et sõidukil juhtub sõidu ajal midagi piduriga, aga see on väga ohtlik minu ja ka teiste jaoks."}
+{"input": "Kõrge rohkem mina kardan, et sõidukil sõidu ajal juhtub midagi piduriga, aga see on väga ohtlik minu jaoks ja teiste jaoks ka.", "target": "Kõige rohkem kardan ma, et sõidukil juhtub sõidu ajal midagi piduriga, aga see on väga ohtlik nii minu jaoks kui ka teiste jaoks."}
+{"input": "Kõrge rohkem mina kardan, et sõidukil sõidu ajal juhtub midagi piduriga, aga see on väga ohtlik minu jaoks ja teiste jaoks ka.", "target": "Kõrge rohkem kardan, et sõidukil juhtub sõidu ajal midagi piduriga, aga see on minu ja ka teiste jaoks väga ohtlik."}
+{"input": "Mina räägisin sellest oma ülemustega.", "target": "Mina rääkisin sellest oma ülemustega."}
+{"input": "Mina räägisin sellest oma ülemustega.", "target": "Ma rääkisin sellest oma ülemustega."}
+{"input": "Mina räägisin sellest oma ülemustega.", "target": "Rääkisin sellest oma ülemustega."}
+{"input": "Head uudiseid minu jaks nendel pole.", "target": "Häid uudiseid nendel minu jaoks pole."}
+{"input": "Head uudiseid minu jaks nendel pole.", "target": "Häid uudiseid neil minu jaoks pole."}
+{"input": "Ütlevad, et uus tõstuk maksab nii palju ja meil firmal pole seda võimalust.", "target": "Ütlevad, et uus tõstuk maksab nii palju ja meie firmal pole seda võimalust."}
+{"input": "Hästi, et remondi jaoks on raha.", "target": "Hea, et remondi jaoks raha on."}
+{"input": "Remondivad ainult siis, kui midagi läheb katki ja mina ei jõua tööd teha.", "target": "Remondivad ainult siis, kui midagi läheb katki ja mina ei jõua tööd teha."}
+{"input": "Ma arvan, et hea lahendus teha hoolduseid.", "target": "Ma arvan, et hea lahendus oleks teha hoolduseid."}
+{"input": "Võib olla remondimees näeb problemi enem, kui tõstuk jälle seisab, ja parandab neid.", "target": "Võib-olla näeb remondimees probleemi enne, kui tõstuk jälle seisab, ja parandab selle."}
+{"input": "Võib olla remondimees näeb problemi enem, kui tõstuk jälle seisab, ja parandab neid.", "target": "Võibolla näeb remondimees probleemi enne, kui tõstuk jälle seisab, ja parandab selle."}
+{"input": "Võib olla remondimees näeb problemi enem, kui tõstuk jälle seisab, ja parandab neid.", "target": "Võib-olla näeb remondimees probleemi enne, kui tõstuk jälle seisma jääb, ja parandab selle."}
+{"input": "Võib olla remondimees näeb problemi enem, kui tõstuk jälle seisab, ja parandab neid.", "target": "Võibolla näeb remondimees probleemi enne, kui tõstuk jälle seisma jääb, ja parandab selle."}
+{"input": "Miks ma uuesti rääkin sellest sinuga?", "target": "Miks ma uuesti sinuga sellest räägin?"}
+{"input": "Miks ma uuesti rääkin sellest sinuga?", "target": "Miks ma sinuga sellest uuesti räägin?"}
+{"input": "Tean, et sina ka töötad laos ja teil on palju sõidukit ja kõik töötab hästi.", "target": "Tean, et ka sina töötad laos ja teil on palju sõidukeid ja kõik töötab hästi."}
+{"input": "Tean, et sina ka töötad laos ja teil on palju sõidukit ja kõik töötab hästi.", "target": "Tean, et ka sina töötad laos, teil on palju sõidukeid ja kõik töötab hästi."}
+{"input": "Tahan teada, kuidas see võimalik.", "target": "Tahan teada, kuidas see võimalik on."}
+{"input": "Võib olla sa tead kust kohast võimalik osta masinaid odavam või soovitad remondikoda hea hindega.", "target": "Võib-olla sa tead, kust kohast on võimalik osta masinaid odavamalt, või soovitad hea hinnaga remondikoda."}
+{"input": "Võib olla sa tead kust kohast võimalik osta masinaid odavam või soovitad remondikoda hea hindega.", "target": "Võibolla sa tead, kust kohast on võimalik osta masinaid odavamalt, või soovitad hea hinnaga remondikoda."}
+{"input": "Võib olla sa tead kust kohast võimalik osta masinaid odavam või soovitad remondikoda hea hindega.", "target": "Võib-olla tead sa, kust kohast on võimalik masinaid odavamalt osta, või oskad soovitada hea hinnaga remondikoda."}
+{"input": "Võib olla sa tead kust kohast võimalik osta masinaid odavam või soovitad remondikoda hea hindega.", "target": "Võibolla tead sa, kust kohast on võimalik masinaid odavamalt osta, või oskad soovitada hea hinnaga remondikoda."}
+{"input": "Kõige parem abi, kui sa kutsud mind teie juurde tööle laooperaatoriks!", "target": "Kõige parem abi on, kui sa kutsud mind teie juurde tööle laooperaatoriks!"}
+{"input": "Kõige parem abi, kui sa kutsud mind teie juurde tööle laooperaatoriks!", "target": "Kõige parem abi on see, kui sa kutsud mind teie juurde tööle laooperaatoriks!"}
+{"input": "Kõige head Jevgeni", "target": "Kõike head! Jevgeni"}
+{"input": "Tere, kallis Mari!", "target": "Tere, kallis Mari!"}
+{"input": "Pöördun sinu poole abipalvega.", "target": "Pöördun sinu poole abipalvega."}
+{"input": "Järgmisel nädalal oli ammu mul plaanis läbi viia üks psühholoogiline koolitus meie töötajale.", "target": "Mul oli ammu plaanis järgmisel nädalal meie töötajatega läbi viia üks psühholoogiline koolitus."}
+{"input": "Järgmisel nädalal oli ammu mul plaanis läbi viia üks psühholoogiline koolitus meie töötajale.", "target": "Mul oli ammu plaanis järgmisel nädalal korraldada psühholoogiline koolitus meie töötajatele."}
+{"input": "Järgmisel nädalal oli ammu mul plaanis läbi viia üks psühholoogiline koolitus meie töötajale.", "target": "Mul oli ammu plaanis järgmisel nädalal läbi viia üks psühholoogiline koolitus meie töötajatele."}
+{"input": "Teemaks on emotsionaalse läbipõletamise sündroom.", "target": "Teemaks on emotsionaalse läbipõlemise sündroom."}
+{"input": "Koolitus on juba kinnitatud juhtkonna poolt ja väga oodatud ning mina ei saa sellest keelduda.", "target": "Koolitus on juba kinnitatud juhtkonna poolt ja väga oodatud ning mina ei saa sellest keelduda."}
+{"input": "Koolitus on juba kinnitatud juhtkonna poolt ja väga oodatud ning mina ei saa sellest keelduda.", "target": "Koolitus on juba juhtkonna poolt kinnitatud ja väga oodatud ning mina ei saa sellest keelduda."}
+{"input": "Koolitus on juba kinnitatud juhtkonna poolt ja väga oodatud ning mina ei saa sellest keelduda.", "target": "Juhtkond on koolituse juba kinnitanud ja see on väga oodatud ning mina ei saa sellest keelduda."}
+{"input": "Samas selgus, et ei saa seda teha, sest eile helistas arst Ida-Tallinna Keskhaiglast ja ütles, et operatsioon isale hakkavad nad tegema samal päeval.", "target": "Samas selgus, et seda ei saa teha, sest eile helistas arst Ida-Tallinna Keskhaiglast ja ütles, et nad hakkavad samal päeval isale operatsiooni tegema."}
+{"input": "Samas selgus, et ei saa seda teha, sest eile helistas arst Ida-Tallinna Keskhaiglast ja ütles, et operatsioon isale hakkavad nad tegema samal päeval.", "target": "Samas selgus, et ma ei saa seda teha, sest eile helistas arst Ida-Tallinna Keskhaiglast ja ütles, et nad hakkavad samal päeval isale operatsiooni tegema."}
+{"input": "Samas selgus, et ei saa seda teha, sest eile helistas arst Ida-Tallinna Keskhaiglast ja ütles, et operatsioon isale hakkavad nad tegema samal päeval.", "target": "Samas selgus, et ma ei saa seda teha, sest eile helistas arst Ida-Tallinna Keskhaiglast ja ütles, et nad hakkavad isale samal päeval operatsiooni tegema."}
+{"input": "See on minu jaoks väga tähtis ja ma pean olema peale operatsiooni temaga koos.", "target": "See on minu jaoks väga tähtis ja ma pean olema peale operatsiooni temaga koos."}
+{"input": "See on minu jaoks väga tähtis ja ma pean olema peale operatsiooni temaga koos.", "target": "See on minu jaoks väga tähtis ja ma pean peale operatsiooni temaga koos olema."}
+{"input": "Seetõttu palun sind aidata!!!", "target": "Seetõttu palun sul mind aidata!"}
+{"input": "Seetõttu palun sind aidata!!!", "target": "Seetõttu palun sinu abi!"}
+{"input": "Seetõttu palun sind aidata!!!", "target": "Seetõttu palun sind appi!"}
+{"input": "Tean, et sina oled väga pädev minu kolleeg ja see koolituse teema on sinu jaoks väga tuttav.", "target": "Tean, et sina oled minu väga pädev kolleeg ja selle koolituse teema on sinu jaoks väga tuttav."}
+{"input": "Tean, et sina oled väga pädev minu kolleeg ja see koolituse teema on sinu jaoks väga tuttav.", "target": "Tean, et sina oled minu väga pädev kolleeg ja see koolituse teema on sinu jaoks väga tuttav."}
+{"input": "Samuti tean, et sa vajad praegu rahatoetust, sest sinu poeg õpib ülikoolis.", "target": "Samuti tean, et sa vajad praegu rahatoetust, sest sinu poeg õpib ülikoolis."}
+{"input": "Samuti tean, et sa vajad praegu rahatoetust, sest sinu poeg õpib ülikoolis.", "target": "Samuti tean, et sa vajad praegu rahalist toetust, sest sinu poeg õpib ülikoolis."}
+{"input": "Samuti tean, et sa vajad praegu rahatoetust, sest sinu poeg õpib ülikoolis.", "target": "Samuti tean, et sa vajad praegu raha, sest sinu poeg õpib ülikoolis."}
+{"input": "Samuti tean, et sa vajad praegu rahatoetust, sest sinu poeg õpib ülikoolis.", "target": "Samuti tean, et sa vajad praegu toetust, sest sinu poeg õpib ülikoolis."}
+{"input": "Mõtle palun minu pakkumisest ja kirjuta võimalikult kiiremini oma otsusest.", "target": "Mõtle palun minu pakkumisele ja kirjuta võimalikult kiiresti oma otsusest."}
+{"input": "Mõtle palun minu pakkumisest ja kirjuta võimalikult kiiremini oma otsusest.", "target": "Mõtle palun minu pakkumise üle ja kirjuta võimalikult kiiresti oma otsusest."}
+{"input": "Mõtle palun minu pakkumisest ja kirjuta võimalikult kiiremini oma otsusest.", "target": "Mõtle palun minu pakkumise peale ja kirjuta võimalikult kiiresti oma otsusest."}
+{"input": "Mõtle palun minu pakkumisest ja kirjuta võimalikult kiiremini oma otsusest.", "target": "Palun mõtle minu pakkumisele ja kirjuta võimalikult kiiresti oma otsusest."}
+{"input": "Siis ma võtan ühendust ülemusega ja teavitan teda.", "target": "Siis ma võtan ühendust ülemusega ja teavitan teda."}
+{"input": "Siis ma võtan ühendust ülemusega ja teavitan teda.", "target": "Siis ma võtan ülemusega ühendust ja teavitan teda."}
+{"input": "Olen kindel, et ta vastu ei ole.", "target": "Olen kindel, et ta ei ole vastu."}
+{"input": "Loodan, et kõik tuleb korda.", "target": "Loodan, et kõik saab korda."}
+{"input": "Päikest Marina", "target": "Päikest! Marina"}
+{"input": "Tere, Anton!", "target": "Tere, Anton!"}
+{"input": "Ma olen tekkinud probleemiga minu tööulesannete täitmiseks.", "target": "Mul on tekkinud probleem minu tööülesannete täitmisel."}
+{"input": "Ma töötan disainerina, minu tööulesanneteks on disainmakettite ettevalmistamine ja kujundamine arvuti programmide vahendusel.", "target": "Ma töötan disainerina, minu tööülesandeks on disainmakettide ettevalmistamine ja kujundamine arvutiprogrammide vahendusel."}
+{"input": "Ma töötan disainerina, minu tööulesanneteks on disainmakettite ettevalmistamine ja kujundamine arvuti programmide vahendusel.", "target": "Ma töötan disainerina, minu tööülesanneteks on disainmakettide ettevalmistamine ja kujundamine arvutiprogrammide vahendusel."}
+{"input": "Viimasel ajal minu tööviljakus on langenud.", "target": "Viimasel ajal on minu tööviljakus langenud."}
+{"input": "Ma kulutan palju aega programmide vastuste ootamiseks.", "target": "Ma kulutan palju aega programmide vastuste ootamiseks."}
+{"input": "Seepärast ma ei suuta teha minu töö õigeks ajaks.", "target": "Seepärast ei suuda ma teha enda tööd õigeks ajaks."}
+{"input": "Seepärast ma ei suuta teha minu töö õigeks ajaks.", "target": "Seepärast ei suuda ma teha oma tööd õigeks ajaks."}
+{"input": "Seepärast ma ei suuta teha minu töö õigeks ajaks.", "target": "Seepärast ei suuda ma enda tööd õigeks ajaks teha."}
+{"input": "Seepärast ma ei suuta teha minu töö õigeks ajaks.", "target": "Seepärast ei suuda ma oma tööd õigeks ajaks teha."}
+{"input": "Ma arvan et minu töövahendid ( näiteks arvuti ja tarkvara ) on vananenud.", "target": "Ma arvan, et minu töövahendid ( näiteks arvuti ja tarkvara ) on vananenud."}
+{"input": "On vaja vahetada vana arvuti uue vastu nii kiiresti kui on võimalik.", "target": "Vana arvuti on vaja uue vastu vahetada nii kiiresti, kui on võimalik."}
+{"input": "On vaja vahetada vana arvuti uue vastu nii kiiresti kui on võimalik.", "target": "Vana arvuti on vaja vahetada uue vastu nii kiiresti, kui on võimalik."}
+{"input": "On vaja vahetada vana arvuti uue vastu nii kiiresti kui on võimalik.", "target": "On vaja vahetada vana arvuti uue vastu nii kiiresti, kui on võimalik."}
+{"input": "Lisaks oleks mõistlikuks instaleerida uusi programme.", "target": "Lisaks oleks mõistlik installeerida uued programmid."}
+{"input": "Lisaks oleks mõistlikuks instaleerida uusi programme.", "target": "Lisaks oleks mõistlik installida uued programmid."}
+{"input": "Kahjuks ma ei saa ise valida nii arvuti, kui ka tarkvara.", "target": "Kahjuks ei saa ma ise valida ei arvutit ega ka tarkvara."}
+{"input": "Kahjuks ma ei saa ise valida nii arvuti, kui ka tarkvara.", "target": "Kahjuks ei saa ma ei arvutit ega tarkvara ise valida."}
+{"input": "Mul ei ole oskusi ja arusaamist.", "target": "Mul ei ole oskusi ega arusaamist."}
+{"input": "Oleks ka raskusi, et meie büroo ei saa eraldada palju raha uute töövahendite ostamiseks.", "target": "On ka probleem, et meie büroo ei saa eraldada palju raha uute töövahendite ostmiseks."}
+{"input": "Oleks ka raskusi, et meie büroo ei saa eraldada palju raha uute töövahendite ostamiseks.", "target": "Valmistab ka raskusi, et meie büroo ei saa eraldada palju raha uute töövahendite ostmiseks."}
+{"input": "Mul on hädavajalik sinu nõuande arvuti valiku kohta.", "target": "Mulle on hädavajalik sinu nõuanne arvuti valiku kohta."}
+{"input": "Ma saatsin teile meile peale palju variante ja ootan loodusega teie vastust, mis arvuti on parem minu ülesannete jaoks.", "target": "Ma saatsin sulle meili peale palju variante ja ootan lootusega sinu vastust, milline arvuti on parim minu ülesannete jaoks."}
+{"input": "Ma saatsin teile meile peale palju variante ja ootan loodusega teie vastust, mis arvuti on parem minu ülesannete jaoks.", "target": "Ma saatsin sulle meili peale palju variante ja ootan lootusega sinu vastust, mis arvuti on parim minu ülesannete jaoks."}
+{"input": "Ära unusta, palun, et hind oleks olla mõistlik.", "target": "Ära unusta palun, et hind võiks olla mõistlik."}
+{"input": "Ära unusta, palun, et hind oleks olla mõistlik.", "target": "Palun ära unusta, et hind oleks mõistlik."}
+{"input": "Ette tänades, Irina ---", "target": "Ette tänades Irina ---"}
+{"input": "Tere Juta.", "target": "Tere, Juta!"}
+{"input": "Tere Juta.", "target": "Tere, Juta"}
+{"input": "Kirjutan sulle, et saada sinust nõuannet või isegi abi.", "target": "Kirjutan sulle, et saada sinult nõuannet või isegi abi."}
+{"input": "Esmaspäeval 26. veebruaril toimus tööl üks probleem ja arusaamatu minu tööandjaga.", "target": "Esmaspäeval, 26. veebruaril, tekkis tööl üks probleem ja arusaamatus minu tööandjaga."}
+{"input": "Sa tead, et ma töötan medõena koolis ja sellel päeval tegin arstiga laste läbivaatlus, kaalusime neid ja kontrolisime nende verderõhku.", "target": "Sa tead, et ma töötan koolis medõena, ja sellel päeval tegin arstiga laste läbivaatust, kaalusime neid ja kontrollisime nende vererõhku."}
+{"input": "Pärast 12.30 umbes mul helistati koolist ja öeldi, et kehalise kasvatuse tunnis minu lapsega juhtus õnnetus.", "target": "Umbes pärast 12.30 helistati mulle koolist ja öeldi, et minu lapsega juhtus kehalise kasvatuse tunnis õnnetus."}
+{"input": "Pärast 12.30 umbes mul helistati koolist ja öeldi, et kehalise kasvatuse tunnis minu lapsega juhtus õnnetus.", "target": "Umbes pärast kella 12.30 helistati mulle koolist ja öeldi, et kehalise kasvatuse tunnis minu juhtus minu lapsega õnnetus."}
+{"input": "Selle pärast kohe sõitsin kooli ja ei jõudnud mitte midagi ütelda juhtkonnale, et lähen töölt ära.", "target": "Sellepärast sõitsin kohe kooli ja ei jõudnud ütelda juhtkonnale, et lähen töölt ära."}
+{"input": "Selle pärast kohe sõitsin kooli ja ei jõudnud mitte midagi ütelda juhtkonnale, et lähen töölt ära.", "target": "Sellepärast sõitsin kohe kooli ega jõudnud selle kohta juhtkonnale mitte midagi ütelda, et lähen töölt ära."}
+{"input": "Selle pärast kohe sõitsin kooli ja ei jõudnud mitte midagi ütelda juhtkonnale, et lähen töölt ära.", "target": "Selle pärast sõitsin kohe kooli ega jõudnud juhtkonnale ütelda, et lähen töölt ära."}
+{"input": "Kui tulin lapse pärast siis kohe sõitsime arsti juurde, kus meil öeldi, et ta sai parema jala luumurd.", "target": "Kui läksin lapsele järele, siis sõitsime kohe arsti juurde, kus meile öeldi, et ta sai parema jala luumurru."}
+{"input": "Kui tulin lapse pärast siis kohe sõitsime arsti juurde, kus meil öeldi, et ta sai parema jala luumurd.", "target": "Kui lapsele järele läksin, siis sõitsime kohe arsti juurde, kus meile öeldi, et tal on parema jala luumurd."}
+{"input": "Järgmisel päeval tulin tööle ja sain aru, et juhtkond oli ebarahul ja palus mind kirjutama seletuskirja, kus ma pidin seletama, miks nii juhtus.", "target": "Järgmisel päeval tulin tööle ja sain aru, et juhtkond oli rahulolematu ja palus mul kirjutada seletuskirja, kus ma pidin seletama, miks nii juhtus."}
+{"input": "Kui laps praegu haige, siis tahan temaga kodus olla ja tähendab see, et ei saa kõiki tööd piisavalt mahus teha.", "target": "Kui laps on praegu haige, siis tahan temaga kodus olla ja see tähendab, et ma ei saa kõiki töid piisavas mahus teha."}
+{"input": "Arvan, et saan rääkida tööandjaga ja lepida kokku tööd kodust teha ühe nädala jooksul.", "target": "Arvan, et saan rääkida tööandjaga ja kokku leppida töö tegemise kodust ühe nädala jooksul."}
+{"input": "Arvan, et saan rääkida tööandjaga ja lepida kokku tööd kodust teha ühe nädala jooksul.", "target": "Arvan, et saan rääkida tööandjaga ja leppida kokku, et teen ühe nädala tööd kodust."}
+{"input": "Kirjuta mulle, milline on sinu lahendus selle situatsiooni kohal.", "target": "Kirjuta mulle, milline on sinu lahendus sellise situatsiooni korral."}
+{"input": "Kirjuta mulle, milline on sinu lahendus selle situatsiooni kohal.", "target": "Kirjuta mulle, milline on sinu lahendus selle situatsiooni korral."}
+{"input": "Kirjuta mulle, milline on sinu lahendus selle situatsiooni kohal.", "target": "Kirjuta mulle, milline on sinu lahendus selle situatsiooni jaoks."}
+{"input": "Tere Tatjana.", "target": "Tere, Tatjana!"}
+{"input": "Tere Tatjana.", "target": "Tere, Tatjana"}
+{"input": "Sa ju tead, et ma töötan haiglas?!", "target": "Sa ju tead, et ma töötan haiglas?"}
+{"input": "Sa ju tead, et ma töötan haiglas?!", "target": "Sa ju tead, et ma töötan haiglas."}
+{"input": "Minul tekkis probleem ülemusega, kes ei taha aru saada, et meil on vaja võtta kaks inimest juurde, kuna töökoormus on suurenenud.", "target": "Minul tekkis probleem ülemusega, kes ei taha aru saada, et meil on vaja kaks inimest juurde võtta, kuna töökoormus on suurenenud."}
+{"input": "Ma saan kõigest aru, et ma saan oma tööga hakkama ja ta ei näe mõtted liigsele väljaminekule.", "target": "Ma saan kõigest aru, ma saan oma tööga hakkama ja ta ei näe mõtet liigseks väljaminekuks."}
+{"input": "Ma saan kõigest aru, et ma saan oma tööga hakkama ja ta ei näe mõtted liigsele väljaminekule.", "target": "Ma saan kõigest aru, et ma saan oma tööga hakkama ja ta ei näe liigsel väljaminekul mõtet."}
+{"input": "Kuid ta ei arvesta sellega, et ma ei ole robot ja ei saa kõike töid teha üksi.", "target": "Kuid ta ei arvesta sellega, et ma ei ole robot ja ei saa kõiki töid teha üksi."}
+{"input": "Kuid ta ei arvesta sellega, et ma ei ole robot ja ei saa kõike töid teha üksi.", "target": "Kuid ta ei arvesta sellega, et ma ei ole robot ja ei saa kõiki töid üksi teha."}
+{"input": "Kuid ta ei arvesta sellega, et ma ei ole robot ja ei saa kõike töid teha üksi.", "target": "Kuid ta ei arvesta sellega, et ma ei ole robot ega saa kõiki töid üksi teha."}
+{"input": "Kaheksa tunni jooksul, millal olen tööl, mul ei ole aega isegi lõunat süüa, ma pean olema oma töökohal.", "target": "Kaheksa tunni jooksul, mil olen tööl, ei ole mul aega isegi lõunat süüa, ma pean olema oma töökohal."}
+{"input": "Ma arvan, kui ta võtaks kasvõi ühte inimest juurde, mul oleks kõvasti kergem.", "target": "Ma arvan, et kui ta võtaks kasvõi ühe inimese juurde, oleks mul kõvasti kergem."}
+{"input": "Ma arvan, kui ta võtaks kasvõi ühte inimest juurde, mul oleks kõvasti kergem.", "target": "Ma arvan, et kui ta kasvõi ühe inimese juurde võtaks, oleks mul kõvasti kergem."}
+{"input": "Kui ta seda ei tee, siis ma ei tea, kui kauaks mind veel jätkub.", "target": "Kui ta seda ei tee, siis ma ei tea, kui kauaks mind veel jätkub."}
+{"input": "Mis saab, kui ma jään haiguslehele?", "target": "Mis saab, kui ma jään haiguslehele?"}
+{"input": "Kes siis sellisel juhul hakkab minu tööd tegema?", "target": "Kes siis sellisel juhul hakkab minu tööd tegema?"}
+{"input": "Selle peale ta ei ole vist mõelnud.", "target": "Selle peale ei ole ta vist mõelnud."}
+{"input": "Kuid ma olen ka inimene ja elus võib kõike juhtuda.", "target": "Kuid ma olen ka inimene ja elus võib kõike juhtuda."}
+{"input": "Sooviksin, et sa annaksid mulle nõu, kuidas ma saaksin oma ülemust ümberveenda, et ta võttaks veel inimesi tööle?", "target": "Sooviksin, et sa annaksid mulle nõu, kuidas ma saaksin oma ülemust ümber veenda, et ta võtaks veel inimesi tööle."}
+{"input": "Sooviksin, et sa annaksid mulle nõu, kuidas ma saaksin oma ülemust ümberveenda, et ta võttaks veel inimesi tööle?", "target": "Sooviksin, et sa annaksid mulle nõu, kuidas ma saaksin oma ülemust ümber veenda, et ta veel inimesi tööle võtaks."}
+{"input": "Tere päevast!", "target": "Tere päevast!"}
+{"input": "Ma, olen Alisa ---.", "target": "Ma olen Alisa ---."}
+{"input": "Ma töötan Narva lasteaias, vanuses rühmas.", "target": "Ma töötan Narva lasteaias vanemas rühmas."}
+{"input": "Sellel nädalal meil on uus teema: \" Eesti Vabariiki sünnipäev \", ja mul on plaanis koos lastega lugeda A.H.Tammsaare raamatut.", "target": "Sellel nädalal on meil uus teema, \" Eesti Vabariigi sünnipäev \", ja mul on plaanis koos lastega lugeda A. H. Tammsaare raamatut."}
+{"input": "Aga mul on väike probleem.", "target": "Aga mul on väike probleem."}
+{"input": "Lasteaias puudub eesti keel õpetaja, kes hästi räägib eesti keeles.", "target": "Lasteaias puudub eesti keele õpetaja, kes räägiks hästi eesti keeles."}
+{"input": "Mina tahan, et sellel päeval lapsed kuulavad hea ja tore eesti keel.", "target": "Mina tahan, et sellel päeval kuuleksid lapsed head ja toredat eesti keelt."}
+{"input": "Ma tahan küsida, kas teil on võimalus abistada mulle selles probleemis?", "target": "Ma tahan küsida, kas te saaksite mind selle probleemiga abistada?"}
+{"input": "Ma tahan küsida, kas teil on võimalus abistada mulle selles probleemis?", "target": "Ma tahan küsida, kas teil on võimalik mind selle probleemiga abistada?"}
+{"input": "Kas teil on oma plaani sellel päeval?", "target": "Kas teil on omi plaane selleks päevaks?"}
+{"input": "Lugemispäev toimub reedel, kaheksandal veebruaril, kell kaks.", "target": "Lugemispäev toimub reedel kaheksandal veebruaril kell kaks."}
+{"input": "Palun, kirjutage mulle reedeni, sest kui teil ei ole võimalusi abistada, ma pean lahendada probleemi teisepoolest.", "target": "Palun kirjutage mulle reedeks, sest kui teil ei ole võimalust mind abistada, pean ma probleemi teisiti lahendama."}
+{"input": "Palun, kirjutage mulle reedeni, sest kui teil ei ole võimalusi abistada, ma pean lahendada probleemi teisepoolest.", "target": "Palun kirjutage mulle reedeks, sest kui teil ei ole võimalust mind abistada, pean ma probleemi teistmoodi lahendama."}
+{"input": "Ma tahan lisada, et sellel päeval meil on suur tasuta lõunasööki pakkumine.", "target": "Ma tahan lisada, et sellel päeval on meil suur tasuta lõunasöögi pakkumine."}
+{"input": "Teil on võimalus koos õpetajaga süüa.", "target": "Teil on võimalus koos õpetajaga süüa."}
+{"input": "Samuti ma tahan suhelda teiga ja pakkuda töökoht lasteaias, eesti keele õpetajana.", "target": "Samuti tahan ma teiega suhelda ja pakkuda töökohta lasteaias eesti keele õpetajana."}
+{"input": "Ma ootan teie kiri!", "target": "Ma ootan teie kirja!"}
+{"input": "Usun, et head inimesed ja toredad õpetajad tahavad osaleda integratsiooni programmis.", "target": "Usun, et head inimesed ja toredad õpetajad tahavad osaleda integratsiooni programmis."}
+{"input": "Ootan teid meie lasteaias!", "target": "Ootan teid meie lasteaeda!"}
+{"input": "Lugupidamisega, Alisa ---", "target": "Lugupidamisega Alisa ---"}
