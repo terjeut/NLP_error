@@ -7,6 +7,5 @@ Requirements: https://courses.cs.ut.ee/2026/transformers26/fall/Main/Projects
 
 Overleaf for LaTeX https://www.overleaf.com/
 
-Next meetup: 19. November, Delta room “D” 16:00-18:00
 
 
