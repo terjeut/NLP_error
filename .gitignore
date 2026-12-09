@@ -22,3 +22,12 @@ checkpoints/
 
 # Notebooks
 /notebooks/
+
+# OmniGEC srs
+/src/
+
+# Files not tracked by Git
+/=0.30.0
+/LICENSE
+/README.md
+/requirements.txt
