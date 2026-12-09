@@ -10,8 +10,6 @@ venv/
 
 # Datasets
 *.jsonl
-# Allow evaluation JSONL files
-!estonian_gec/evaluation/*.jsonl
 *.csv
 
 # Training outputs and checkpoints
@@ -21,3 +19,6 @@ checkpoints/
 *.bin
 *.pt
 *.pth
+
+# Notebooks
+/notebooks/
